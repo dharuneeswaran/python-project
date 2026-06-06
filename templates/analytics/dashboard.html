@@ -1,0 +1,176 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <div class="page-wrapper">
+        <header class="hero">
+            <div>
+                <p class="eyebrow">Civic Revenue Insights</p>
+                <h1>{{ title }}</h1>
+                <p class="subtitle">Analyze municipal property tax collection efficiency and identify pending payments using dynamic filters, data summaries, and chart-based insights.</p>
+            </div>
+        </header>
+
+        <section class="card filter-card">
+            <h2>Filter Section</h2>
+            <form method="get" class="filters-grid">
+                <div class="field">
+                    <label for="zone">Zone</label>
+                    <select name="zone" id="zone">
+                        <option value="">All</option>
+                        {% for item in filters.zones %}
+                            <option value="{{ item }}" {% if selected.zone == item %}selected{% endif %}>{{ item }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="property_type">Property Type</label>
+                    <select name="property_type" id="property_type">
+                        <option value="">All</option>
+                        {% for item in filters.property_types %}
+                            <option value="{{ item }}" {% if selected.property_type == item %}selected{% endif %}>{{ item }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="payment_status">Payment Status</label>
+                    <select name="payment_status" id="payment_status">
+                        <option value="">All</option>
+                        {% for item in filters.payment_statuses %}
+                            <option value="{{ item }}" {% if selected.payment_status == item %}selected{% endif %}>{{ item }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="payment_mode">Payment Mode</label>
+                    <select name="payment_mode" id="payment_mode">
+                        <option value="">All</option>
+                        {% for item in filters.payment_modes %}
+                            <option value="{{ item }}" {% if selected.payment_mode == item %}selected{% endif %}>{{ item }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="year">Year</label>
+                    <select name="year" id="year">
+                        <option value="">All</option>
+                        {% for item in filters.years %}
+                            <option value="{{ item }}" {% if selected.year == item|stringformat:'s' %}selected{% endif %}>{{ item }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="start_date">Payment Date From</label>
+                    <input type="date" id="start_date" name="start_date" value="{{ selected.start_date }}">
+                </div>
+
+                <div class="field">
+                    <label for="end_date">Payment Date To</label>
+                    <input type="date" id="end_date" name="end_date" value="{{ selected.end_date }}">
+                </div>
+
+                <div class="actions">
+                    <button type="submit" class="btn btn-primary">Apply Filters</button>
+                    <a href="/dashboard/" class="btn btn-secondary">Reset</a>
+                </div>
+            </form>
+        </section>
+
+        <section class="analytics-section">
+            <div class="summary-grid">
+                <article class="summary-card">
+                    <span>Total Tax Amount</span>
+                    <strong>₹ {{ summary.total_tax }}</strong>
+                </article>
+                <article class="summary-card success">
+                    <span>Total Collected</span>
+                    <strong>₹ {{ summary.total_collected }}</strong>
+                </article>
+                <article class="summary-card warning">
+                    <span>Total Pending</span>
+                    <strong>₹ {{ summary.total_pending }}</strong>
+                </article>
+            </div>
+
+            <div class="meta-strip card">
+                <div><span>Filtered Records</span><strong>{{ summary.record_count }}</strong></div>
+                <div><span>Average Tax Amount</span><strong>₹ {{ summary.average_tax }}</strong></div>
+            </div>
+
+            <div class="charts-grid">
+                <article class="card chart-card">
+                    <h3>Tax Collection by Zone</h3>
+                    <img src="{% static charts.zone_chart %}" alt="Tax collection by zone">
+                </article>
+                <article class="card chart-card">
+                    <h3>Tax Collection Over Time</h3>
+                    <img src="{% static charts.time_chart %}" alt="Tax collection over time">
+                </article>
+                <article class="card chart-card">
+                    <h3>Top 10 Properties by Tax Amount</h3>
+                    <img src="{% static charts.top_chart %}" alt="Top 10 properties by tax amount">
+                </article>
+                <article class="card chart-card">
+                    <h3>Penalty Amount vs Pending Amount</h3>
+                    <img src="{% static charts.scatter_chart %}" alt="Penalty amount vs pending amount">
+                </article>
+            </div>
+        </section>
+
+        <section class="card table-card">
+            <h2>Recent Filtered Records</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Property ID</th>
+                            <th>Owner</th>
+                            <th>Zone</th>
+                            <th>Property Type</th>
+                            <th>Tax Amount</th>
+                            <th>Tax Paid</th>
+                            <th>Pending</th>
+                            <th>Status</th>
+                            <th>Payment Date</th>
+                            <th>Mode</th>
+                            <th>Officer</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for row in rows %}
+                            <tr class="status-{{ row.payment_status|lower }}">
+                                <td>{{ row.property_id }}</td>
+                                <td>{{ row.owner_name }}</td>
+                                <td>{{ row.zone }}</td>
+                                <td>{{ row.property_type }}</td>
+                                <td>₹ {{ row.tax_amount }}</td>
+                                <td>₹ {{ row.tax_paid }}</td>
+                                <td>₹ {{ row.pending_amount }}</td>
+                                <td><span class="badge badge-{{ row.payment_status|lower }}">{{ row.payment_status }}</span></td>
+                                <td>{{ row.payment_date|date:'Y-m-d' }}</td>
+                                <td>{{ row.payment_mode }}</td>
+                                <td>{{ row.collection_officer }}</td>
+                            </tr>
+                        {% empty %}
+                            <tr>
+                                <td colspan="11" class="empty-message">No records found for the selected filters.</td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </div>
+</body>
+</html>

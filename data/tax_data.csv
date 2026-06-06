@@ -1,0 +1,1001 @@
+property_id,owner_name,zone,property_type,property_area_sqft,tax_amount,tax_paid,pending_amount,payment_status,payment_date,due_date,payment_mode,year,penalty_amount,discount_applied,collection_officer
+PROP10001,Meena Kumar,Lake Zone,Residential,2048,50454.1,47721.76,2126.07,Paid,2023-04-10,2023-03-24,Online,2023,23.47,629.74,Officer G. Arun
+PROP10002,Priya Kumar,South,Residential,1730,46007.95,41276.37,2187.9,Paid,2026-03-31,2026-10-01,Cash,2026,62.48,2606.16,Officer D. Meena
+PROP10003,Manoj Ravi,Central,Commercial,2777,76235.57,72612.61,1800.37,Paid,2022-03-17,2022-03-23,Cash,2022,32.94,1855.53,Officer B. Priya
+PROP10004,Karthik Subramanian,South,Residential,2071,40096.82,16862.35,23432.29,Pending,2024-11-08,2024-10-09,Cheque,2024,645.28,447.46,Officer B. Priya
+PROP10005,Harish Rajan,River Side,Residential,2532,44843.18,40681.24,2081.79,Paid,2026-03-31,2026-06-19,Cash,2026,45.11,2125.26,Officer B. Priya
+PROP10006,Anitha Mani,South,Residential,1687,27927.87,25763.49,45.51,Paid,2025-11-21,2025-11-27,Cheque,2025,1.16,2120.03,Officer E. Suresh
+PROP10007,Karthik Ravi,Market Ward,Residential,1499,36214.82,34956.07,914.85,Paid,2023-04-04,2023-03-15,Cheque,2023,9.67,353.57,Officer D. Meena
+PROP10008,Rahul Mani,North,Residential,1654,43127.48,39436.11,1434.21,Paid,2022-05-26,2022-06-13,Cheque,2022,28.67,2285.83,Officer F. Lakshmi
+PROP10009,Dinesh Sankar,Industrial Belt,Residential,1135,33858.97,31149.46,168.29,Paid,2025-03-26,2025-03-09,Cash,2025,3.62,2544.84,Officer G. Arun
+PROP10010,Ramesh Subramanian,Uptown,Residential,1898,48555.32,45512.42,2319.28,Paid,2023-09-13,2023-09-16,Online,2023,37.66,761.28,Officer C. Rajan
+PROP10011,Keerthana Ravi,South,Residential,1060,27843.68,26595.56,630.32,Paid,2026-03-31,2026-08-17,Cheque,2026,7.98,625.78,Officer B. Priya
+PROP10012,Gayathri Anand,Central,Commercial,2552,94913.34,86424.32,1009.43,Paid,2024-02-02,2024-02-10,Cheque,2024,13.91,7493.5,Officer C. Rajan
+PROP10013,Santhosh Vasu,South,Industrial,6740,218881.04,67931.58,152362.64,Pending,2024-11-27,2024-11-17,Cash,2024,7690.09,6276.91,Officer C. Rajan
+PROP10014,Gayathri Anand,River Side,Industrial,6610,200439.95,192550.56,6983.6,Paid,2026-03-31,2026-06-16,Online,2026,113.38,1019.17,Officer A. Kumar
+PROP10015,Anitha Vasu,Hill View,Industrial,6456,223862.71,150314.98,74836.2,Pending,2023-01-20,2022-12-16,Online,2022,3430.29,2141.82,Officer C. Rajan
+PROP10016,Pavithra Prakash,East,Residential,2478,56122.46,9862.35,48945.28,Overdue,2026-03-31,2026-07-07,Online,2026,4902.21,2217.04,Officer E. Suresh
+PROP10017,Harish Sankar,Market Ward,Residential,1843,36051.44,32178.96,1277.8,Paid,2026-03-31,2026-08-04,Cheque,2026,22.85,2617.53,Officer D. Meena
+PROP10018,Ramesh Mohan,North,Residential,1650,39818.3,4013.23,38381.4,Overdue,2022-06-14,2022-04-03,Online,2022,2821.55,245.22,Officer D. Meena
+PROP10019,Vignesh Sankar,Industrial Belt,Residential,2257,54890.79,49797.31,1204.72,Paid,2023-12-04,2023-12-19,Cash,2023,30.7,3919.46,Officer D. Meena
+PROP10020,Meena Rajan,Market Ward,Residential,1964,50864.1,4022.08,51555.69,Overdue,2025-08-20,2025-07-15,Cheque,2025,5161.49,447.82,Officer B. Priya
+PROP10021,Priya Subramanian,Lake Zone,Residential,1948,30743.62,28561.17,1170.16,Paid,2022-03-25,2022-04-07,Online,2022,14.33,1026.62,Officer E. Suresh
+PROP10022,Manoj Mohan,South,Residential,1930,40525.17,22157.62,18101.72,Pending,2026-03-09,2026-02-02,Online,2026,782.0,1047.83,Officer B. Priya
+PROP10023,Anitha Devi,Harbor,Residential,1928,51143.98,47392.8,1743.63,Paid,2023-06-20,2023-07-02,Cash,2023,26.95,2034.5,Officer H. Divya
+PROP10024,Divya Subramanian,Lake Zone,Industrial,5303,113042.39,103350.91,5225.69,Paid,2026-03-31,2026-11-23,Online,2026,80.13,4545.92,Officer A. Kumar
+PROP10025,Rahul Kumar,North,Residential,1703,29995.06,26582.79,1071.65,Paid,2026-03-31,2026-09-06,Online,2026,24.55,2365.17,Officer B. Priya
+PROP10026,Anitha Subramanian,South,Industrial,5792,188227.82,83431.96,97734.98,Pending,2026-03-31,2026-04-19,Online,2026,3904.77,10965.65,Officer G. Arun
+PROP10027,Ramesh Ravi,River Side,Residential,2093,36663.88,12928.55,23068.87,Pending,2024-05-08,2024-04-22,Cash,2024,274.42,940.88,Officer G. Arun
+PROP10028,Suresh Sankar,Market Ward,Residential,2895,65284.22,63607.07,1613.63,Paid,2024-02-04,2024-02-01,Online,2024,23.11,86.63,Officer D. Meena
+PROP10029,Santhosh Krishnan,East,Industrial,4019,127437.1,112803.41,5169.28,Paid,2022-03-26,2022-04-12,Cheque,2022,85.52,9549.93,Officer E. Suresh
+PROP10030,Swetha Anand,Market Ward,Residential,2036,36862.2,33003.25,1301.2,Paid,2026-03-31,2026-05-22,Online,2026,29.5,2587.25,Officer B. Priya
+PROP10031,Gayathri Devi,Central,Residential,1913,40770.85,40259.21,213.79,Paid,2023-12-19,2023-12-11,Cheque,2023,5.82,303.67,Officer H. Divya
+PROP10032,Vignesh Vasu,North,Residential,2453,55342.64,53059.42,757.73,Paid,2025-05-22,2025-05-02,Cash,2025,20.6,1546.09,Officer C. Rajan
+PROP10033,Manoj Prakash,Lake Zone,Residential,1925,42743.7,13268.82,32762.23,Overdue,2022-06-01,2022-02-03,Online,2022,3840.04,552.69,Officer A. Kumar
+PROP10034,Nandhini Ravi,River Side,Residential,1973,28897.84,26002.67,1379.26,Paid,2023-01-11,2023-01-10,Cash,2023,17.99,1533.9,Officer D. Meena
+PROP10035,Anitha Sankar,South,Residential,2732,61355.38,22701.22,36082.09,Pending,2026-03-31,2026-07-20,Online,2026,923.61,3495.68,Officer C. Rajan
+PROP10036,Keerthana Kumar,East,Commercial,3626,134405.43,80747.71,46237.0,Pending,2024-08-11,2024-07-26,Cash,2024,1710.5,9131.22,Officer C. Rajan
+PROP10037,Meena Subramanian,North,Commercial,2979,85978.55,10908.49,79799.57,Overdue,2023-07-10,2023-04-27,Cash,2023,11422.15,6692.64,Officer D. Meena
+PROP10038,Anitha Kumar,Market Ward,Residential,1423,35570.79,33418.22,736.57,Paid,2024-06-08,2024-05-28,Cheque,2024,14.34,1430.34,Officer G. Arun
+PROP10039,Gayathri Balan,North,Residential,2112,37317.63,2193.82,38935.05,Overdue,2024-05-21,2024-03-19,Online,2024,5738.24,1927.0,Officer B. Priya
+PROP10040,Swetha Subramanian,Uptown,Commercial,2428,100861.97,529.49,114030.57,Overdue,2024-09-02,2024-07-20,Cash,2024,16684.88,2986.79,Officer D. Meena
+PROP10041,Vignesh Kumar,Lake Zone,Residential,2036,57238.72,26886.56,30528.2,Pending,2026-03-31,2026-09-22,Online,2026,1524.35,1348.31,Officer F. Lakshmi
+PROP10042,Keerthana Rajan,Market Ward,Industrial,5305,134432.55,42085.33,98753.6,Overdue,2026-03-31,2026-06-22,Cheque,2026,12394.56,5988.18,Officer E. Suresh
+PROP10043,Keerthana Balan,Harbor,Commercial,2404,87296.93,84239.76,2136.13,Paid,2026-03-12,2026-03-07,Cheque,2026,57.27,978.31,Officer E. Suresh
+PROP10044,Harish Prakash,North,Residential,1876,47273.77,43188.16,1451.56,Paid,2023-08-09,2023-07-26,Cash,2023,22.68,2656.73,Officer H. Divya
+PROP10045,Dinesh Prakash,Industrial Belt,Commercial,3663,144252.2,134902.93,3537.83,Paid,2023-11-22,2023-11-03,Cash,2023,89.54,5900.98,Officer B. Priya
+PROP10046,Anitha Sankar,Central,Residential,2056,49180.73,45796.46,257.5,Paid,2023-03-20,2023-03-01,Online,2023,4.24,3131.01,Officer H. Divya
+PROP10047,Keerthana Vasu,Market Ward,Residential,1413,30285.0,28490.2,677.24,Paid,2025-08-13,2025-08-13,Online,2025,10.49,1128.05,Officer G. Arun
+PROP10048,Anitha Devi,Lake Zone,Residential,1681,36120.04,10368.26,28290.89,Overdue,2022-10-23,2022-09-08,Cash,2022,2647.03,107.92,Officer C. Rajan
+PROP10049,Manoj Sankar,River Side,Industrial,5483,178897.01,5077.65,175821.69,Overdue,2026-03-31,2026-06-25,Cheque,2026,10916.99,8914.66,Officer G. Arun
+PROP10050,Gayathri Selvi,East,Commercial,2230,75952.23,49421.37,23989.83,Pending,2025-09-19,2025-08-09,Cash,2025,1332.11,3873.14,Officer H. Divya
+PROP10051,Anitha Krishnan,Industrial Belt,Residential,787,20517.32,18884.62,921.76,Paid,2024-04-11,2024-04-09,Online,2024,9.58,720.52,Officer C. Rajan
+PROP10052,Anitha Subramanian,Lake Zone,Residential,1893,53467.41,48998.34,1512.2,Paid,2023-02-01,2023-02-14,Online,2023,20.09,2976.96,Officer D. Meena
+PROP10053,Keerthana Subramanian,Hill View,Industrial,4782,142092.71,129742.36,4986.6,Paid,2022-10-22,2022-10-13,Cash,2022,140.99,7504.74,Officer G. Arun
+PROP10054,Gayathri Priyan,Lake Zone,Residential,1473,37214.01,34365.74,1042.46,Paid,2026-03-31,2026-04-16,Cash,2026,15.36,1821.17,Officer F. Lakshmi
+PROP10055,Harish Priyan,East,Commercial,4340,106297.88,100827.02,5217.37,Paid,2023-09-30,2023-10-18,Cheque,2023,137.71,391.2,Officer A. Kumar
+PROP10056,Karthik Sankar,Harbor,Residential,1446,35561.83,34386.62,914.34,Paid,2025-02-16,2025-03-02,Cash,2025,17.46,278.33,Officer F. Lakshmi
+PROP10057,Harish Krishnan,Harbor,Residential,1673,35309.56,9289.93,24921.66,Pending,2022-08-05,2022-08-01,Cash,2022,696.02,1793.99,Officer D. Meena
+PROP10058,Karthik Anand,Market Ward,Residential,1176,28563.38,6133.88,22100.98,Overdue,2022-07-25,2022-04-07,Online,2022,1628.62,1957.14,Officer D. Meena
+PROP10059,Suresh Selvi,Market Ward,Residential,1899,30911.91,27979.97,617.57,Paid,2023-08-04,2023-08-23,Cheque,2023,10.78,2325.15,Officer B. Priya
+PROP10060,Lakshmi Krishnan,South,Residential,1499,35577.86,11211.64,25239.06,Overdue,2025-01-08,2024-10-22,Cash,2024,2425.79,1552.95,Officer D. Meena
+PROP10061,Karthik Ravi,Lake Zone,Commercial,3452,89034.26,21913.28,64202.51,Pending,2023-04-08,2023-02-23,Cheque,2023,3099.36,6017.83,Officer B. Priya
+PROP10062,Ramesh Anand,North,Residential,1488,27014.71,25035.68,486.3,Paid,2025-11-12,2025-11-12,Cash,2025,13.04,1505.77,Officer H. Divya
+PROP10063,Meena Subramanian,Uptown,Residential,2206,39825.94,37072.87,372.33,Paid,2025-12-25,2025-12-05,Cash,2025,10.78,2391.52,Officer H. Divya
+PROP10064,Manoj Subramanian,Lake Zone,Residential,2114,42609.38,4766.81,41238.8,Overdue,2024-07-01,2024-04-27,Cash,2024,6042.83,2646.6,Officer D. Meena
+PROP10065,Manoj Ravi,Hill View,Commercial,3004,112835.85,35350.05,85789.75,Overdue,2024-03-09,2024-01-16,Cash,2024,9234.84,930.89,Officer D. Meena
+PROP10066,Nandhini Anand,Central,Residential,2349,58442.46,52598.57,1673.89,Paid,2026-03-31,2026-12-09,Online,2026,16.93,4186.93,Officer D. Meena
+PROP10067,Keerthana Selvi,River Side,Commercial,3491,140535.02,129751.67,3738.11,Paid,2025-11-25,2025-11-23,Cash,2025,58.38,7103.62,Officer D. Meena
+PROP10068,Harish Priyan,West,Residential,1734,35313.7,32842.31,354.78,Paid,2026-03-31,2026-06-16,Cash,2026,8.92,2125.53,Officer F. Lakshmi
+PROP10069,Manoj Krishnan,Central,Residential,1793,29862.84,28646.26,164.5,Paid,2022-12-12,2022-12-07,Online,2022,2.75,1054.83,Officer D. Meena
+PROP10070,Pavithra Krishnan,Lake Zone,Residential,1351,22098.34,4490.26,17434.87,Overdue,2026-03-31,2026-10-10,Cash,2026,1173.04,1346.25,Officer D. Meena
+PROP10071,Nandhini Devi,Central,Residential,1922,33606.44,30251.28,1473.46,Paid,2026-02-28,2026-03-09,Cheque,2026,17.04,1898.74,Officer C. Rajan
+PROP10072,Pavithra Rajan,North,Residential,1546,42506.63,40860.18,397.24,Paid,2025-08-23,2025-08-15,Cash,2025,11.17,1260.38,Officer B. Priya
+PROP10073,Karthik Subramanian,Industrial Belt,Residential,1440,37160.32,28497.22,7517.13,Pending,2022-03-25,2022-03-05,Online,2022,115.17,1261.14,Officer D. Meena
+PROP10074,Meena Prakash,Harbor,Residential,1693,34272.62,31431.12,1575.78,Paid,2026-03-31,2026-04-25,Cash,2026,19.26,1284.98,Officer G. Arun
+PROP10075,Divya Ravi,Hill View,Residential,1961,48718.46,43562.86,1427.64,Paid,2022-04-26,2022-04-21,Online,2022,22.09,3750.05,Officer C. Rajan
+PROP10076,Gayathri Rajan,East,Residential,1386,35580.32,31216.61,1669.65,Paid,2025-12-11,2025-12-20,Cheque,2025,47.68,2741.74,Officer E. Suresh
+PROP10077,Manoj Rajan,Market Ward,Residential,1912,32007.39,16648.15,13411.27,Pending,2024-12-02,2024-11-19,Cash,2024,534.02,2481.99,Officer B. Priya
+PROP10078,Gayathri Mohan,Market Ward,Residential,1806,43362.24,40329.24,880.0,Paid,2024-03-22,2024-03-03,Cheque,2024,23.99,2176.99,Officer E. Suresh
+PROP10079,Manoj Rajan,Industrial Belt,Commercial,5170,148559.64,138423.58,4725.35,Paid,2025-04-28,2025-05-17,Online,2025,100.24,5510.95,Officer G. Arun
+PROP10080,Rahul Ravi,Central,Residential,1395,26690.45,6007.42,20886.98,Overdue,2024-03-11,2023-11-27,Online,2023,2309.74,2105.79,Officer E. Suresh
+PROP10081,Ramesh Kumar,East,Residential,2275,51937.55,13862.57,40255.72,Overdue,2025-07-30,2025-05-06,Cheque,2025,5965.65,3784.91,Officer H. Divya
+PROP10082,Karthik Selvi,Uptown,Residential,1511,38186.53,12049.07,28934.96,Overdue,2025-01-15,2024-11-04,Cash,2024,4075.2,1277.7,Officer H. Divya
+PROP10083,Divya Sankar,Harbor,Commercial,4261,170899.83,157738.05,5186.96,Paid,2026-01-12,2026-01-15,Cash,2026,148.13,8122.95,Officer A. Kumar
+PROP10084,Gayathri Selvi,Harbor,Residential,1565,42835.8,20569.13,21149.56,Pending,2026-03-31,2026-06-20,Cash,2026,489.04,1606.15,Officer A. Kumar
+PROP10085,Dinesh Krishnan,River Side,Residential,1802,47552.8,42652.65,1699.61,Paid,2024-08-03,2024-08-23,Cheque,2024,31.71,3232.25,Officer D. Meena
+PROP10086,Lakshmi Krishnan,River Side,Residential,1823,34094.77,2596.12,34041.63,Overdue,2025-03-24,2025-02-08,Cash,2025,4196.37,1653.39,Officer B. Priya
+PROP10087,Suresh Selvi,Lake Zone,Residential,1032,20047.95,18994.73,223.19,Paid,2024-07-13,2024-07-27,Cheque,2024,4.46,834.49,Officer C. Rajan
+PROP10088,Harish Mohan,Hill View,Residential,2438,62598.91,46396.4,13797.51,Pending,2023-03-08,2023-02-09,Cash,2023,404.13,2809.13,Officer E. Suresh
+PROP10089,Arun Krishnan,Lake Zone,Residential,2122,49307.99,46367.01,2443.92,Paid,2026-03-31,2026-10-22,Cash,2026,40.88,537.94,Officer F. Lakshmi
+PROP10090,Rahul Prakash,River Side,Residential,2484,55017.61,52837.68,258.74,Paid,2024-04-10,2024-04-23,Online,2024,4.32,1925.51,Officer F. Lakshmi
+PROP10091,Pavithra Priyan,Harbor,Residential,2551,51774.44,48080.91,123.23,Paid,2023-08-12,2023-08-02,Online,2023,1.57,3571.87,Officer H. Divya
+PROP10092,Meena Prakash,Industrial Belt,Residential,1837,49350.34,25396.93,24286.98,Pending,2023-08-07,2023-07-28,Online,2023,1353.13,1019.56,Officer H. Divya
+PROP10093,Vignesh Balan,Hill View,Commercial,1339,47526.78,15462.42,32297.12,Pending,2022-08-02,2022-06-28,Cash,2022,521.2,288.44,Officer F. Lakshmi
+PROP10094,Pavithra Mani,River Side,Residential,1755,29032.62,9891.87,18133.86,Pending,2022-05-10,2022-04-21,Online,2022,481.61,1488.5,Officer B. Priya
+PROP10095,Keerthana Rajan,Market Ward,Commercial,3143,110449.9,29854.41,80351.81,Pending,2022-08-08,2022-08-06,Online,2022,1455.38,1699.06,Officer F. Lakshmi
+PROP10096,Priya Krishnan,Uptown,Residential,2277,40963.76,38884.75,1822.68,Paid,2023-04-22,2023-04-17,Online,2023,34.36,290.69,Officer C. Rajan
+PROP10097,Karthik Ravi,Harbor,Residential,1523,34819.63,34362.0,355.97,Paid,2023-08-11,2023-08-19,Cash,2023,7.85,109.51,Officer E. Suresh
+PROP10098,Arun Vasu,Industrial Belt,Industrial,3842,87170.57,76957.89,3849.74,Paid,2026-02-13,2026-03-03,Cash,2026,58.9,6421.84,Officer G. Arun
+PROP10099,Vignesh Selvi,Central,Residential,2107,35814.85,33857.65,915.76,Paid,2025-08-22,2025-08-04,Cash,2025,20.03,1061.47,Officer E. Suresh
+PROP10100,Arun Mani,Market Ward,Residential,2178,43177.87,11042.5,30221.98,Pending,2022-11-01,2022-10-28,Cheque,2022,668.55,2581.94,Officer H. Divya
+PROP10101,Divya Anand,West,Residential,2088,45479.21,43843.49,1271.52,Paid,2024-04-17,2024-04-21,Cheque,2024,25.73,389.93,Officer B. Priya
+PROP10102,Priya Krishnan,Industrial Belt,Residential,1955,35039.2,32316.64,1692.35,Paid,2024-11-22,2024-12-05,Online,2024,27.37,1057.58,Officer D. Meena
+PROP10103,Suresh Anand,River Side,Industrial,4559,105313.83,23842.92,88299.75,Overdue,2024-11-07,2024-09-17,Cash,2024,11829.92,5001.08,Officer H. Divya
+PROP10104,Divya Priyan,Uptown,Commercial,2226,72154.58,41577.86,28775.2,Pending,2025-02-20,2025-02-05,Cheque,2025,1298.86,3100.38,Officer G. Arun
+PROP10105,Gayathri Balan,South,Commercial,2266,67169.53,62331.61,1390.45,Paid,2022-05-10,2022-05-18,Cheque,2022,23.41,3470.88,Officer G. Arun
+PROP10106,Nandhini Rajan,Market Ward,Residential,1704,47860.03,44843.1,2136.17,Paid,2022-11-07,2022-10-18,Online,2022,27.53,908.29,Officer H. Divya
+PROP10107,Divya Sankar,Harbor,Residential,1474,26004.02,8048.62,18819.82,Overdue,2022-02-23,2022-01-10,Online,2022,1225.09,360.67,Officer D. Meena
+PROP10108,Gayathri Devi,Harbor,Residential,1556,34334.86,10035.83,22246.34,Pending,2026-03-31,2026-07-19,Cash,2026,645.7,2698.39,Officer B. Priya
+PROP10109,Pavithra Ravi,Harbor,Industrial,4650,109891.57,99466.79,2302.65,Paid,2024-01-16,2024-01-23,Cash,2024,48.32,8170.45,Officer B. Priya
+PROP10110,Nandhini Prakash,Market Ward,Residential,2177,42524.38,4745.4,41267.45,Overdue,2025-08-03,2025-05-07,Online,2025,4124.78,636.31,Officer D. Meena
+PROP10111,Swetha Kumar,North,Commercial,1735,48686.28,46566.23,1008.89,Paid,2023-03-09,2023-03-26,Online,2023,13.03,1124.19,Officer D. Meena
+PROP10112,Anitha Balan,East,Commercial,3243,106226.64,12462.84,100428.09,Overdue,2026-02-26,2026-01-09,Online,2026,7104.69,440.4,Officer E. Suresh
+PROP10113,Lakshmi Rajan,Market Ward,Commercial,4105,119493.06,68164.01,45541.23,Pending,2023-01-28,2023-01-12,Cheque,2023,1479.54,7267.36,Officer F. Lakshmi
+PROP10114,Arun Devi,Central,Residential,1511,31040.27,21502.24,7650.95,Pending,2025-10-05,2025-09-04,Cash,2025,421.15,2308.23,Officer F. Lakshmi
+PROP10115,Santhosh Ravi,South,Residential,1985,51638.05,35680.7,16289.94,Pending,2023-11-14,2023-10-02,Cheque,2023,607.29,274.7,Officer E. Suresh
+PROP10116,Manoj Sankar,North,Residential,1498,37373.46,12982.58,22413.39,Pending,2025-08-15,2025-07-14,Cheque,2025,400.26,2377.75,Officer H. Divya
+PROP10117,Karthik Vasu,South,Residential,1997,47275.65,45636.59,286.97,Paid,2023-02-22,2023-02-05,Cheque,2023,5.03,1357.12,Officer F. Lakshmi
+PROP10118,Harish Ravi,River Side,Residential,1589,40732.16,38442.55,1078.32,Paid,2026-03-31,2026-10-14,Cheque,2026,17.01,1228.3,Officer D. Meena
+PROP10119,Keerthana Selvi,West,Residential,1809,35814.53,20000.19,15528.49,Pending,2025-08-04,2025-07-14,Cash,2025,814.06,1099.91,Officer F. Lakshmi
+PROP10120,Vignesh Balan,East,Commercial,4708,161157.54,32743.91,127948.37,Overdue,2025-03-16,2025-02-03,Cash,2025,11651.62,12116.88,Officer B. Priya
+PROP10121,Nandhini Anand,East,Residential,1969,45651.12,41938.51,453.87,Paid,2026-03-31,2026-09-18,Cheque,2026,5.84,3264.58,Officer G. Arun
+PROP10122,Priya Krishnan,Hill View,Residential,1592,30109.83,26949.41,1397.69,Paid,2022-10-24,2022-10-17,Online,2022,29.28,1792.01,Officer F. Lakshmi
+PROP10123,Gayathri Balan,South,Commercial,3631,112034.5,110190.41,863.22,Paid,2026-03-31,2026-04-26,Cheque,2026,10.7,991.57,Officer A. Kumar
+PROP10124,Swetha Vasu,Market Ward,Commercial,3500,111133.21,105568.93,4334.86,Paid,2024-01-16,2024-01-06,Cash,2024,103.44,1332.86,Officer A. Kumar
+PROP10125,Lakshmi Mani,East,Residential,2234,53364.35,23918.08,28912.62,Pending,2025-02-07,2025-02-05,Online,2025,541.32,1074.97,Officer D. Meena
+PROP10126,Harish Subramanian,Industrial Belt,Residential,2477,65389.44,61589.97,1751.83,Paid,2024-06-12,2024-05-24,Online,2024,49.28,2096.92,Officer A. Kumar
+PROP10127,Suresh Devi,Hill View,Residential,1939,42780.02,33032.76,10233.52,Pending,2022-06-16,2022-05-15,Cheque,2022,548.24,61.98,Officer H. Divya
+PROP10128,Keerthana Krishnan,West,Commercial,2187,76594.72,69903.58,1052.0,Paid,2022-07-02,2022-06-14,Cash,2022,13.55,5652.69,Officer E. Suresh
+PROP10129,Priya Mohan,Harbor,Industrial,7846,214714.11,197925.03,753.4,Paid,2022-01-03,2022-01-07,Cash,2022,14.06,16049.74,Officer E. Suresh
+PROP10130,Rahul Rajan,North,Residential,2472,43883.72,39146.85,1842.67,Paid,2025-03-21,2025-03-05,Cheque,2025,50.92,2945.12,Officer F. Lakshmi
+PROP10131,Karthik Subramanian,Lake Zone,Residential,1827,41235.64,4816.53,41904.07,Overdue,2022-11-14,2022-08-03,Cash,2022,5665.61,180.65,Officer G. Arun
+PROP10132,Keerthana Krishnan,South,Residential,2347,35322.7,6432.16,32496.13,Overdue,2024-06-22,2024-03-26,Cheque,2024,4730.74,1125.15,Officer F. Lakshmi
+PROP10133,Karthik Subramanian,South,Residential,1155,29378.97,28061.19,800.01,Paid,2026-03-31,2026-07-17,Online,2026,10.12,527.89,Officer F. Lakshmi
+PROP10134,Lakshmi Rajan,River Side,Residential,1152,21807.4,6748.63,15810.68,Overdue,2026-03-31,2026-09-07,Cash,2026,1482.76,730.85,Officer C. Rajan
+PROP10135,Anitha Rajan,East,Residential,2724,42713.49,34805.88,7426.5,Pending,2023-11-16,2023-10-05,Online,2023,127.25,608.36,Officer C. Rajan
+PROP10136,Pavithra Selvi,Hill View,Commercial,4213,130030.41,65970.86,55824.83,Pending,2025-12-29,2025-11-19,Cash,2025,2135.2,10369.92,Officer F. Lakshmi
+PROP10137,Suresh Selvi,South,Residential,1806,35272.37,33289.62,1418.96,Paid,2024-05-10,2024-05-19,Cash,2024,15.07,578.86,Officer H. Divya
+PROP10138,Priya Kumar,Uptown,Commercial,3178,103882.29,28049.03,83899.63,Overdue,2023-01-08,2022-11-28,Cheque,2022,8612.45,546.08,Officer G. Arun
+PROP10139,Manoj Ravi,River Side,Industrial,1953,55161.07,52247.75,2288.95,Paid,2022-08-07,2022-08-26,Cash,2022,60.69,685.06,Officer C. Rajan
+PROP10140,Priya Selvi,South,Commercial,4182,166227.68,159732.49,2947.38,Paid,2024-11-26,2024-12-03,Cheque,2024,52.61,3600.42,Officer H. Divya
+PROP10141,Manoj Prakash,River Side,Residential,2267,34195.97,33013.19,556.35,Paid,2024-06-29,2024-06-10,Online,2024,5.72,632.15,Officer F. Lakshmi
+PROP10142,Karthik Balan,South,Residential,2435,42031.59,26584.25,15172.26,Pending,2025-06-21,2025-05-09,Cheque,2025,325.28,600.36,Officer C. Rajan
+PROP10143,Rahul Rajan,Hill View,Commercial,2983,111270.69,50725.83,55461.66,Pending,2024-06-16,2024-05-21,Online,2024,2307.13,7390.33,Officer B. Priya
+PROP10144,Divya Prakash,Harbor,Residential,1612,28645.53,6855.31,20017.88,Pending,2024-05-05,2024-03-22,Cheque,2024,281.74,2054.08,Officer B. Priya
+PROP10145,Keerthana Prakash,Uptown,Residential,1963,42818.77,38701.64,1336.98,Paid,2024-03-13,2024-03-07,Online,2024,20.0,2800.15,Officer C. Rajan
+PROP10146,Suresh Rajan,Central,Commercial,2073,66092.26,63459.5,1237.52,Paid,2022-10-11,2022-09-25,Online,2022,22.11,1417.35,Officer F. Lakshmi
+PROP10147,Swetha Devi,Hill View,Residential,759,19024.49,5967.22,12530.57,Pending,2023-05-06,2023-03-27,Online,2023,635.48,1162.18,Officer H. Divya
+PROP10148,Priya Subramanian,Uptown,Commercial,4726,155701.63,141550.1,4232.2,Paid,2023-09-03,2023-08-20,Online,2023,43.77,9963.1,Officer D. Meena
+PROP10149,Divya Anand,Industrial Belt,Industrial,5800,176705.16,51062.09,145702.75,Overdue,2023-09-16,2023-06-22,Cash,2023,22029.67,1969.99,Officer E. Suresh
+PROP10150,Harish Prakash,River Side,Residential,944,20615.25,5264.06,15732.37,Pending,2023-05-13,2023-04-26,Online,2023,830.27,449.09,Officer H. Divya
+PROP10151,Nandhini Prakash,South,Commercial,3376,99375.35,93394.65,813.22,Paid,2026-01-27,2026-02-10,Cheque,2026,11.33,5178.81,Officer C. Rajan
+PROP10152,Keerthana Rajan,West,Commercial,2319,57316.86,52854.57,342.75,Paid,2024-01-07,2024-01-14,Cash,2024,7.36,4126.9,Officer B. Priya
+PROP10153,Nandhini Mohan,North,Residential,2632,47916.19,44882.55,1457.48,Paid,2022-12-20,2022-12-21,Cash,2022,29.11,1605.27,Officer H. Divya
+PROP10154,Suresh Anand,Lake Zone,Residential,2307,35012.76,31434.63,1544.21,Paid,2025-12-30,2026-01-03,Cheque,2026,33.33,2067.25,Officer G. Arun
+PROP10155,Meena Anand,Central,Residential,1494,28547.9,25960.15,965.74,Paid,2022-01-22,2022-01-08,Online,2022,20.17,1642.18,Officer B. Priya
+PROP10156,Pavithra Ravi,River Side,Residential,1096,25755.21,16428.33,7550.08,Pending,2026-03-31,2026-10-08,Cash,2026,153.46,1930.26,Officer A. Kumar
+PROP10157,Swetha Balan,West,Residential,1512,33956.7,32670.16,383.14,Paid,2023-11-24,2023-11-22,Cheque,2023,4.59,907.99,Officer A. Kumar
+PROP10158,Harish Mani,Industrial Belt,Residential,1861,32237.02,20527.21,10763.08,Pending,2025-07-02,2025-06-09,Online,2025,331.12,1277.85,Officer F. Lakshmi
+PROP10159,Anitha Priyan,Market Ward,Residential,2153,55116.54,52811.89,1123.69,Paid,2026-03-31,2026-12-25,Cash,2026,19.02,1199.98,Officer C. Rajan
+PROP10160,Manoj Priyan,Industrial Belt,Residential,1518,28465.48,23090.22,5227.25,Pending,2023-03-25,2023-02-23,Online,2023,163.56,311.57,Officer E. Suresh
+PROP10161,Dinesh Kumar,West,Industrial,5631,195796.16,180037.53,3199.41,Paid,2024-06-01,2024-05-17,Cash,2024,74.51,12633.73,Officer A. Kumar
+PROP10162,Dinesh Krishnan,Uptown,Commercial,1998,76972.26,71078.58,2965.6,Paid,2022-11-24,2022-11-11,Cash,2022,85.69,3013.77,Officer H. Divya
+PROP10163,Harish Balan,East,Residential,2014,36183.84,31914.0,1658.56,Paid,2025-07-09,2025-06-26,Online,2025,38.79,2650.07,Officer G. Arun
+PROP10164,Swetha Mani,East,Residential,1903,39016.44,35885.18,102.23,Paid,2024-01-20,2024-02-03,Cheque,2024,1.95,3030.98,Officer G. Arun
+PROP10165,Lakshmi Priyan,Industrial Belt,Residential,1814,37401.21,7782.32,32093.11,Overdue,2023-04-15,2022-12-28,Cash,2022,2584.95,110.73,Officer E. Suresh
+PROP10166,Priya Rajan,Market Ward,Residential,1814,28943.74,12406.44,15615.15,Pending,2024-10-07,2024-09-26,Online,2024,690.11,1612.26,Officer C. Rajan
+PROP10167,Swetha Sankar,Industrial Belt,Residential,1706,39777.44,24247.68,15303.6,Pending,2022-05-19,2022-04-25,Cash,2022,788.17,1014.33,Officer A. Kumar
+PROP10168,Swetha Devi,Market Ward,Residential,1580,35578.04,27414.74,8183.4,Pending,2024-07-22,2024-06-15,Online,2024,89.55,69.45,Officer F. Lakshmi
+PROP10169,Harish Balan,Market Ward,Residential,1841,51413.19,45772.78,1574.77,Paid,2022-01-07,2022-01-24,Online,2022,38.92,4104.56,Officer E. Suresh
+PROP10170,Vignesh Priyan,Industrial Belt,Residential,2332,47034.95,13660.66,36536.24,Overdue,2026-03-31,2026-05-23,Online,2026,5523.13,2361.18,Officer B. Priya
+PROP10171,Suresh Mani,South,Residential,1577,34608.46,10737.02,23853.99,Pending,2025-03-19,2025-02-26,Cheque,2025,643.65,661.1,Officer F. Lakshmi
+PROP10172,Karthik Prakash,River Side,Residential,2526,46200.48,12479.29,33215.71,Pending,2024-05-07,2024-03-23,Cheque,2024,357.94,863.42,Officer C. Rajan
+PROP10173,Nandhini Prakash,West,Residential,1782,37404.5,30135.3,6942.4,Pending,2023-03-10,2023-03-08,Cash,2023,326.29,653.09,Officer F. Lakshmi
+PROP10174,Manoj Anand,River Side,Residential,1917,31691.5,29381.23,83.0,Paid,2022-02-25,2022-02-10,Cheque,2022,1.58,2228.85,Officer G. Arun
+PROP10175,Keerthana Mani,Hill View,Residential,1238,33831.0,30731.58,560.08,Paid,2024-11-14,2024-11-03,Online,2024,12.14,2551.48,Officer C. Rajan
+PROP10176,Suresh Subramanian,River Side,Industrial,5897,168081.87,159249.59,6547.26,Paid,2022-02-07,2022-02-17,Cheque,2022,88.67,2373.69,Officer D. Meena
+PROP10177,Nandhini Prakash,Central,Commercial,2626,71284.38,21510.43,52758.71,Overdue,2024-06-25,2024-04-21,Online,2024,8024.77,5040.01,Officer E. Suresh
+PROP10178,Swetha Prakash,South,Residential,2394,41190.99,38104.3,595.77,Paid,2023-11-07,2023-10-19,Cash,2023,7.69,2498.61,Officer A. Kumar
+PROP10179,Arun Rajan,North,Industrial,4682,113859.98,106181.84,2304.11,Paid,2026-03-31,2026-05-21,Cheque,2026,26.94,5400.97,Officer A. Kumar
+PROP10180,Pavithra Vasu,Market Ward,Residential,2116,53865.29,41752.79,12222.03,Pending,2024-09-21,2024-08-08,Cash,2024,667.64,558.11,Officer E. Suresh
+PROP10181,Manoj Rajan,Lake Zone,Residential,1942,45987.47,44316.73,1374.3,Paid,2025-07-12,2025-07-16,Cash,2025,23.58,320.02,Officer F. Lakshmi
+PROP10182,Nandhini Subramanian,East,Commercial,3501,103053.18,94417.83,4612.72,Paid,2026-03-31,2026-09-04,Cash,2026,65.5,4088.13,Officer D. Meena
+PROP10183,Suresh Rajan,North,Residential,1541,40537.82,38184.89,815.43,Paid,2025-10-19,2025-10-14,Cash,2025,21.05,1558.55,Officer F. Lakshmi
+PROP10184,Dinesh Anand,East,Residential,1911,38959.05,3476.32,39297.91,Overdue,2026-03-31,2026-08-16,Online,2026,5578.41,1763.23,Officer B. Priya
+PROP10185,Harish Prakash,Industrial Belt,Industrial,6167,212538.72,198860.46,1673.03,Paid,2023-09-23,2023-10-12,Cheque,2023,39.13,12044.36,Officer H. Divya
+PROP10186,Divya Prakash,North,Commercial,4197,150303.18,48755.08,97496.12,Pending,2025-04-04,2025-03-09,Cash,2025,4998.88,9050.86,Officer A. Kumar
+PROP10187,Harish Kumar,Hill View,Residential,1716,35514.06,34738.24,327.58,Paid,2024-08-24,2024-09-10,Cash,2024,8.5,456.74,Officer B. Priya
+PROP10188,Suresh Rajan,Harbor,Residential,1873,38162.97,23123.53,14999.56,Pending,2024-09-25,2024-09-12,Cheque,2024,836.46,876.34,Officer G. Arun
+PROP10189,Santhosh Kumar,North,Residential,1120,27670.96,24786.18,1187.67,Paid,2024-09-02,2024-08-17,Online,2024,29.22,1726.33,Officer F. Lakshmi
+PROP10190,Swetha Balan,East,Residential,2173,50332.52,48056.67,925.03,Paid,2026-03-31,2026-12-27,Cheque,2026,25.76,1376.58,Officer H. Divya
+PROP10191,Ramesh Krishnan,Industrial Belt,Commercial,2798,85020.48,82795.76,1796.52,Paid,2024-06-13,2024-06-22,Cheque,2024,29.89,458.09,Officer A. Kumar
+PROP10192,Swetha Selvi,Central,Industrial,5652,169942.21,131864.61,27761.64,Pending,2026-03-31,2026-10-08,Cash,2026,1532.91,11848.87,Officer C. Rajan
+PROP10193,Santhosh Sankar,Lake Zone,Residential,1520,35745.95,15849.04,20516.56,Pending,2025-03-30,2025-03-27,Cheque,2025,682.92,63.27,Officer B. Priya
+PROP10194,Dinesh Kumar,Industrial Belt,Residential,1988,50468.96,46901.04,1820.51,Paid,2023-07-04,2023-07-23,Cash,2023,52.93,1800.34,Officer A. Kumar
+PROP10195,Suresh Prakash,West,Residential,1075,22032.2,19998.76,820.21,Paid,2025-08-27,2025-09-13,Cash,2025,9.44,1222.67,Officer F. Lakshmi
+PROP10196,Vignesh Ravi,Industrial Belt,Residential,700,19616.01,19140.05,47.75,Paid,2023-05-27,2023-05-18,Cash,2023,0.61,428.82,Officer D. Meena
+PROP10197,Pavithra Balan,Industrial Belt,Residential,2125,44464.94,41488.35,1608.64,Paid,2024-04-22,2024-05-04,Cash,2024,46.37,1414.32,Officer C. Rajan
+PROP10198,Divya Kumar,Central,Industrial,5271,145359.14,53915.38,89795.56,Pending,2022-07-16,2022-06-15,Online,2022,1025.88,2674.08,Officer D. Meena
+PROP10199,Gayathri Krishnan,River Side,Commercial,2073,81523.69,27174.25,50601.54,Pending,2023-03-08,2023-02-20,Online,2023,2566.56,6314.46,Officer A. Kumar
+PROP10200,Santhosh Mohan,Market Ward,Residential,2521,63527.68,41855.82,18096.41,Pending,2022-07-18,2022-07-11,Cheque,2022,717.92,4293.37,Officer C. Rajan
+PROP10201,Arun Prakash,East,Residential,1898,47862.31,45339.26,2123.05,Paid,2025-08-31,2025-08-21,Cash,2025,49.17,449.17,Officer A. Kumar
+PROP10202,Karthik Sankar,Hill View,Residential,2154,42881.43,925.78,45497.65,Overdue,2022-05-05,2022-03-14,Online,2022,5228.42,1686.42,Officer G. Arun
+PROP10203,Pavithra Devi,Lake Zone,Industrial,6492,165081.63,157279.18,7785.51,Paid,2024-01-11,2024-01-01,Cash,2024,136.53,153.47,Officer H. Divya
+PROP10204,Gayathri Prakash,Industrial Belt,Industrial,4551,129767.34,124806.59,1985.47,Paid,2023-09-25,2023-09-15,Online,2023,52.58,3027.86,Officer H. Divya
+PROP10205,Vignesh Priyan,East,Residential,1316,28173.02,15299.94,13065.39,Pending,2024-06-01,2024-05-19,Online,2024,513.47,321.16,Officer G. Arun
+PROP10206,Keerthana Prakash,Uptown,Residential,1776,43413.0,41918.2,1490.6,Paid,2022-03-05,2022-03-05,Cash,2022,29.73,33.93,Officer G. Arun
+PROP10207,Anitha Selvi,Central,Industrial,5078,105189.87,97433.06,4510.93,Paid,2024-10-13,2024-10-24,Cheque,2024,94.3,3340.18,Officer D. Meena
+PROP10208,Priya Sankar,South,Residential,1459,37400.38,35269.62,1550.42,Paid,2023-07-31,2023-07-22,Cheque,2023,18.52,598.86,Officer B. Priya
+PROP10209,Divya Balan,Hill View,Residential,2499,41582.37,40459.75,972.7,Paid,2023-08-16,2023-08-05,Cash,2023,22.97,172.89,Officer H. Divya
+PROP10210,Gayathri Anand,Market Ward,Commercial,4032,157383.44,66820.68,84551.53,Pending,2023-12-01,2023-11-25,Cheque,2023,4083.07,10094.3,Officer H. Divya
+PROP10211,Santhosh Priyan,Uptown,Residential,2458,51793.26,12703.5,39484.69,Overdue,2026-03-31,2026-02-02,Online,2026,2576.06,2181.13,Officer C. Rajan
+PROP10212,Lakshmi Balan,River Side,Residential,1898,29805.65,29236.58,191.35,Paid,2024-01-02,2023-12-19,Online,2023,2.71,380.43,Officer H. Divya
+PROP10213,Suresh Prakash,Harbor,Residential,2061,48385.24,31510.49,15040.49,Pending,2022-10-05,2022-09-15,Cheque,2022,315.45,2149.71,Officer A. Kumar
+PROP10214,Harish Krishnan,North,Commercial,2683,113023.98,102855.59,4389.42,Paid,2026-02-19,2026-02-02,Online,2026,101.22,5880.19,Officer B. Priya
+PROP10215,Pavithra Kumar,Central,Residential,1671,45304.03,21531.78,21655.87,Pending,2023-12-21,2023-11-24,Cash,2023,575.43,2691.81,Officer G. Arun
+PROP10216,Manoj Mani,Harbor,Residential,965,23738.7,7180.66,18615.3,Overdue,2026-03-31,2026-03-21,Online,2026,2133.43,76.17,Officer G. Arun
+PROP10217,Santhosh Devi,Lake Zone,Industrial,7589,216177.12,194800.08,5890.26,Paid,2022-01-23,2022-01-10,Cheque,2022,90.11,15576.89,Officer G. Arun
+PROP10218,Anitha Mohan,Industrial Belt,Residential,1570,38657.88,23707.62,14893.27,Pending,2024-04-27,2024-04-24,Cheque,2024,594.51,651.5,Officer G. Arun
+PROP10219,Swetha Anand,North,Residential,1487,39090.86,37060.11,1512.05,Paid,2022-02-21,2022-02-20,Online,2022,43.22,561.92,Officer A. Kumar
+PROP10220,Harish Selvi,West,Residential,1997,37494.05,3116.62,38312.69,Overdue,2022-05-15,2022-03-17,Cheque,2022,5411.86,1476.6,Officer F. Lakshmi
+PROP10221,Ramesh Ravi,Market Ward,Commercial,3894,119598.91,16156.37,119842.05,Overdue,2023-08-09,2023-05-05,Online,2023,17964.09,1564.58,Officer G. Arun
+PROP10222,Divya Krishnan,North,Residential,600,14370.61,9994.86,4068.11,Pending,2026-03-31,2026-12-06,Cheque,2026,66.21,373.85,Officer H. Divya
+PROP10223,Priya Balan,Market Ward,Commercial,3157,88595.61,85294.02,2133.54,Paid,2026-03-31,2026-06-23,Online,2026,35.13,1203.18,Officer H. Divya
+PROP10224,Anitha Mani,West,Residential,2038,51673.05,49675.42,992.88,Paid,2023-08-19,2023-08-02,Cheque,2023,23.4,1028.15,Officer C. Rajan
+PROP10225,Harish Mohan,Central,Residential,1625,28015.3,25830.73,715.57,Paid,2022-08-22,2022-08-28,Online,2022,18.73,1487.73,Officer E. Suresh
+PROP10226,Harish Sankar,Hill View,Residential,1625,42180.02,14660.11,24973.52,Pending,2022-06-08,2022-04-26,Cheque,2022,383.51,2929.9,Officer D. Meena
+PROP10227,Pavithra Mohan,Uptown,Residential,1764,41591.13,1771.95,44223.21,Overdue,2022-05-22,2022-04-07,Cheque,2022,4534.94,130.91,Officer H. Divya
+PROP10228,Anitha Priyan,Hill View,Commercial,3166,125529.23,114663.98,5846.27,Paid,2025-04-04,2025-04-18,Cheque,2025,74.84,5093.82,Officer F. Lakshmi
+PROP10229,Divya Krishnan,Uptown,Residential,2258,47269.41,29528.91,16161.79,Pending,2025-09-04,2025-08-04,Cash,2025,269.89,1848.6,Officer D. Meena
+PROP10230,Nandhini Balan,Harbor,Residential,1973,30525.27,27654.91,1176.49,Paid,2023-12-23,2023-12-05,Cheque,2023,26.98,1720.85,Officer G. Arun
+PROP10231,Divya Devi,West,Residential,1488,37807.87,35423.86,297.42,Paid,2025-11-06,2025-10-27,Cash,2025,8.35,2094.94,Officer H. Divya
+PROP10232,Pavithra Selvi,East,Commercial,4922,175169.61,128437.38,39541.0,Pending,2024-04-06,2024-03-05,Online,2024,1467.01,8658.24,Officer A. Kumar
+PROP10233,Santhosh Kumar,South,Industrial,6837,164457.01,156497.61,2811.2,Paid,2022-01-16,2022-01-14,Cheque,2022,33.7,5181.9,Officer C. Rajan
+PROP10234,Arun Mohan,River Side,Residential,2393,58389.46,48643.02,9810.16,Pending,2022-11-30,2022-10-21,Cash,2022,288.93,225.21,Officer H. Divya
+PROP10235,Arun Kumar,River Side,Residential,1960,45337.69,20758.85,21956.18,Pending,2022-02-21,2022-01-17,Cash,2022,563.73,3186.39,Officer A. Kumar
+PROP10236,Santhosh Mani,Lake Zone,Commercial,3579,129068.22,119972.06,1248.15,Paid,2023-01-16,2023-02-04,Cheque,2023,22.93,7870.94,Officer E. Suresh
+PROP10237,Nandhini Krishnan,Harbor,Residential,1724,35932.06,33890.36,1128.53,Paid,2025-08-28,2025-08-19,Cheque,2025,19.87,933.04,Officer B. Priya
+PROP10238,Priya Rajan,Harbor,Residential,1862,44244.59,16743.77,26655.36,Pending,2026-03-31,2026-08-02,Online,2026,742.72,1588.18,Officer B. Priya
+PROP10239,Pavithra Mani,Harbor,Residential,2621,59227.43,17352.81,44975.9,Overdue,2025-02-02,2024-10-28,Online,2024,4900.78,1799.5,Officer D. Meena
+PROP10240,Dinesh Vasu,Lake Zone,Industrial,6712,186341.33,24119.22,174083.4,Overdue,2025-08-27,2025-05-02,Cash,2025,16948.38,5087.09,Officer A. Kumar
+PROP10241,Lakshmi Vasu,Uptown,Residential,2311,53919.28,34324.51,17017.42,Pending,2023-10-31,2023-10-05,Online,2023,929.5,3506.85,Officer E. Suresh
+PROP10242,Lakshmi Ravi,West,Residential,3019,44503.31,43692.43,805.87,Paid,2025-11-22,2025-11-18,Cheque,2025,21.92,26.93,Officer B. Priya
+PROP10243,Santhosh Priyan,Uptown,Residential,1852,32906.78,30544.24,1465.21,Paid,2025-05-16,2025-04-27,Cheque,2025,28.33,925.66,Officer G. Arun
+PROP10244,Rahul Kumar,Market Ward,Residential,1768,32266.57,31163.38,316.41,Paid,2025-08-21,2025-08-08,Online,2025,6.44,793.22,Officer G. Arun
+PROP10245,Karthik Anand,Hill View,Residential,2259,53038.84,49032.45,2282.33,Paid,2023-11-13,2023-12-03,Online,2023,30.67,1754.73,Officer G. Arun
+PROP10246,Rahul Balan,South,Residential,1014,23981.75,15517.41,7571.21,Pending,2024-08-19,2024-08-12,Online,2024,114.42,1007.55,Officer B. Priya
+PROP10247,Lakshmi Subramanian,Industrial Belt,Residential,1003,28791.29,26329.11,612.31,Paid,2026-03-31,2026-07-04,Cheque,2026,6.58,1856.45,Officer F. Lakshmi
+PROP10248,Harish Kumar,Central,Residential,2020,49360.31,13471.26,39080.12,Overdue,2023-02-17,2022-12-18,Cheque,2022,5566.73,2375.66,Officer C. Rajan
+PROP10249,Harish Devi,East,Residential,1449,33670.39,31251.11,159.68,Paid,2024-07-23,2024-08-05,Cash,2024,2.68,2262.28,Officer H. Divya
+PROP10250,Karthik Balan,Central,Industrial,4538,112751.59,109294.76,996.11,Paid,2025-10-11,2025-10-20,Online,2025,18.07,2478.79,Officer G. Arun
+PROP10251,Rahul Mani,Hill View,Residential,1463,34419.2,31439.33,1398.38,Paid,2024-08-31,2024-08-11,Cheque,2024,33.76,1615.25,Officer C. Rajan
+PROP10252,Divya Balan,Hill View,Industrial,5762,196475.06,185452.53,9735.48,Paid,2023-08-01,2023-08-11,Cash,2023,217.39,1504.44,Officer H. Divya
+PROP10253,Ramesh Anand,West,Residential,2281,40932.84,38005.19,1010.15,Paid,2024-07-30,2024-07-12,Cheque,2024,29.19,1946.69,Officer C. Rajan
+PROP10254,Gayathri Kumar,Lake Zone,Residential,2905,49749.58,46764.07,1409.85,Paid,2023-09-08,2023-08-26,Cheque,2023,33.52,1609.18,Officer H. Divya
+PROP10255,Suresh Sankar,Central,Residential,2084,36969.02,28877.42,7991.84,Pending,2023-12-19,2023-12-14,Cash,2023,153.58,253.34,Officer H. Divya
+PROP10256,Ramesh Subramanian,River Side,Residential,2614,48486.13,13739.58,34569.3,Pending,2025-09-26,2025-09-02,Cheque,2025,1199.74,1376.99,Officer B. Priya
+PROP10257,Meena Anand,West,Commercial,3410,133936.94,57009.45,73114.81,Pending,2024-04-27,2024-03-21,Cheque,2024,1897.94,5710.62,Officer G. Arun
+PROP10258,Rahul Anand,Harbor,Residential,1022,28486.35,26381.57,611.19,Paid,2022-04-20,2022-05-08,Cheque,2022,14.68,1508.27,Officer D. Meena
+PROP10259,Manoj Balan,Harbor,Residential,1447,35788.66,34739.81,554.61,Paid,2026-03-31,2026-12-17,Online,2026,7.67,501.91,Officer E. Suresh
+PROP10260,Keerthana Vasu,South,Residential,1772,37233.56,35454.46,445.01,Paid,2023-06-26,2023-06-10,Cash,2023,7.42,1341.51,Officer F. Lakshmi
+PROP10261,Pavithra Rajan,Industrial Belt,Commercial,4182,164197.85,152216.22,6937.36,Paid,2025-06-06,2025-06-03,Online,2025,201.08,5245.35,Officer F. Lakshmi
+PROP10262,Meena Sankar,East,Industrial,6191,219114.77,199459.9,5004.71,Paid,2023-08-24,2023-09-06,Cash,2023,109.99,14760.15,Officer D. Meena
+PROP10263,Harish Sankar,East,Residential,1896,34493.11,21834.2,10624.94,Pending,2025-07-14,2025-07-01,Cash,2025,124.0,2157.97,Officer G. Arun
+PROP10264,Harish Kumar,Lake Zone,Residential,1645,30960.87,9098.41,22162.58,Pending,2025-02-01,2024-12-26,Online,2024,1192.13,892.01,Officer C. Rajan
+PROP10265,Nandhini Balan,West,Residential,881,19490.5,18104.73,462.05,Paid,2024-12-08,2024-11-28,Cheque,2024,12.75,936.47,Officer G. Arun
+PROP10266,Swetha Subramanian,Hill View,Residential,2053,46942.06,42013.48,1780.7,Paid,2024-08-29,2024-08-20,Cheque,2024,49.53,3197.41,Officer B. Priya
+PROP10267,Suresh Balan,South,Residential,1840,39493.02,26958.49,10276.68,Pending,2022-04-14,2022-03-12,Cash,2022,484.72,2742.57,Officer G. Arun
+PROP10268,Swetha Devi,Hill View,Residential,1750,31843.32,29543.28,1303.89,Paid,2023-08-26,2023-08-21,Cheque,2023,30.43,1026.58,Officer C. Rajan
+PROP10269,Pavithra Krishnan,East,Residential,1814,44372.32,13245.42,35890.48,Overdue,2025-11-02,2025-10-02,Cash,2025,5234.01,470.43,Officer C. Rajan
+PROP10270,Dinesh Mani,Harbor,Industrial,5388,153583.03,138237.25,6068.12,Paid,2026-03-31,2026-11-16,Cash,2026,119.28,9396.94,Officer C. Rajan
+PROP10271,Karthik Ravi,North,Commercial,2241,67837.26,64769.84,3013.0,Paid,2023-04-27,2023-05-02,Cash,2023,85.66,140.08,Officer H. Divya
+PROP10272,Gayathri Prakash,South,Residential,1647,39730.92,4186.03,38295.82,Overdue,2025-01-04,2024-09-27,Online,2024,4125.61,1374.68,Officer H. Divya
+PROP10273,Gayathri Mohan,Harbor,Residential,1330,30535.8,6604.6,24171.65,Overdue,2023-08-23,2023-05-28,Cash,2023,1754.02,1513.57,Officer F. Lakshmi
+PROP10274,Karthik Selvi,South,Commercial,3070,81487.68,22361.73,59481.8,Pending,2023-06-10,2023-04-26,Cash,2023,3353.3,2997.45,Officer G. Arun
+PROP10275,Lakshmi Ravi,East,Commercial,3333,134265.12,126905.95,5924.92,Paid,2023-01-02,2023-01-19,Online,2023,93.68,1527.93,Officer F. Lakshmi
+PROP10276,Divya Krishnan,Hill View,Residential,1631,29118.56,28262.76,731.96,Paid,2026-03-31,2026-11-27,Online,2026,21.27,145.11,Officer E. Suresh
+PROP10277,Suresh Priyan,East,Residential,2018,39599.66,5656.47,34716.17,Overdue,2024-07-14,2024-04-25,Cash,2024,2442.63,1669.65,Officer C. Rajan
+PROP10278,Ramesh Sankar,Central,Residential,2395,61984.82,28719.28,33292.28,Pending,2025-08-09,2025-08-03,Cash,2025,991.83,965.09,Officer E. Suresh
+PROP10279,Nandhini Selvi,Industrial Belt,Residential,2070,48650.21,25340.35,21927.9,Pending,2023-01-02,2022-12-03,Cheque,2022,237.72,1619.68,Officer F. Lakshmi
+PROP10280,Karthik Anand,River Side,Residential,2179,41981.19,40556.0,978.51,Paid,2025-04-26,2025-04-16,Cheque,2025,13.8,460.48,Officer C. Rajan
+PROP10281,Ramesh Mani,Industrial Belt,Commercial,3186,85571.69,62391.27,20368.99,Pending,2022-02-03,2022-01-04,Online,2022,299.12,3110.55,Officer B. Priya
+PROP10282,Lakshmi Selvi,Industrial Belt,Residential,2089,42810.5,10761.35,34560.62,Overdue,2025-08-14,2025-04-23,Cash,2025,3623.43,1111.96,Officer C. Rajan
+PROP10283,Vignesh Rajan,Market Ward,Residential,1114,26555.48,8245.59,18949.61,Overdue,2022-08-12,2022-06-22,Online,2022,2534.9,1895.18,Officer G. Arun
+PROP10284,Divya Priyan,Lake Zone,Commercial,1747,55028.99,21389.82,33363.14,Pending,2025-11-04,2025-11-03,Online,2025,1650.44,1926.47,Officer H. Divya
+PROP10285,Karthik Devi,Hill View,Residential,2878,68486.59,40192.37,25136.68,Pending,2025-01-09,2025-01-01,Cash,2025,330.73,3488.27,Officer C. Rajan
+PROP10286,Pavithra Rajan,West,Residential,1497,31596.61,29007.43,742.27,Paid,2022-01-30,2022-02-11,Online,2022,17.12,1864.03,Officer C. Rajan
+PROP10287,Karthik Prakash,Hill View,Residential,1617,24587.26,15723.91,7175.07,Pending,2023-09-22,2023-08-12,Cheque,2023,193.14,1881.42,Officer C. Rajan
+PROP10288,Keerthana Ravi,Market Ward,Residential,1892,35643.91,32868.88,573.86,Paid,2023-01-23,2023-02-04,Cash,2023,7.76,2208.93,Officer G. Arun
+PROP10289,Rahul Anand,East,Residential,2392,41711.09,34422.29,7188.37,Pending,2022-05-27,2022-04-18,Cash,2022,173.77,274.2,Officer A. Kumar
+PROP10290,Divya Mohan,River Side,Residential,2159,54090.68,50355.32,2108.49,Paid,2023-12-06,2023-12-13,Cash,2023,25.88,1652.75,Officer G. Arun
+PROP10291,Meena Mohan,Industrial Belt,Residential,2464,56951.62,19240.16,43367.7,Overdue,2022-11-10,2022-09-01,Online,2022,5847.38,191.14,Officer G. Arun
+PROP10292,Ramesh Subramanian,Uptown,Residential,2078,42283.65,39407.34,861.31,Paid,2023-08-25,2023-08-25,Cash,2023,20.98,2035.98,Officer D. Meena
+PROP10293,Priya Vasu,North,Industrial,6099,136840.57,48742.82,80167.46,Pending,2025-10-13,2025-09-10,Cash,2025,2229.67,10159.96,Officer G. Arun
+PROP10294,Harish Rajan,Market Ward,Residential,2336,47732.71,45262.93,131.11,Paid,2026-03-03,2026-03-09,Online,2026,1.91,2340.58,Officer F. Lakshmi
+PROP10295,Harish Ravi,Market Ward,Commercial,3000,118624.35,114844.42,1095.73,Paid,2022-05-30,2022-05-23,Online,2022,29.04,2713.24,Officer D. Meena
+PROP10296,Karthik Vasu,Harbor,Residential,1661,45680.82,44210.81,558.73,Paid,2026-03-31,2026-10-02,Online,2026,10.53,921.81,Officer A. Kumar
+PROP10297,Suresh Priyan,North,Residential,2045,51792.91,29461.15,22875.84,Pending,2024-10-04,2024-09-17,Online,2024,1279.24,735.16,Officer F. Lakshmi
+PROP10298,Suresh Priyan,Central,Commercial,3861,151309.54,49130.03,104822.91,Pending,2022-01-29,2022-01-11,Cheque,2022,4638.44,1995.04,Officer B. Priya
+PROP10299,Vignesh Priyan,Hill View,Residential,1535,35931.67,33051.01,791.08,Paid,2025-07-30,2025-08-17,Online,2025,16.88,2106.46,Officer F. Lakshmi
+PROP10300,Lakshmi Krishnan,South,Industrial,6162,175496.8,164957.46,2678.17,Paid,2022-04-24,2022-04-24,Online,2022,71.59,7932.76,Officer A. Kumar
+PROP10301,Pavithra Balan,Harbor,Industrial,7076,162681.24,64699.99,102392.97,Pending,2023-03-01,2023-01-18,Cash,2023,4533.17,121.45,Officer D. Meena
+PROP10302,Rahul Mohan,Harbor,Industrial,6275,226123.2,216672.4,2218.64,Paid,2024-05-11,2024-05-27,Cheque,2024,30.81,7262.97,Officer A. Kumar
+PROP10303,Lakshmi Mohan,River Side,Industrial,7570,227542.29,60646.35,180721.87,Overdue,2025-04-25,2025-02-15,Cash,2025,20295.13,6469.2,Officer B. Priya
+PROP10304,Gayathri Selvi,North,Residential,1997,32768.77,32260.78,421.26,Paid,2024-11-09,2024-10-26,Cash,2024,5.84,92.57,Officer H. Divya
+PROP10305,Dinesh Priyan,River Side,Commercial,3091,91671.61,27439.73,73121.71,Overdue,2023-04-03,2023-03-01,Online,2023,11131.05,2241.22,Officer F. Lakshmi
+PROP10306,Arun Balan,North,Commercial,3577,109894.45,102957.12,602.08,Paid,2025-12-17,2025-12-24,Cash,2025,12.88,6348.13,Officer H. Divya
+PROP10307,Priya Devi,Lake Zone,Residential,1090,24876.39,22881.43,781.63,Paid,2022-05-09,2022-04-28,Cash,2022,19.72,1233.05,Officer B. Priya
+PROP10308,Ramesh Rajan,River Side,Residential,919,17626.61,16645.28,306.52,Paid,2025-02-15,2025-02-19,Online,2025,3.42,678.23,Officer E. Suresh
+PROP10309,Vignesh Mani,Uptown,Industrial,7404,218317.22,151364.93,56432.76,Pending,2026-01-17,2025-12-27,Cash,2025,1295.24,11814.77,Officer E. Suresh
+PROP10310,Anitha Rajan,West,Residential,2803,70233.77,66515.11,3340.51,Paid,2026-01-26,2026-02-05,Cash,2026,54.82,432.97,Officer B. Priya
+PROP10311,Gayathri Balan,West,Residential,2148,53744.32,49641.36,2246.91,Paid,2025-05-19,2025-05-28,Cheque,2025,36.61,1892.66,Officer A. Kumar
+PROP10312,Dinesh Mani,Uptown,Residential,2277,44724.45,43052.51,904.41,Paid,2023-06-21,2023-06-13,Online,2023,21.81,789.34,Officer A. Kumar
+PROP10313,Harish Mani,Industrial Belt,Residential,1287,32664.21,31400.35,980.21,Paid,2026-03-31,2026-04-04,Online,2026,25.58,309.23,Officer A. Kumar
+PROP10314,Priya Mani,West,Residential,2727,54383.85,18693.13,34064.95,Pending,2025-08-03,2025-06-22,Online,2025,931.44,2557.21,Officer E. Suresh
+PROP10315,Karthik Kumar,South,Residential,1870,38557.14,5677.94,37363.74,Overdue,2025-05-14,2025-03-03,Online,2025,5284.36,799.82,Officer A. Kumar
+PROP10316,Manoj Kumar,East,Industrial,3101,105316.93,95884.48,2722.39,Paid,2025-11-30,2025-12-13,Online,2025,52.49,6762.55,Officer F. Lakshmi
+PROP10317,Dinesh Vasu,East,Residential,1786,38878.88,12604.36,24861.5,Pending,2025-04-11,2025-03-02,Online,2025,967.96,2380.98,Officer E. Suresh
+PROP10318,Pavithra Subramanian,River Side,Residential,2686,46599.3,44054.44,96.86,Paid,2022-04-27,2022-05-13,Online,2022,1.09,2449.09,Officer A. Kumar
+PROP10319,Harish Anand,Lake Zone,Residential,1749,31837.06,2579.09,29446.23,Overdue,2026-03-31,2026-08-12,Cash,2026,2496.46,2308.2,Officer G. Arun
+PROP10320,Vignesh Devi,North,Residential,1698,42219.07,11451.86,29111.4,Pending,2023-01-30,2023-01-26,Cash,2023,967.55,2623.36,Officer F. Lakshmi
+PROP10321,Ramesh Mohan,East,Residential,600,16349.96,10580.75,6074.6,Pending,2023-05-22,2023-05-18,Online,2023,333.93,28.54,Officer G. Arun
+PROP10322,Nandhini Vasu,East,Residential,2242,52111.29,26012.93,26475.96,Pending,2026-03-31,2026-06-26,Cheque,2026,595.46,217.86,Officer A. Kumar
+PROP10323,Nandhini Ravi,Hill View,Residential,2197,39589.96,38067.23,54.54,Paid,2023-08-16,2023-08-18,Online,2023,1.18,1469.37,Officer D. Meena
+PROP10324,Swetha Mohan,North,Residential,1172,22450.98,21320.23,872.0,Paid,2022-06-15,2022-06-20,Cash,2022,12.9,271.65,Officer A. Kumar
+PROP10325,Arun Devi,Hill View,Commercial,3380,110556.21,101521.91,1443.0,Paid,2023-02-26,2023-02-28,Cash,2023,16.2,7607.5,Officer G. Arun
+PROP10326,Ramesh Rajan,Uptown,Residential,2374,56890.27,9065.83,53059.64,Overdue,2023-07-13,2023-03-24,Cash,2023,5607.15,371.95,Officer F. Lakshmi
+PROP10327,Lakshmi Priyan,River Side,Commercial,3592,115541.76,63224.07,46907.69,Pending,2026-03-31,2026-06-08,Cash,2026,607.17,6017.17,Officer E. Suresh
+PROP10328,Divya Devi,East,Commercial,4013,134153.99,2349.94,146458.98,Overdue,2026-03-31,2026-07-28,Online,2026,19583.64,4928.71,Officer C. Rajan
+PROP10329,Swetha Balan,Hill View,Residential,1477,25913.44,23759.62,593.27,Paid,2026-02-23,2026-02-16,Cash,2026,8.25,1568.8,Officer F. Lakshmi
+PROP10330,Lakshmi Sankar,South,Commercial,2480,99690.0,89216.99,3597.13,Paid,2024-07-30,2024-08-01,Cash,2024,67.16,6943.04,Officer E. Suresh
+PROP10331,Meena Priyan,North,Residential,2241,49098.74,11191.24,43441.6,Overdue,2026-03-06,2025-12-14,Cash,2025,5948.39,414.29,Officer G. Arun
+PROP10332,Nandhini Prakash,Harbor,Residential,1761,37458.9,12868.52,22484.94,Pending,2025-11-05,2025-10-21,Online,2025,784.82,2890.26,Officer H. Divya
+PROP10333,Karthik Anand,North,Residential,2259,51273.6,46550.96,1490.72,Paid,2024-04-22,2024-05-04,Online,2024,41.03,3272.95,Officer B. Priya
+PROP10334,Gayathri Vasu,South,Residential,1465,31249.4,29204.65,310.02,Paid,2026-03-31,2026-08-23,Cheque,2026,4.98,1739.71,Officer G. Arun
+PROP10335,Lakshmi Kumar,South,Residential,1632,31872.8,28923.96,1304.59,Paid,2023-08-09,2023-07-23,Cash,2023,24.08,1668.33,Officer E. Suresh
+PROP10336,Divya Mohan,South,Residential,1598,35130.01,32329.45,327.07,Paid,2026-03-31,2026-09-27,Cash,2026,6.45,2479.94,Officer B. Priya
+PROP10337,Divya Mani,Market Ward,Residential,1760,49597.97,45116.37,2017.59,Paid,2025-03-26,2025-04-04,Online,2025,54.26,2518.27,Officer H. Divya
+PROP10338,Meena Krishnan,Harbor,Residential,2026,40149.41,39226.03,901.03,Paid,2024-02-09,2024-02-21,Cash,2024,18.14,40.49,Officer C. Rajan
+PROP10339,Manoj Kumar,Central,Residential,2089,35759.79,34973.87,256.37,Paid,2024-04-24,2024-04-27,Online,2024,6.59,536.14,Officer F. Lakshmi
+PROP10340,Gayathri Subramanian,Hill View,Residential,1962,44606.78,42335.2,1180.2,Paid,2022-08-11,2022-07-27,Cheque,2022,30.39,1121.77,Officer D. Meena
+PROP10341,Pavithra Krishnan,South,Residential,739,19784.05,1170.93,20712.54,Overdue,2022-12-31,2022-09-19,Cheque,2022,2629.96,530.54,Officer C. Rajan
+PROP10342,Meena Anand,Industrial Belt,Residential,1496,36825.47,34569.24,1575.83,Paid,2023-04-24,2023-04-26,Cheque,2023,26.28,706.68,Officer G. Arun
+PROP10343,Dinesh Mani,Market Ward,Residential,2607,60783.61,17396.54,46530.82,Overdue,2026-03-31,2026-05-11,Online,2026,4857.24,1713.49,Officer G. Arun
+PROP10344,Gayathri Subramanian,River Side,Residential,1638,46165.07,10815.16,38337.5,Overdue,2024-10-16,2024-09-15,Cheque,2024,3453.91,466.32,Officer G. Arun
+PROP10345,Meena Subramanian,East,Residential,1567,30433.03,8753.76,23101.74,Overdue,2026-03-31,2026-10-25,Online,2026,1975.57,553.1,Officer B. Priya
+PROP10346,Divya Mani,River Side,Industrial,5661,175767.5,73017.41,97512.68,Pending,2025-06-19,2025-05-13,Cheque,2025,1971.23,7208.64,Officer H. Divya
+PROP10347,Priya Devi,Central,Residential,2056,54991.71,33438.0,18501.28,Pending,2026-03-31,2026-10-22,Cash,2026,416.22,3468.65,Officer F. Lakshmi
+PROP10348,Anitha Kumar,Lake Zone,Residential,1889,51199.32,46729.99,2214.97,Paid,2024-06-10,2024-06-01,Cash,2024,41.17,2295.53,Officer H. Divya
+PROP10349,Meena Mani,West,Residential,2353,50969.36,14868.02,33118.15,Pending,2025-07-18,2025-06-09,Cheque,2025,999.76,3982.95,Officer B. Priya
+PROP10350,Dinesh Selvi,West,Industrial,5243,112954.84,43749.7,64132.17,Pending,2026-01-09,2025-12-16,Online,2025,3223.13,8296.1,Officer C. Rajan
+PROP10351,Karthik Krishnan,Lake Zone,Residential,2056,52312.74,52140.25,99.51,Paid,2023-09-13,2023-09-19,Online,2023,2.38,75.36,Officer D. Meena
+PROP10352,Priya Selvi,North,Industrial,5062,130984.07,39109.79,95461.09,Overdue,2023-08-14,2023-05-12,Cash,2023,6536.79,2949.98,Officer B. Priya
+PROP10353,Arun Mohan,Uptown,Residential,1983,31889.55,31011.71,859.76,Paid,2025-04-08,2025-03-28,Online,2025,13.56,31.64,Officer E. Suresh
+PROP10354,Karthik Krishnan,North,Residential,2719,59724.02,15162.52,45965.38,Overdue,2023-12-22,2023-10-25,Cheque,2023,2836.87,1432.99,Officer D. Meena
+PROP10355,Dinesh Krishnan,Market Ward,Residential,2275,57729.17,55183.21,2237.73,Paid,2022-10-27,2022-11-01,Cheque,2022,56.48,364.71,Officer A. Kumar
+PROP10356,Anitha Krishnan,Hill View,Commercial,4739,120070.28,84364.12,27087.45,Pending,2025-01-20,2024-12-23,Cash,2024,943.09,9561.8,Officer F. Lakshmi
+PROP10357,Manoj Krishnan,West,Residential,1336,25711.67,18192.29,6474.28,Pending,2026-03-31,2026-10-13,Cheque,2026,331.4,1376.5,Officer F. Lakshmi
+PROP10358,Gayathri Sankar,Hill View,Residential,1919,43378.73,40454.53,1457.23,Paid,2024-10-27,2024-11-04,Cheque,2024,26.74,1493.71,Officer F. Lakshmi
+PROP10359,Vignesh Krishnan,Market Ward,Commercial,3660,143044.75,133588.56,2563.69,Paid,2024-04-04,2024-04-05,Cheque,2024,54.78,6947.28,Officer G. Arun
+PROP10360,Rahul Sankar,East,Commercial,4436,158140.02,5532.28,161635.7,Overdue,2025-07-29,2025-05-09,Cash,2025,15509.98,6482.02,Officer A. Kumar
+PROP10361,Ramesh Priyan,Hill View,Commercial,5153,205844.97,188820.42,4887.75,Paid,2024-12-08,2024-12-23,Cheque,2024,108.41,12245.21,Officer F. Lakshmi
+PROP10362,Santhosh Krishnan,East,Commercial,3041,78334.43,74060.5,2028.18,Paid,2026-03-02,2026-03-10,Cheque,2026,21.89,2267.64,Officer C. Rajan
+PROP10363,Rahul Sankar,South,Residential,1585,42990.96,39671.7,1698.3,Paid,2024-01-07,2023-12-28,Cash,2023,36.91,1657.87,Officer E. Suresh
+PROP10364,Ramesh Krishnan,Industrial Belt,Commercial,2576,75031.1,18220.22,54267.84,Pending,2025-03-07,2025-01-28,Cheque,2025,557.68,3100.72,Officer B. Priya
+PROP10365,Pavithra Vasu,West,Residential,1645,42519.31,39335.03,1481.67,Paid,2025-09-14,2025-09-10,Online,2025,41.25,1743.86,Officer D. Meena
+PROP10366,Rahul Subramanian,Hill View,Industrial,4422,117508.62,4450.82,118135.68,Overdue,2025-05-03,2025-03-11,Online,2025,10878.73,5800.85,Officer H. Divya
+PROP10367,Rahul Sankar,East,Residential,2338,50941.37,44858.87,2068.01,Paid,2022-01-20,2022-01-15,Cheque,2022,31.55,4046.04,Officer C. Rajan
+PROP10368,Pavithra Anand,South,Residential,1810,36730.25,35358.41,168.07,Paid,2025-11-26,2025-11-14,Online,2025,3.98,1207.75,Officer A. Kumar
+PROP10369,Gayathri Mohan,Lake Zone,Residential,1009,29853.29,15.28,31678.27,Overdue,2022-08-18,2022-06-25,Online,2022,3801.5,1961.24,Officer A. Kumar
+PROP10370,Anitha Mohan,Lake Zone,Industrial,6563,138546.46,135155.14,2796.4,Paid,2024-03-09,2024-03-04,Online,2024,64.83,659.75,Officer A. Kumar
+PROP10371,Divya Krishnan,Industrial Belt,Commercial,2958,95114.55,91457.08,2805.05,Paid,2026-03-31,2026-09-11,Cash,2026,68.48,920.9,Officer H. Divya
+PROP10372,Nandhini Anand,West,Residential,1354,21050.72,20393.67,60.98,Paid,2025-01-14,2025-01-08,Cheque,2025,1.39,597.46,Officer A. Kumar
+PROP10373,Ramesh Prakash,East,Residential,1254,27045.13,25557.58,113.77,Paid,2022-07-20,2022-07-21,Cheque,2022,2.48,1376.26,Officer A. Kumar
+PROP10374,Meena Sankar,North,Residential,2505,65815.23,64862.55,321.51,Paid,2022-06-30,2022-07-15,Cheque,2022,3.6,634.77,Officer C. Rajan
+PROP10375,Dinesh Priyan,Market Ward,Residential,1228,20185.7,19202.72,517.44,Paid,2024-07-03,2024-07-22,Cheque,2024,10.91,476.45,Officer C. Rajan
+PROP10376,Keerthana Mani,South,Residential,1854,28105.63,25967.77,903.46,Paid,2026-02-04,2026-02-10,Cheque,2026,21.68,1256.08,Officer D. Meena
+PROP10377,Vignesh Mani,River Side,Industrial,6660,209856.66,191364.58,7309.97,Paid,2024-11-29,2024-12-14,Online,2024,116.01,11298.12,Officer H. Divya
+PROP10378,Rahul Mohan,North,Residential,2013,50196.03,46572.77,428.55,Paid,2022-02-25,2022-02-27,Cheque,2022,11.33,3206.04,Officer B. Priya
+PROP10379,Meena Vasu,Central,Residential,1732,34577.42,32881.48,685.35,Paid,2025-05-04,2025-05-09,Online,2025,16.14,1026.73,Officer E. Suresh
+PROP10380,Nandhini Anand,Market Ward,Residential,2205,51645.24,25901.75,25483.26,Pending,2022-03-03,2022-02-28,Online,2022,429.17,689.4,Officer C. Rajan
+PROP10381,Lakshmi Balan,Uptown,Industrial,4999,112974.27,105192.29,1977.77,Paid,2026-03-31,2026-05-24,Online,2026,32.7,5836.91,Officer G. Arun
+PROP10382,Harish Selvi,Central,Commercial,3901,100852.93,23306.28,84992.42,Overdue,2025-09-10,2025-07-21,Online,2025,9956.75,2510.98,Officer C. Rajan
+PROP10383,Priya Mani,East,Residential,1182,33559.31,30348.75,1389.58,Paid,2026-03-31,2026-08-26,Cash,2026,26.86,1847.84,Officer F. Lakshmi
+PROP10384,Swetha Kumar,Market Ward,Industrial,4629,97899.48,87567.51,2811.82,Paid,2023-08-15,2023-08-16,Online,2023,29.99,7550.14,Officer E. Suresh
+PROP10385,Rahul Kumar,Lake Zone,Commercial,3120,83496.88,41192.85,38163.99,Pending,2026-03-31,2026-12-19,Cheque,2026,911.28,5051.32,Officer F. Lakshmi
+PROP10386,Santhosh Prakash,Lake Zone,Commercial,2866,111196.98,45018.72,60813.3,Pending,2022-08-22,2022-07-22,Cash,2022,3138.66,8503.62,Officer G. Arun
+PROP10387,Suresh Mani,River Side,Industrial,6925,249614.89,111452.52,122452.17,Pending,2026-01-12,2026-01-01,Cheque,2026,3482.9,19193.1,Officer H. Divya
+PROP10388,Pavithra Mani,East,Residential,1984,39357.68,38004.93,885.48,Paid,2025-05-23,2025-06-08,Online,2025,18.07,485.34,Officer G. Arun
+PROP10389,Harish Mani,West,Residential,2119,43028.38,40438.93,1715.67,Paid,2025-10-05,2025-10-15,Online,2025,18.92,892.7,Officer H. Divya
+PROP10390,Arun Rajan,Harbor,Residential,2050,39110.58,7044.08,31995.6,Overdue,2026-03-31,2026-09-01,Cheque,2026,2952.87,3023.77,Officer E. Suresh
+PROP10391,Santhosh Prakash,West,Commercial,2234,73432.19,9922.35,71507.81,Overdue,2025-08-09,2025-06-12,Cash,2025,10870.04,2872.07,Officer F. Lakshmi
+PROP10392,Gayathri Anand,Hill View,Residential,1919,51066.62,47816.07,937.43,Paid,2024-12-22,2024-12-15,Online,2024,12.97,2326.09,Officer F. Lakshmi
+PROP10393,Nandhini Mani,Market Ward,Industrial,4795,135870.53,133155.05,246.68,Paid,2024-09-12,2024-09-17,Cash,2024,6.76,2475.56,Officer C. Rajan
+PROP10394,Keerthana Rajan,Central,Residential,1747,43030.64,38295.56,1785.17,Paid,2023-02-22,2023-02-28,Cheque,2023,44.92,2994.83,Officer F. Lakshmi
+PROP10395,Meena Anand,Harbor,Residential,1934,38800.01,1868.04,37929.57,Overdue,2026-03-31,2026-02-25,Cheque,2026,3927.91,2930.31,Officer C. Rajan
+PROP10396,Pavithra Kumar,River Side,Commercial,2891,117919.29,66219.33,44806.54,Pending,2026-03-31,2026-07-27,Online,2026,1252.89,8146.31,Officer C. Rajan
+PROP10397,Suresh Rajan,Harbor,Commercial,2384,88900.0,14692.14,79694.72,Overdue,2026-03-31,2026-06-17,Cheque,2026,9123.05,3636.19,Officer D. Meena
+PROP10398,Vignesh Subramanian,Uptown,Industrial,4550,159908.08,153359.91,1367.83,Paid,2025-03-21,2025-03-05,Cash,2025,33.74,5214.08,Officer F. Lakshmi
+PROP10399,Gayathri Sankar,West,Residential,2077,35175.58,16828.34,16778.8,Pending,2026-03-31,2026-12-10,Online,2026,834.65,2403.09,Officer C. Rajan
+PROP10400,Santhosh Prakash,Lake Zone,Residential,1844,46421.82,41950.86,1214.05,Paid,2022-07-01,2022-06-18,Cheque,2022,24.05,3280.96,Officer E. Suresh
+PROP10401,Keerthana Anand,North,Residential,2127,33388.56,31114.15,447.88,Paid,2022-06-27,2022-07-05,Online,2022,10.43,1836.96,Officer E. Suresh
+PROP10402,Vignesh Devi,North,Commercial,3375,90406.17,86953.12,872.01,Paid,2024-04-11,2024-04-25,Online,2024,13.37,2594.41,Officer D. Meena
+PROP10403,Gayathri Subramanian,West,Residential,2276,40489.38,37783.36,323.79,Paid,2024-12-09,2024-12-22,Cheque,2024,7.84,2390.07,Officer F. Lakshmi
+PROP10404,Gayathri Kumar,North,Commercial,3661,100875.45,61074.06,35219.05,Pending,2023-11-26,2023-10-28,Online,2023,1622.89,6205.23,Officer F. Lakshmi
+PROP10405,Ramesh Prakash,Lake Zone,Residential,1975,32931.88,31757.83,987.07,Paid,2023-05-20,2023-05-15,Online,2023,17.59,204.57,Officer B. Priya
+PROP10406,Harish Kumar,Harbor,Residential,2335,36958.11,26920.84,10266.24,Pending,2024-03-23,2024-03-06,Online,2024,557.15,328.18,Officer F. Lakshmi
+PROP10407,Manoj Priyan,East,Residential,853,15982.19,10091.08,4936.26,Pending,2024-11-12,2024-10-02,Cheque,2024,61.0,1015.85,Officer E. Suresh
+PROP10408,Pavithra Anand,Hill View,Residential,1906,31067.21,29169.08,1182.41,Paid,2022-12-27,2022-12-11,Online,2022,18.19,733.91,Officer C. Rajan
+PROP10409,Keerthana Prakash,River Side,Residential,2214,42657.9,26568.04,16221.52,Pending,2024-04-29,2024-04-07,Cash,2024,903.01,771.35,Officer E. Suresh
+PROP10410,Dinesh Anand,Hill View,Residential,1703,38642.96,35033.45,1651.45,Paid,2026-03-31,2026-11-01,Cheque,2026,44.63,2002.69,Officer D. Meena
+PROP10411,Priya Sankar,Uptown,Residential,600,16554.54,16198.28,265.08,Paid,2022-06-23,2022-07-09,Cash,2022,3.88,95.06,Officer H. Divya
+PROP10412,Pavithra Kumar,Central,Industrial,5639,182219.6,166684.91,3892.77,Paid,2023-05-31,2023-06-17,Cheque,2023,77.84,11719.76,Officer A. Kumar
+PROP10413,Karthik Mohan,Market Ward,Residential,1996,37676.62,1724.64,39852.18,Overdue,2024-01-09,2023-11-14,Cheque,2023,4757.04,856.84,Officer G. Arun
+PROP10414,Karthik Priyan,Market Ward,Residential,1545,27254.86,25234.46,1354.79,Paid,2025-12-06,2025-12-11,Cash,2025,26.85,692.46,Officer B. Priya
+PROP10415,Ramesh Mani,West,Industrial,4973,166765.49,113538.62,51222.9,Pending,2025-08-12,2025-07-15,Cash,2025,1288.97,3292.94,Officer A. Kumar
+PROP10416,Harish Sankar,South,Residential,1877,31054.31,22957.89,7615.24,Pending,2026-02-28,2026-02-25,Cheque,2026,190.57,671.75,Officer B. Priya
+PROP10417,Nandhini Vasu,River Side,Residential,1931,42591.1,41231.28,75.06,Paid,2024-10-15,2024-10-03,Cash,2024,0.87,1285.63,Officer A. Kumar
+PROP10418,Pavithra Devi,River Side,Residential,1896,45391.04,9740.08,39190.18,Overdue,2025-10-28,2025-09-10,Cash,2025,4946.88,1407.66,Officer F. Lakshmi
+PROP10419,Arun Prakash,River Side,Residential,2282,63087.95,39142.73,19623.44,Pending,2022-02-23,2022-01-19,Cheque,2022,476.8,4798.58,Officer B. Priya
+PROP10420,Divya Mohan,Lake Zone,Commercial,4312,115557.37,1848.46,118874.88,Overdue,2024-07-18,2024-04-14,Online,2024,11120.87,5954.9,Officer C. Rajan
+PROP10421,Lakshmi Mohan,Hill View,Commercial,3200,101973.08,47249.21,54530.41,Pending,2023-03-15,2023-02-06,Online,2023,1510.57,1704.03,Officer H. Divya
+PROP10422,Gayathri Rajan,Central,Commercial,3741,97639.38,70157.86,25500.54,Pending,2024-03-10,2024-02-07,Cash,2024,1272.4,3253.38,Officer F. Lakshmi
+PROP10423,Suresh Sankar,Market Ward,Residential,2111,46858.7,10924.64,39794.53,Overdue,2024-12-12,2024-10-03,Cash,2024,4669.22,808.75,Officer H. Divya
+PROP10424,Rahul Ravi,Market Ward,Residential,1230,22829.95,21356.97,287.44,Paid,2026-03-31,2026-03-19,Online,2026,4.61,1190.15,Officer A. Kumar
+PROP10425,Rahul Mohan,West,Commercial,2129,76986.36,68955.97,2591.86,Paid,2025-06-06,2025-05-27,Cash,2025,44.22,5482.75,Officer H. Divya
+PROP10426,Manoj Balan,Central,Residential,2621,39634.43,15600.6,23557.8,Pending,2022-04-08,2022-03-21,Online,2022,1159.64,1635.67,Officer D. Meena
+PROP10427,Vignesh Priyan,Market Ward,Residential,1685,36279.32,34035.14,710.39,Paid,2022-01-10,2022-01-28,Cheque,2022,7.17,1540.96,Officer G. Arun
+PROP10428,Ramesh Mohan,North,Residential,1302,31278.27,19682.32,10560.74,Pending,2026-03-31,2026-09-16,Cash,2026,263.54,1298.75,Officer G. Arun
+PROP10429,Anitha Vasu,Hill View,Commercial,3843,130153.53,122513.14,6494.01,Paid,2024-03-04,2024-03-15,Cheque,2024,160.88,1307.26,Officer A. Kumar
+PROP10430,Anitha Mani,Hill View,Commercial,3846,143134.26,133211.43,6990.9,Paid,2026-03-31,2026-03-15,Cheque,2026,109.19,3041.12,Officer C. Rajan
+PROP10431,Pavithra Balan,North,Residential,1850,36172.29,34902.12,1295.28,Paid,2025-03-28,2025-04-03,Cheque,2025,29.03,3.92,Officer F. Lakshmi
+PROP10432,Harish Selvi,Industrial Belt,Industrial,7413,268966.09,267096.78,1396.55,Paid,2022-12-01,2022-11-11,Cash,2022,34.94,507.7,Officer E. Suresh
+PROP10433,Ramesh Prakash,Hill View,Residential,1688,33860.03,13032.99,21110.19,Pending,2025-06-24,2025-06-19,Cheque,2025,461.1,177.95,Officer E. Suresh
+PROP10434,Harish Vasu,West,Residential,2544,55004.85,15066.65,40044.56,Pending,2024-07-25,2024-06-16,Online,2024,2191.31,2084.95,Officer C. Rajan
+PROP10435,Manoj Devi,West,Residential,1810,47167.16,44013.92,1798.07,Paid,2024-04-02,2024-04-05,Cheque,2024,24.68,1379.85,Officer D. Meena
+PROP10436,Keerthana Anand,Uptown,Commercial,3407,93366.73,85685.18,1869.47,Paid,2025-12-06,2025-11-16,Cash,2025,23.88,5835.96,Officer A. Kumar
+PROP10437,Anitha Kumar,East,Residential,2049,42437.94,40195.01,1399.11,Paid,2023-03-25,2023-03-21,Online,2023,38.57,882.39,Officer C. Rajan
+PROP10438,Vignesh Vasu,East,Residential,2370,44526.88,27900.15,13632.32,Pending,2025-12-01,2025-10-19,Cash,2025,176.41,3170.82,Officer B. Priya
+PROP10439,Dinesh Selvi,Hill View,Industrial,4314,101316.82,8214.29,99473.02,Overdue,2025-06-22,2025-03-08,Online,2025,10663.57,4293.08,Officer C. Rajan
+PROP10440,Swetha Sankar,River Side,Residential,2844,63929.4,45904.17,17168.49,Pending,2024-09-04,2024-08-20,Cash,2024,548.19,1404.93,Officer G. Arun
+PROP10441,Suresh Rajan,North,Residential,694,11493.22,811.48,10950.01,Overdue,2026-03-31,2026-11-14,Online,2026,677.93,409.66,Officer C. Rajan
+PROP10442,Pavithra Vasu,Hill View,Residential,2566,67798.22,63032.12,471.1,Paid,2026-03-31,2026-09-25,Cheque,2026,6.89,4301.89,Officer A. Kumar
+PROP10443,Keerthana Prakash,Harbor,Residential,1000,23008.54,22442.09,444.73,Paid,2023-01-01,2022-12-17,Cash,2022,12.8,134.52,Officer F. Lakshmi
+PROP10444,Ramesh Anand,Lake Zone,Industrial,6000,143109.61,132341.71,384.49,Paid,2026-02-07,2026-02-14,Online,2026,10.91,10394.32,Officer E. Suresh
+PROP10445,Swetha Vasu,River Side,Residential,2012,47841.69,31337.13,15007.63,Pending,2023-01-24,2023-01-23,Cheque,2023,328.33,1825.26,Officer B. Priya
+PROP10446,Santhosh Kumar,Harbor,Commercial,3217,114348.05,110405.48,2516.64,Paid,2024-06-24,2024-07-12,Cash,2024,62.42,1488.35,Officer E. Suresh
+PROP10447,Gayathri Subramanian,Hill View,Residential,1643,25643.86,9193.73,15157.03,Pending,2024-12-10,2024-11-13,Cheque,2024,607.0,1900.1,Officer H. Divya
+PROP10448,Lakshmi Balan,River Side,Residential,1799,32249.36,29653.91,412.39,Paid,2024-05-23,2024-05-19,Cheque,2024,4.85,2187.91,Officer B. Priya
+PROP10449,Anitha Selvi,Lake Zone,Industrial,4832,137961.97,131795.22,4946.09,Paid,2022-03-31,2022-04-17,Cheque,2022,87.25,1307.91,Officer A. Kumar
+PROP10450,Lakshmi Subramanian,Market Ward,Residential,1766,50173.6,13315.86,40514.19,Overdue,2022-06-09,2022-03-16,Online,2022,3836.72,180.27,Officer B. Priya
+PROP10451,Vignesh Mohan,Uptown,Residential,2509,68508.09,8167.64,66011.69,Overdue,2023-03-04,2022-12-13,Cheque,2022,8834.25,3163.01,Officer E. Suresh
+PROP10452,Swetha Kumar,East,Residential,1499,29103.42,6496.7,23706.23,Overdue,2025-04-13,2025-01-07,Cash,2025,1934.38,834.87,Officer D. Meena
+PROP10453,Priya Anand,Hill View,Residential,1807,30801.09,10906.97,20861.76,Pending,2023-10-30,2023-10-06,Online,2023,1056.39,88.75,Officer A. Kumar
+PROP10454,Lakshmi Rajan,Central,Commercial,2341,72492.05,67171.98,1989.09,Paid,2024-11-13,2024-11-13,Cheque,2024,42.06,3373.04,Officer B. Priya
+PROP10455,Karthik Prakash,Central,Commercial,4655,135202.08,125195.34,345.43,Paid,2026-03-31,2026-10-12,Cheque,2026,9.36,9670.67,Officer D. Meena
+PROP10456,Manoj Vasu,Harbor,Residential,1852,40041.82,37548.31,981.28,Paid,2024-03-30,2024-03-14,Cash,2024,13.64,1525.87,Officer F. Lakshmi
+PROP10457,Meena Anand,River Side,Industrial,3771,100627.95,28965.37,70937.04,Pending,2026-03-31,2026-10-09,Cheque,2026,941.47,1667.01,Officer H. Divya
+PROP10458,Anitha Anand,Uptown,Industrial,5872,209116.65,57405.02,168083.76,Overdue,2025-12-18,2025-11-15,Cash,2025,23221.32,6849.19,Officer B. Priya
+PROP10459,Vignesh Rajan,Harbor,Residential,2417,60304.22,59203.17,377.38,Paid,2023-11-12,2023-11-23,Cheque,2023,7.68,731.35,Officer A. Kumar
+PROP10460,Vignesh Mohan,Central,Residential,1264,24819.3,1107.41,27226.98,Overdue,2024-05-18,2024-02-18,Cash,2024,3589.69,74.6,Officer F. Lakshmi
+PROP10461,Dinesh Vasu,Hill View,Residential,1462,39283.37,36993.47,1353.39,Paid,2023-09-01,2023-08-24,Online,2023,19.49,956.0,Officer D. Meena
+PROP10462,Dinesh Mani,West,Commercial,3230,82107.56,72818.48,3006.6,Paid,2024-04-09,2024-03-25,Cheque,2024,68.35,6350.83,Officer A. Kumar
+PROP10463,Gayathri Kumar,Industrial Belt,Residential,2133,42845.74,10408.38,36271.72,Overdue,2024-11-19,2024-08-19,Online,2024,4949.36,1115.0,Officer E. Suresh
+PROP10464,Harish Mohan,Hill View,Residential,2031,35400.47,9273.87,27772.45,Overdue,2026-03-31,2026-07-16,Cheque,2026,4200.18,2554.33,Officer F. Lakshmi
+PROP10465,Harish Mani,Market Ward,Commercial,2662,93180.03,90486.32,2159.88,Paid,2025-02-23,2025-02-23,Online,2025,51.01,584.84,Officer D. Meena
+PROP10466,Harish Ravi,South,Residential,2511,44989.2,42785.66,103.57,Paid,2026-03-31,2026-05-06,Cheque,2026,1.11,2101.08,Officer F. Lakshmi
+PROP10467,Nandhini Devi,Industrial Belt,Residential,2125,41741.61,37447.66,1795.06,Paid,2026-01-02,2025-12-25,Cash,2025,35.68,2534.57,Officer C. Rajan
+PROP10468,Ramesh Devi,Hill View,Commercial,1847,61897.78,42758.32,15171.14,Pending,2023-01-14,2022-12-09,Cash,2022,651.36,4619.68,Officer G. Arun
+PROP10469,Dinesh Devi,Lake Zone,Residential,1639,45380.4,42438.36,300.1,Paid,2022-04-03,2022-03-14,Cheque,2022,4.58,2646.52,Officer F. Lakshmi
+PROP10470,Pavithra Krishnan,Central,Residential,2697,65451.87,61529.4,2176.73,Paid,2026-01-07,2026-01-13,Cash,2026,62.52,1808.26,Officer H. Divya
+PROP10471,Meena Selvi,Lake Zone,Residential,2019,49472.53,44572.47,1171.94,Paid,2024-06-29,2024-06-18,Online,2024,20.28,3748.4,Officer G. Arun
+PROP10472,Meena Balan,Market Ward,Industrial,6412,149790.25,67761.27,74052.5,Pending,2023-11-23,2023-10-19,Online,2023,824.52,8801.0,Officer E. Suresh
+PROP10473,Nandhini Balan,Market Ward,Residential,1041,28373.45,22526.49,4664.6,Pending,2025-03-15,2025-02-13,Cheque,2025,57.97,1240.33,Officer C. Rajan
+PROP10474,Lakshmi Sankar,Uptown,Residential,1621,36964.78,2159.1,37286.44,Overdue,2026-03-31,2026-10-13,Online,2026,5031.75,2550.99,Officer C. Rajan
+PROP10475,Rahul Mohan,Uptown,Residential,723,16523.89,7111.69,9429.83,Pending,2025-01-04,2024-12-09,Cash,2024,225.53,207.9,Officer H. Divya
+PROP10476,Nandhini Priyan,Hill View,Residential,2348,61624.83,55534.9,2210.95,Paid,2025-06-29,2025-07-06,Cheque,2025,48.65,3927.63,Officer E. Suresh
+PROP10477,Karthik Mohan,East,Residential,2405,60386.53,54421.94,2765.27,Paid,2022-02-04,2022-02-16,Cheque,2022,56.82,3256.14,Officer B. Priya
+PROP10478,Meena Krishnan,Hill View,Residential,1930,35868.85,34196.02,671.02,Paid,2025-04-18,2025-05-08,Online,2025,11.01,1012.82,Officer C. Rajan
+PROP10479,Santhosh Mani,East,Residential,1485,26818.73,25462.4,760.86,Paid,2024-07-15,2024-06-28,Cash,2024,17.62,613.09,Officer H. Divya
+PROP10480,Suresh Priyan,River Side,Residential,2566,46972.21,37213.24,8705.45,Pending,2026-03-31,2026-08-21,Cash,2026,351.59,1405.11,Officer E. Suresh
+PROP10481,Nandhini Selvi,River Side,Residential,2358,41443.52,37203.54,1777.48,Paid,2022-08-01,2022-08-10,Online,2022,27.23,2489.73,Officer A. Kumar
+PROP10482,Santhosh Mani,East,Residential,2524,46581.26,12470.63,31551.77,Pending,2025-10-03,2025-09-01,Cash,2025,1094.48,3653.34,Officer E. Suresh
+PROP10483,Arun Anand,Harbor,Commercial,2992,111507.08,104215.95,3583.34,Paid,2026-03-31,2026-04-26,Cheque,2026,63.19,3770.98,Officer G. Arun
+PROP10484,Harish Mohan,East,Commercial,2368,68474.23,63420.62,2445.47,Paid,2025-07-01,2025-07-08,Cheque,2025,37.92,2646.06,Officer E. Suresh
+PROP10485,Divya Sankar,Lake Zone,Residential,1903,41350.05,13686.23,30036.6,Overdue,2024-08-29,2024-07-07,Online,2024,2622.81,250.03,Officer E. Suresh
+PROP10486,Meena Sankar,Industrial Belt,Residential,1834,31496.96,29399.59,534.0,Paid,2024-12-16,2024-12-20,Online,2024,8.07,1571.44,Officer A. Kumar
+PROP10487,Lakshmi Rajan,Central,Residential,2205,53422.47,50186.92,1939.92,Paid,2025-11-16,2025-12-01,Online,2025,41.67,1337.3,Officer F. Lakshmi
+PROP10488,Keerthana Krishnan,Industrial Belt,Industrial,3907,137988.41,131037.52,5948.85,Paid,2025-12-22,2025-12-26,Online,2025,167.06,1169.1,Officer E. Suresh
+PROP10489,Harish Rajan,River Side,Residential,2075,37827.27,35134.4,581.46,Paid,2023-05-20,2023-05-27,Cash,2023,10.37,2121.78,Officer H. Divya
+PROP10490,Anitha Priyan,North,Residential,1970,31650.03,4886.71,30691.54,Overdue,2022-12-21,2022-09-22,Cash,2022,4569.07,640.85,Officer E. Suresh
+PROP10491,Rahul Devi,Market Ward,Commercial,4211,117965.64,103862.13,4932.9,Paid,2026-03-31,2026-09-04,Cash,2026,49.65,9220.26,Officer A. Kumar
+PROP10492,Dinesh Rajan,West,Residential,1632,32348.73,24290.94,6315.09,Pending,2024-02-13,2024-01-06,Online,2024,194.04,1936.74,Officer G. Arun
+PROP10493,Anitha Kumar,North,Residential,1581,36409.05,34021.34,686.05,Paid,2025-12-27,2025-12-20,Online,2025,15.26,1716.92,Officer H. Divya
+PROP10494,Karthik Sankar,Hill View,Residential,996,21263.94,7800.89,14024.51,Pending,2022-02-26,2022-01-12,Cheque,2022,716.93,155.47,Officer B. Priya
+PROP10495,Suresh Selvi,West,Residential,1408,26149.12,25314.45,721.22,Paid,2026-03-31,2026-11-25,Online,2026,17.35,130.8,Officer G. Arun
+PROP10496,Nandhini Priyan,East,Residential,1454,35143.05,34830.22,86.95,Paid,2022-08-08,2022-08-23,Online,2022,2.27,228.15,Officer C. Rajan
+PROP10497,Gayathri Balan,Uptown,Commercial,3649,145524.77,140449.39,2811.9,Paid,2024-10-24,2024-10-28,Cash,2024,68.2,2331.68,Officer E. Suresh
+PROP10498,Vignesh Prakash,Uptown,Residential,2036,49900.77,48066.98,1604.84,Paid,2026-03-31,2026-07-24,Cheque,2026,44.34,273.29,Officer D. Meena
+PROP10499,Rahul Priyan,South,Commercial,4165,120402.87,109914.57,1912.12,Paid,2026-03-31,2026-07-07,Online,2026,48.0,8624.18,Officer E. Suresh
+PROP10500,Rahul Subramanian,Market Ward,Residential,2981,61953.2,59827.9,910.84,Paid,2022-09-26,2022-09-22,Online,2022,16.59,1231.05,Officer A. Kumar
+PROP10501,Dinesh Rajan,Industrial Belt,Residential,2796,71410.12,6825.53,66654.82,Overdue,2023-02-12,2022-10-21,Cash,2022,6781.83,4711.6,Officer E. Suresh
+PROP10502,Priya Balan,West,Residential,1416,22352.1,6086.43,15897.88,Pending,2022-01-13,2022-01-07,Cash,2022,531.0,898.79,Officer A. Kumar
+PROP10503,Nandhini Prakash,Lake Zone,Industrial,4758,146968.37,50242.5,96133.46,Pending,2025-08-05,2025-06-26,Cash,2025,1282.82,1875.23,Officer A. Kumar
+PROP10504,Karthik Mani,Central,Residential,2521,45063.39,41495.56,398.5,Paid,2023-08-23,2023-09-04,Online,2023,9.23,3178.56,Officer D. Meena
+PROP10505,Santhosh Sankar,West,Residential,1634,30825.46,28869.09,698.11,Paid,2023-10-14,2023-09-24,Cheque,2023,11.76,1270.02,Officer F. Lakshmi
+PROP10506,Manoj Priyan,Market Ward,Residential,1493,32297.54,29210.92,1076.85,Paid,2022-03-16,2022-03-26,Cheque,2022,29.61,2039.38,Officer C. Rajan
+PROP10507,Gayathri Ravi,Industrial Belt,Industrial,5236,137693.29,39052.51,94656.82,Overdue,2024-12-02,2024-09-11,Cheque,2024,6382.92,10366.88,Officer G. Arun
+PROP10508,Rahul Ravi,West,Residential,1963,40276.71,37097.47,1600.42,Paid,2023-08-05,2023-07-25,Cash,2023,42.34,1621.16,Officer H. Divya
+PROP10509,Harish Kumar,Lake Zone,Residential,2260,59545.64,56334.62,1133.55,Paid,2024-10-10,2024-10-01,Online,2024,14.78,2092.25,Officer E. Suresh
+PROP10510,Anitha Mohan,Uptown,Residential,2041,46558.82,42280.18,1714.8,Paid,2024-09-21,2024-09-17,Online,2024,20.92,2584.76,Officer A. Kumar
+PROP10511,Manoj Balan,East,Residential,2287,47537.33,44903.75,2346.66,Paid,2024-10-10,2024-10-08,Cheque,2024,30.84,317.76,Officer G. Arun
+PROP10512,Ramesh Vasu,West,Commercial,4026,155837.8,144647.61,6871.34,Paid,2024-08-24,2024-08-06,Online,2024,97.86,4416.71,Officer E. Suresh
+PROP10513,Priya Priyan,Hill View,Residential,3013,51870.49,4118.87,50112.04,Overdue,2022-09-05,2022-06-12,Cash,2022,3983.07,1622.65,Officer B. Priya
+PROP10514,Anitha Priyan,Market Ward,Commercial,3589,145144.81,69265.1,71596.33,Pending,2022-11-29,2022-11-25,Cash,2022,2182.86,6466.24,Officer A. Kumar
+PROP10515,Rahul Prakash,Hill View,Residential,2735,62778.75,58495.05,1820.55,Paid,2026-03-31,2026-12-08,Cash,2026,48.57,2511.72,Officer B. Priya
+PROP10516,Anitha Subramanian,Central,Commercial,3550,124493.37,120911.99,2462.13,Paid,2023-03-12,2023-03-11,Cheque,2023,30.02,1149.27,Officer G. Arun
+PROP10517,Vignesh Rajan,Harbor,Residential,1352,31790.59,30633.36,162.89,Paid,2023-02-24,2023-03-16,Cheque,2023,2.26,996.6,Officer D. Meena
+PROP10518,Gayathri Ravi,Lake Zone,Residential,1595,34855.38,25256.3,9676.99,Pending,2023-03-02,2023-02-09,Cheque,2023,128.45,50.54,Officer B. Priya
+PROP10519,Meena Sankar,Harbor,Residential,3110,71280.35,66379.12,3541.55,Paid,2024-04-20,2024-04-11,Online,2024,84.59,1444.27,Officer F. Lakshmi
+PROP10520,Swetha Mani,Industrial Belt,Residential,1244,30510.93,28282.71,227.71,Paid,2025-01-31,2025-01-27,Cheque,2025,4.4,2004.91,Officer B. Priya
+PROP10521,Meena Priyan,North,Residential,2348,47096.6,13552.9,33838.49,Overdue,2026-03-31,2026-03-28,Online,2026,3516.1,3221.31,Officer F. Lakshmi
+PROP10522,Meena Krishnan,Industrial Belt,Residential,1487,24801.83,23093.51,115.58,Paid,2024-04-08,2024-04-24,Cash,2024,1.6,1594.34,Officer H. Divya
+PROP10523,Swetha Priyan,East,Commercial,3963,157361.22,3869.78,160597.64,Overdue,2022-10-24,2022-07-19,Online,2022,15267.81,8161.61,Officer E. Suresh
+PROP10524,Lakshmi Kumar,Central,Residential,676,18868.64,16980.59,389.1,Paid,2026-03-31,2026-05-02,Cash,2026,6.29,1505.24,Officer E. Suresh
+PROP10525,Nandhini Mani,South,Residential,1482,28251.06,26681.37,752.38,Paid,2025-04-23,2025-04-13,Cash,2025,17.96,835.27,Officer B. Priya
+PROP10526,Lakshmi Mohan,River Side,Industrial,3853,121944.27,117095.82,4877.61,Paid,2026-03-31,2026-12-01,Cash,2026,110.75,81.59,Officer H. Divya
+PROP10527,Harish Priyan,East,Residential,1699,44938.49,40961.32,2056.36,Paid,2024-07-07,2024-06-21,Cash,2024,50.8,1971.61,Officer A. Kumar
+PROP10528,Vignesh Vasu,Harbor,Industrial,5391,162969.58,151659.93,1539.42,Paid,2022-08-28,2022-09-09,Cheque,2022,30.72,9800.95,Officer C. Rajan
+PROP10529,Karthik Priyan,Harbor,Residential,2004,47559.55,45024.88,1940.82,Paid,2026-03-31,2026-11-22,Cash,2026,52.51,646.36,Officer E. Suresh
+PROP10530,Swetha Balan,Industrial Belt,Residential,1369,36981.89,21130.4,14187.89,Pending,2023-12-19,2023-11-05,Online,2023,581.1,2244.7,Officer C. Rajan
+PROP10531,Divya Priyan,Lake Zone,Industrial,5647,171438.44,162599.72,2374.91,Paid,2023-07-30,2023-07-25,Cash,2023,36.06,6499.87,Officer B. Priya
+PROP10532,Gayathri Prakash,Lake Zone,Residential,2270,39515.45,37230.82,1549.33,Paid,2024-03-11,2024-03-24,Cash,2024,28.14,763.44,Officer E. Suresh
+PROP10533,Manoj Priyan,Market Ward,Industrial,5420,125619.8,114962.98,3757.52,Paid,2024-03-25,2024-03-25,Cheque,2024,96.78,6996.08,Officer E. Suresh
+PROP10534,Swetha Ravi,Hill View,Residential,2251,54208.03,52213.01,828.15,Paid,2023-04-07,2023-04-22,Online,2023,12.46,1179.33,Officer H. Divya
+PROP10535,Nandhini Devi,Harbor,Residential,1885,35712.77,34630.36,544.65,Paid,2023-03-07,2023-03-07,Cash,2023,7.72,545.48,Officer G. Arun
+PROP10536,Anitha Priyan,Market Ward,Industrial,6119,182618.06,49329.5,142575.92,Overdue,2023-05-03,2023-02-06,Cheque,2023,18958.36,9671.0,Officer H. Divya
+PROP10537,Rahul Mani,Industrial Belt,Industrial,4494,100579.45,94845.01,2800.02,Paid,2025-08-06,2025-07-25,Cheque,2025,29.43,2963.85,Officer F. Lakshmi
+PROP10538,Harish Ravi,Lake Zone,Residential,2091,36472.51,2888.52,34954.37,Overdue,2026-03-31,2026-09-21,Cheque,2026,3935.67,2565.29,Officer B. Priya
+PROP10539,Manoj Selvi,North,Industrial,5523,144443.84,129654.51,4653.5,Paid,2023-10-05,2023-09-18,Cash,2023,126.83,10262.66,Officer A. Kumar
+PROP10540,Dinesh Krishnan,Industrial Belt,Residential,1668,48330.88,43372.07,1728.58,Paid,2024-05-14,2024-05-15,Cheque,2024,36.44,3266.67,Officer C. Rajan
+PROP10541,Manoj Mani,Market Ward,Residential,2178,58904.25,15840.11,43207.37,Pending,2026-03-23,2026-02-06,Cheque,2026,1281.24,1138.01,Officer C. Rajan
+PROP10542,Harish Subramanian,Uptown,Residential,2106,33394.74,8896.32,26546.68,Overdue,2023-10-13,2023-08-19,Cash,2023,3011.17,962.91,Officer B. Priya
+PROP10543,Vignesh Balan,Lake Zone,Residential,2340,39854.17,36713.24,721.69,Paid,2023-12-10,2023-12-24,Cheque,2023,17.77,2437.01,Officer F. Lakshmi
+PROP10544,Karthik Prakash,Lake Zone,Residential,1143,21640.23,20118.69,459.1,Paid,2026-03-31,2026-10-06,Cash,2026,10.1,1072.54,Officer C. Rajan
+PROP10545,Lakshmi Mani,East,Residential,1924,46297.72,42282.06,1242.16,Paid,2022-07-24,2022-07-10,Cash,2022,29.29,2802.79,Officer C. Rajan
+PROP10546,Meena Vasu,East,Industrial,6758,179005.53,169846.25,629.6,Paid,2022-10-10,2022-10-25,Cheque,2022,17.5,8547.18,Officer A. Kumar
+PROP10547,Swetha Vasu,Industrial Belt,Residential,1983,38774.06,35104.55,642.5,Paid,2026-03-31,2026-11-16,Cheque,2026,16.34,3043.35,Officer A. Kumar
+PROP10548,Anitha Vasu,River Side,Residential,749,20675.69,20026.2,574.44,Paid,2026-03-22,2026-04-02,Online,2026,13.19,88.24,Officer C. Rajan
+PROP10549,Priya Sankar,Hill View,Commercial,2246,89165.11,84272.99,1354.63,Paid,2024-05-29,2024-06-03,Online,2024,31.68,3569.17,Officer E. Suresh
+PROP10550,Swetha Sankar,Lake Zone,Commercial,4533,157850.57,34695.18,137168.79,Overdue,2026-03-31,2026-09-06,Cash,2026,15985.98,1972.58,Officer A. Kumar
+PROP10551,Karthik Anand,Central,Residential,2081,44673.24,39950.3,1748.28,Paid,2025-03-06,2025-02-25,Cash,2025,17.97,2992.63,Officer C. Rajan
+PROP10552,Meena Priyan,Central,Residential,1360,35608.29,25308.69,8723.06,Pending,2025-10-17,2025-09-07,Online,2025,416.5,1993.04,Officer B. Priya
+PROP10553,Ramesh Priyan,Market Ward,Residential,1821,38878.99,22793.44,15979.77,Pending,2022-09-12,2022-08-24,Cash,2022,372.25,478.03,Officer F. Lakshmi
+PROP10554,Vignesh Prakash,Hill View,Industrial,6125,216495.69,199576.27,6725.06,Paid,2024-02-29,2024-03-20,Cash,2024,73.43,10267.79,Officer H. Divya
+PROP10555,Lakshmi Vasu,Hill View,Residential,1763,30308.72,28007.7,168.75,Paid,2024-03-29,2024-04-01,Cheque,2024,3.82,2136.09,Officer D. Meena
+PROP10556,Swetha Subramanian,Harbor,Residential,1574,31272.23,10692.17,19223.96,Pending,2024-09-27,2024-09-26,Cheque,2024,860.71,2216.81,Officer D. Meena
+PROP10557,Divya Krishnan,South,Residential,2247,59012.67,34157.24,21828.65,Pending,2026-03-31,2026-09-11,Cheque,2026,1209.7,4236.48,Officer F. Lakshmi
+PROP10558,Rahul Subramanian,Lake Zone,Residential,1484,34217.52,32915.14,1144.41,Paid,2022-02-20,2022-03-07,Cash,2022,12.83,170.8,Officer A. Kumar
+PROP10559,Suresh Selvi,East,Residential,1697,26863.92,14015.24,12645.22,Pending,2026-03-31,2026-06-15,Cheque,2026,289.47,492.93,Officer A. Kumar
+PROP10560,Santhosh Krishnan,Hill View,Commercial,2528,66177.56,65309.81,90.26,Paid,2024-09-28,2024-09-18,Cash,2024,2.22,779.71,Officer B. Priya
+PROP10561,Suresh Krishnan,North,Residential,1769,35565.82,3629.47,33733.7,Overdue,2026-03-01,2025-11-18,Cheque,2025,2725.63,928.28,Officer G. Arun
+PROP10562,Lakshmi Ravi,South,Commercial,3631,96588.38,92313.14,1546.87,Paid,2024-12-15,2024-12-28,Online,2024,17.21,2745.58,Officer H. Divya
+PROP10563,Anitha Balan,Industrial Belt,Commercial,3735,100804.6,89866.93,4010.95,Paid,2024-04-16,2024-04-17,Online,2024,46.21,6972.93,Officer B. Priya
+PROP10564,Manoj Prakash,North,Commercial,2698,87831.84,83050.25,833.25,Paid,2026-02-19,2026-03-07,Cash,2026,10.48,3958.82,Officer F. Lakshmi
+PROP10565,Suresh Anand,South,Commercial,3365,92449.19,88109.72,2342.61,Paid,2026-03-31,2026-11-05,Cheque,2026,26.97,2023.83,Officer B. Priya
+PROP10566,Arun Krishnan,North,Commercial,5623,178485.41,158880.67,8006.54,Paid,2026-01-26,2026-02-11,Cheque,2026,144.44,11742.64,Officer E. Suresh
+PROP10567,Arun Ravi,Central,Residential,2669,59928.95,55816.3,393.53,Paid,2023-05-28,2023-06-07,Cash,2023,6.3,3725.42,Officer B. Priya
+PROP10568,Vignesh Devi,East,Residential,1639,38648.43,35392.57,200.03,Paid,2022-10-07,2022-10-18,Cheque,2022,3.43,3059.26,Officer F. Lakshmi
+PROP10569,Vignesh Devi,Lake Zone,Commercial,3155,116367.19,110964.23,920.44,Paid,2026-03-31,2026-04-06,Cheque,2026,15.59,4498.11,Officer H. Divya
+PROP10570,Priya Devi,North,Residential,1097,29413.76,27859.47,801.66,Paid,2022-02-08,2022-02-13,Cheque,2022,19.74,772.37,Officer H. Divya
+PROP10571,Swetha Balan,Central,Residential,1678,44115.5,25165.56,17530.62,Pending,2024-01-29,2023-12-25,Online,2023,584.33,2003.65,Officer H. Divya
+PROP10572,Ramesh Devi,South,Commercial,2930,102309.7,94716.64,3140.96,Paid,2025-03-01,2025-02-15,Cash,2025,71.32,4523.42,Officer D. Meena
+PROP10573,Anitha Devi,Hill View,Residential,1908,32986.49,11657.72,21815.87,Pending,2024-08-18,2024-07-06,Cash,2024,1064.26,577.16,Officer F. Lakshmi
+PROP10574,Manoj Selvi,North,Residential,1251,27402.22,24734.13,548.81,Paid,2022-06-05,2022-06-16,Cheque,2022,6.97,2126.25,Officer C. Rajan
+PROP10575,Santhosh Rajan,Harbor,Commercial,4296,129335.56,93554.93,31514.53,Pending,2022-07-08,2022-06-18,Cheque,2022,1494.87,5760.97,Officer H. Divya
+PROP10576,Harish Ravi,Harbor,Residential,1543,29044.79,2179.1,30698.69,Overdue,2023-11-24,2023-09-06,Online,2023,4345.36,512.36,Officer F. Lakshmi
+PROP10577,Dinesh Mani,Lake Zone,Residential,1380,24619.5,22628.78,440.4,Paid,2025-10-31,2025-10-26,Cheque,2025,10.74,1561.06,Officer B. Priya
+PROP10578,Ramesh Mani,Industrial Belt,Residential,1356,24478.91,22713.11,1099.26,Paid,2026-03-31,2026-08-11,Cash,2026,21.26,687.8,Officer G. Arun
+PROP10579,Karthik Ravi,South,Commercial,2357,71045.38,66560.19,1870.87,Paid,2026-03-31,2026-07-11,Online,2026,46.01,2660.33,Officer C. Rajan
+PROP10580,Ramesh Vasu,Market Ward,Commercial,2598,71953.89,68078.45,1442.31,Paid,2023-10-17,2023-11-05,Cheque,2023,42.0,2475.13,Officer H. Divya
+PROP10581,Dinesh Mohan,Market Ward,Industrial,4715,158169.5,11290.54,161267.27,Overdue,2025-01-02,2024-10-26,Cash,2024,14773.78,385.47,Officer F. Lakshmi
+PROP10582,Karthik Ravi,North,Residential,2494,54079.87,48911.43,1253.41,Paid,2026-03-31,2026-07-28,Cheque,2026,24.61,3939.64,Officer A. Kumar
+PROP10583,Arun Priyan,River Side,Commercial,1324,50936.94,49434.77,1421.07,Paid,2024-02-15,2024-02-28,Cheque,2024,20.66,101.76,Officer G. Arun
+PROP10584,Rahul Priyan,Harbor,Residential,2662,43338.17,26414.67,16934.35,Pending,2025-10-08,2025-09-07,Online,2025,397.75,386.9,Officer D. Meena
+PROP10585,Gayathri Subramanian,Uptown,Commercial,2825,106681.86,32618.43,70946.64,Pending,2023-06-06,2023-05-28,Online,2023,3290.69,6407.48,Officer B. Priya
+PROP10586,Arun Devi,Lake Zone,Industrial,3930,97724.03,92970.25,336.41,Paid,2025-03-17,2025-03-03,Cheque,2025,5.87,4423.24,Officer G. Arun
+PROP10587,Swetha Devi,Industrial Belt,Residential,1849,44876.46,41521.37,2178.06,Paid,2026-03-31,2026-08-13,Online,2026,61.86,1238.89,Officer H. Divya
+PROP10588,Anitha Priyan,River Side,Residential,2447,59501.9,57106.72,1158.05,Paid,2026-03-31,2026-10-12,Cheque,2026,26.67,1263.8,Officer F. Lakshmi
+PROP10589,Meena Ravi,Industrial Belt,Industrial,6529,234890.98,92043.05,132065.38,Pending,2022-04-11,2022-03-24,Cash,2022,3105.46,13888.01,Officer B. Priya
+PROP10590,Santhosh Vasu,Hill View,Residential,1572,40737.39,25874.47,13044.71,Pending,2026-01-06,2025-11-24,Online,2025,515.39,2333.6,Officer E. Suresh
+PROP10591,Swetha Kumar,Uptown,Residential,1498,30867.51,29771.25,255.43,Paid,2022-08-05,2022-08-15,Cash,2022,7.13,847.96,Officer F. Lakshmi
+PROP10592,Divya Krishnan,East,Residential,1685,29894.32,7944.64,20017.22,Pending,2026-03-31,2026-12-10,Cash,2026,288.4,2220.86,Officer A. Kumar
+PROP10593,Pavithra Ravi,East,Residential,1962,36835.14,34633.49,898.49,Paid,2024-12-16,2024-12-20,Cheque,2024,13.22,1316.38,Officer B. Priya
+PROP10594,Vignesh Krishnan,East,Residential,1226,28233.29,18637.23,8206.64,Pending,2024-06-09,2024-05-01,Online,2024,307.24,1696.66,Officer C. Rajan
+PROP10595,Manoj Balan,East,Residential,1325,30313.49,22386.85,5902.69,Pending,2023-08-09,2023-08-06,Cash,2023,147.86,2171.81,Officer B. Priya
+PROP10596,Suresh Ravi,East,Commercial,4772,169285.48,60143.41,109449.04,Pending,2025-08-18,2025-07-08,Online,2025,2888.37,2581.4,Officer D. Meena
+PROP10597,Ramesh Priyan,Uptown,Residential,2411,41764.78,38565.37,1451.99,Paid,2024-01-24,2024-02-02,Cash,2024,28.27,1775.69,Officer D. Meena
+PROP10598,Harish Sankar,Lake Zone,Residential,1670,33169.29,1842.38,32408.39,Overdue,2024-04-17,2024-03-17,Cash,2024,2232.7,1151.22,Officer H. Divya
+PROP10599,Harish Sankar,Uptown,Industrial,6584,172445.38,132146.26,32805.84,Pending,2022-03-18,2022-02-18,Cheque,2022,1593.37,9086.65,Officer E. Suresh
+PROP10600,Rahul Krishnan,Central,Commercial,3295,113065.1,101788.31,3202.8,Paid,2024-11-26,2024-11-19,Cheque,2024,52.1,8126.09,Officer D. Meena
+PROP10601,Santhosh Balan,Market Ward,Commercial,3089,105698.5,104592.99,103.17,Paid,2023-06-16,2023-06-18,Online,2023,1.45,1003.79,Officer G. Arun
+PROP10602,Meena Prakash,South,Commercial,3284,86120.41,77109.84,4010.89,Paid,2024-04-24,2024-04-24,Cheque,2024,90.84,5090.52,Officer B. Priya
+PROP10603,Priya Ravi,Market Ward,Industrial,4162,98352.57,95724.62,303.96,Paid,2023-10-23,2023-10-21,Cheque,2023,7.81,2331.8,Officer C. Rajan
+PROP10604,Harish Sankar,Market Ward,Residential,1838,49353.75,44230.34,1316.59,Paid,2023-02-21,2023-02-23,Cheque,2023,21.94,3828.76,Officer H. Divya
+PROP10605,Vignesh Anand,Harbor,Commercial,2827,81970.86,47912.87,33305.74,Pending,2024-05-24,2024-05-06,Online,2024,905.91,1658.16,Officer G. Arun
+PROP10606,Harish Balan,North,Residential,2743,70523.87,65628.98,2239.7,Paid,2024-03-21,2024-03-15,Cheque,2024,37.98,2693.17,Officer G. Arun
+PROP10607,Lakshmi Sankar,Industrial Belt,Residential,1508,25860.92,13425.57,12066.77,Pending,2026-03-31,2026-07-07,Cash,2026,596.95,965.53,Officer E. Suresh
+PROP10608,Meena Kumar,South,Residential,2319,41218.08,11113.44,30351.71,Overdue,2024-09-19,2024-08-01,Cheque,2024,2912.74,2665.67,Officer A. Kumar
+PROP10609,Priya Sankar,Harbor,Residential,865,22942.46,20893.11,342.47,Paid,2024-08-03,2024-07-19,Cash,2024,6.92,1713.8,Officer G. Arun
+PROP10610,Harish Mani,Lake Zone,Commercial,2850,73005.03,67661.73,3030.39,Paid,2022-09-23,2022-09-08,Online,2022,68.5,2381.41,Officer F. Lakshmi
+PROP10611,Rahul Sankar,Central,Residential,1829,42169.88,1660.0,44322.19,Overdue,2022-08-30,2022-06-18,Online,2022,5221.35,1409.04,Officer H. Divya
+PROP10612,Divya Sankar,West,Residential,2023,55244.37,53133.34,1808.83,Paid,2022-07-25,2022-07-22,Cheque,2022,37.23,339.43,Officer F. Lakshmi
+PROP10613,Pavithra Rajan,Market Ward,Residential,2379,60428.3,56440.19,2209.17,Paid,2023-03-20,2023-03-02,Online,2023,26.45,1805.39,Officer H. Divya
+PROP10614,Harish Rajan,River Side,Residential,1631,32552.51,19857.98,11082.23,Pending,2025-09-29,2025-09-27,Online,2025,147.68,1759.98,Officer F. Lakshmi
+PROP10615,Priya Balan,Lake Zone,Residential,1198,24076.5,12034.11,12181.88,Pending,2022-05-30,2022-04-26,Cash,2022,220.22,80.73,Officer C. Rajan
+PROP10616,Ramesh Mohan,South,Residential,1602,42895.97,41054.51,1073.24,Paid,2023-09-09,2023-08-21,Online,2023,25.8,794.02,Officer D. Meena
+PROP10617,Suresh Kumar,East,Residential,1912,43936.26,23485.72,18587.12,Pending,2024-03-24,2024-02-15,Online,2024,781.18,2644.6,Officer B. Priya
+PROP10618,Meena Selvi,Hill View,Commercial,3823,122483.14,109521.86,5012.73,Paid,2023-02-14,2023-02-26,Cash,2023,130.16,8078.71,Officer B. Priya
+PROP10619,Ramesh Prakash,East,Residential,2400,48606.21,43361.33,1732.01,Paid,2023-01-11,2023-01-19,Online,2023,45.34,3558.21,Officer G. Arun
+PROP10620,Lakshmi Priyan,Uptown,Residential,1870,40368.95,38532.22,854.4,Paid,2025-03-30,2025-04-19,Cheque,2025,13.87,996.2,Officer G. Arun
+PROP10621,Lakshmi Kumar,Industrial Belt,Residential,1752,42243.2,29312.19,11274.48,Pending,2022-04-10,2022-03-03,Cash,2022,611.4,2267.93,Officer G. Arun
+PROP10622,Pavithra Priyan,East,Residential,2009,42582.46,41656.4,20.36,Paid,2024-10-04,2024-09-15,Cheque,2024,0.21,905.91,Officer A. Kumar
+PROP10623,Swetha Devi,Lake Zone,Residential,2624,59563.31,19761.74,36782.78,Pending,2022-12-20,2022-11-27,Cash,2022,1453.37,4472.16,Officer A. Kumar
+PROP10624,Gayathri Mohan,West,Residential,2335,41119.07,38175.64,1160.97,Paid,2026-03-09,2026-02-20,Cheque,2026,15.13,1797.59,Officer D. Meena
+PROP10625,Manoj Anand,Market Ward,Commercial,2929,111224.12,107123.2,3392.6,Paid,2023-12-23,2024-01-07,Cash,2024,40.24,748.56,Officer C. Rajan
+PROP10626,Lakshmi Sankar,North,Residential,1195,21107.39,19249.35,853.09,Paid,2024-04-23,2024-05-07,Online,2024,12.34,1017.29,Officer B. Priya
+PROP10627,Priya Vasu,River Side,Residential,2045,54173.37,51362.55,2647.09,Paid,2022-08-31,2022-08-17,Cheque,2022,55.66,219.39,Officer F. Lakshmi
+PROP10628,Keerthana Mohan,Lake Zone,Commercial,2877,87791.34,79557.53,4243.98,Paid,2024-04-18,2024-04-25,Cheque,2024,106.53,4096.36,Officer G. Arun
+PROP10629,Dinesh Subramanian,West,Residential,1755,39647.96,6963.42,32349.06,Overdue,2026-03-31,2026-08-02,Online,2026,2753.26,3088.74,Officer H. Divya
+PROP10630,Lakshmi Subramanian,Uptown,Residential,1781,42089.33,5120.81,38197.66,Overdue,2024-01-06,2023-11-12,Cash,2023,4273.86,3044.72,Officer C. Rajan
+PROP10631,Priya Priyan,Hill View,Residential,1750,46910.7,44286.18,1829.65,Paid,2023-02-18,2023-02-28,Online,2023,46.97,841.84,Officer E. Suresh
+PROP10632,Swetha Devi,Market Ward,Industrial,4616,162059.99,18451.59,160434.82,Overdue,2023-11-28,2023-10-18,Cash,2023,22661.34,5834.92,Officer H. Divya
+PROP10633,Dinesh Ravi,Industrial Belt,Commercial,900,29085.52,26684.53,1192.94,Paid,2024-01-31,2024-01-24,Cash,2024,25.04,1233.09,Officer G. Arun
+PROP10634,Ramesh Mohan,Hill View,Industrial,4912,166221.42,8576.06,169942.08,Overdue,2026-02-18,2026-01-14,Cash,2026,14343.24,2046.52,Officer A. Kumar
+PROP10635,Keerthana Prakash,Harbor,Residential,1222,27886.82,26963.94,865.77,Paid,2022-08-16,2022-08-16,Cheque,2022,20.24,77.35,Officer G. Arun
+PROP10636,Dinesh Devi,Uptown,Residential,924,19109.09,14626.17,4309.54,Pending,2022-01-27,2022-01-16,Cheque,2022,223.83,397.21,Officer H. Divya
+PROP10637,Ramesh Priyan,Hill View,Residential,1298,26401.39,24763.98,222.36,Paid,2025-08-30,2025-08-25,Cash,2025,5.1,1420.15,Officer H. Divya
+PROP10638,Arun Mani,Market Ward,Residential,1423,36682.07,35748.74,482.78,Paid,2024-09-21,2024-09-02,Cheque,2024,8.17,458.72,Officer D. Meena
+PROP10639,Karthik Ravi,Uptown,Commercial,2122,59645.11,58865.68,35.11,Paid,2022-09-10,2022-09-22,Cash,2022,1.01,745.33,Officer H. Divya
+PROP10640,Swetha Kumar,Uptown,Residential,2246,56965.81,53968.84,369.49,Paid,2026-03-31,2026-12-03,Cash,2026,5.74,2633.22,Officer D. Meena
+PROP10641,Gayathri Rajan,Market Ward,Residential,2940,58517.98,33530.11,24673.02,Pending,2026-03-31,2026-12-07,Cash,2026,1231.36,1546.21,Officer F. Lakshmi
+PROP10642,Vignesh Prakash,Market Ward,Residential,1491,30119.13,28207.28,256.78,Paid,2022-01-27,2022-02-12,Online,2022,5.31,1660.38,Officer H. Divya
+PROP10643,Gayathri Sankar,River Side,Industrial,4161,136066.48,39475.81,88589.41,Pending,2025-11-26,2025-10-12,Online,2025,1420.66,9421.92,Officer D. Meena
+PROP10644,Manoj Rajan,South,Residential,1461,41826.6,37675.5,1348.31,Paid,2023-04-29,2023-05-03,Cash,2023,31.0,2833.79,Officer C. Rajan
+PROP10645,Dinesh Prakash,Market Ward,Residential,2633,62091.77,5790.56,62416.18,Overdue,2026-02-16,2025-11-18,Cash,2025,8246.27,2131.3,Officer G. Arun
+PROP10646,Manoj Priyan,Market Ward,Residential,2561,47115.75,10119.52,41521.59,Overdue,2023-04-01,2023-02-01,Cheque,2023,5404.85,879.49,Officer F. Lakshmi
+PROP10647,Keerthana Ravi,Uptown,Commercial,3455,130624.88,55917.95,69309.32,Pending,2024-09-22,2024-08-19,Cheque,2024,2274.26,7671.87,Officer H. Divya
+PROP10648,Manoj Krishnan,Hill View,Residential,1306,35166.93,32188.04,1689.15,Paid,2024-03-17,2024-03-26,Online,2024,19.42,1309.16,Officer C. Rajan
+PROP10649,Nandhini Krishnan,Industrial Belt,Industrial,4007,116743.24,112063.54,1972.0,Paid,2026-03-18,2026-03-23,Cheque,2026,56.15,2763.85,Officer C. Rajan
+PROP10650,Lakshmi Mohan,South,Residential,2755,45633.89,42578.78,968.07,Paid,2024-09-29,2024-10-05,Cheque,2024,18.99,2106.03,Officer A. Kumar
+PROP10651,Rahul Balan,East,Residential,965,26868.21,26181.37,384.87,Paid,2026-03-30,2026-03-18,Cash,2026,6.01,307.98,Officer C. Rajan
+PROP10652,Manoj Vasu,Uptown,Residential,2329,51629.92,34750.89,13737.25,Pending,2026-03-31,2026-09-11,Cash,2026,576.67,3718.45,Officer E. Suresh
+PROP10653,Ramesh Sankar,East,Commercial,3530,101934.26,95817.08,3990.07,Paid,2025-06-22,2025-06-23,Online,2025,90.61,2217.72,Officer B. Priya
+PROP10654,Divya Kumar,Harbor,Residential,1874,44250.94,43594.13,609.18,Paid,2023-07-23,2023-08-12,Online,2023,9.87,57.5,Officer D. Meena
+PROP10655,Vignesh Mohan,North,Residential,2132,39856.6,11511.9,32816.88,Overdue,2026-02-25,2025-11-22,Cash,2025,4773.24,301.06,Officer D. Meena
+PROP10656,Pavithra Balan,Hill View,Residential,2770,61447.84,58665.52,826.65,Paid,2022-11-25,2022-11-12,Cash,2022,20.63,1976.3,Officer G. Arun
+PROP10657,Nandhini Kumar,Central,Residential,1341,23440.05,22259.97,171.78,Paid,2024-08-14,2024-08-28,Cheque,2024,4.87,1013.17,Officer G. Arun
+PROP10658,Manoj Krishnan,East,Commercial,4419,149385.97,145022.79,3405.58,Paid,2025-12-16,2025-12-14,Online,2025,58.9,1016.5,Officer D. Meena
+PROP10659,Divya Selvi,River Side,Industrial,3370,81379.24,75745.9,3631.62,Paid,2022-10-05,2022-10-25,Cash,2022,48.51,2050.23,Officer G. Arun
+PROP10660,Lakshmi Prakash,Industrial Belt,Commercial,4553,184140.03,53908.14,144363.12,Overdue,2023-06-12,2023-04-06,Cheque,2023,21966.34,7835.11,Officer H. Divya
+PROP10661,Priya Mani,Central,Commercial,4349,129307.46,81780.61,45273.68,Pending,2024-09-02,2024-08-18,Online,2024,1912.64,4165.81,Officer A. Kumar
+PROP10662,Suresh Krishnan,Central,Industrial,5839,147463.58,45780.4,97890.34,Pending,2025-03-12,2025-02-21,Cash,2025,3667.59,7460.43,Officer C. Rajan
+PROP10663,Pavithra Vasu,Lake Zone,Residential,2350,59448.64,56301.14,786.98,Paid,2022-02-27,2022-02-25,Cheque,2022,17.23,2377.75,Officer F. Lakshmi
+PROP10664,Ramesh Selvi,Hill View,Residential,2330,38479.75,36556.62,1070.6,Paid,2024-11-25,2024-11-22,Cash,2024,23.4,875.93,Officer A. Kumar
+PROP10665,Vignesh Devi,Hill View,Residential,1619,30904.32,29838.32,816.22,Paid,2024-08-15,2024-08-23,Cash,2024,17.34,267.12,Officer G. Arun
+PROP10666,Nandhini Kumar,Central,Residential,2008,42130.13,13138.74,29930.4,Pending,2022-09-19,2022-09-07,Online,2022,1131.21,192.2,Officer C. Rajan
+PROP10667,Gayathri Balan,Uptown,Commercial,1805,66749.29,36515.35,31346.41,Pending,2024-06-15,2024-05-22,Online,2024,1334.5,222.03,Officer F. Lakshmi
+PROP10668,Suresh Kumar,East,Residential,1928,35022.23,33133.0,174.4,Paid,2024-08-17,2024-08-14,Online,2024,4.45,1719.28,Officer C. Rajan
+PROP10669,Santhosh Mohan,West,Commercial,4630,142171.36,9098.74,146196.0,Overdue,2026-03-31,2026-10-23,Cheque,2026,18425.59,5302.21,Officer B. Priya
+PROP10670,Keerthana Selvi,South,Residential,2087,45626.52,40229.29,2104.51,Paid,2023-01-20,2023-01-16,Cash,2023,33.78,3326.5,Officer F. Lakshmi
+PROP10671,Lakshmi Priyan,Central,Residential,1286,31108.48,4645.96,27271.36,Overdue,2022-05-23,2022-04-05,Cheque,2022,2690.91,1882.07,Officer D. Meena
+PROP10672,Divya Devi,West,Residential,2415,62778.31,37349.16,26275.61,Pending,2022-07-31,2022-07-23,Online,2022,1451.38,604.92,Officer A. Kumar
+PROP10673,Pavithra Anand,Harbor,Residential,1503,30444.33,19378.06,11311.01,Pending,2022-03-05,2022-01-26,Online,2022,639.11,394.37,Officer H. Divya
+PROP10674,Meena Vasu,Central,Residential,1717,35796.65,11056.11,24870.92,Pending,2024-11-09,2024-11-01,Cheque,2024,1277.89,1147.51,Officer D. Meena
+PROP10675,Ramesh Vasu,West,Residential,903,22721.59,20532.3,1037.54,Paid,2024-01-11,2024-01-03,Cheque,2024,26.56,1178.31,Officer F. Lakshmi
+PROP10676,Nandhini Devi,River Side,Commercial,1980,81383.37,71979.23,3251.63,Paid,2026-03-30,2026-04-17,Online,2026,62.35,6214.86,Officer D. Meena
+PROP10677,Dinesh Krishnan,East,Industrial,7286,194880.27,187036.29,5944.49,Paid,2026-01-08,2026-01-24,Cheque,2026,77.75,1977.24,Officer H. Divya
+PROP10678,Nandhini Priyan,Hill View,Residential,2703,63310.46,61603.48,1441.25,Paid,2022-03-21,2022-03-27,Cheque,2022,30.89,296.62,Officer D. Meena
+PROP10679,Keerthana Rajan,Uptown,Residential,1906,39502.4,36055.08,1777.02,Paid,2022-08-27,2022-09-05,Cheque,2022,37.09,1707.39,Officer A. Kumar
+PROP10680,Karthik Balan,Industrial Belt,Residential,2313,60264.68,19773.71,39748.74,Pending,2024-10-03,2024-08-20,Cash,2024,686.41,1428.64,Officer D. Meena
+PROP10681,Gayathri Subramanian,Central,Industrial,7964,175219.96,161232.0,3493.21,Paid,2025-05-13,2025-04-28,Cheque,2025,90.41,10585.16,Officer F. Lakshmi
+PROP10682,Lakshmi Kumar,Market Ward,Residential,1107,19685.81,18533.35,164.26,Paid,2022-07-18,2022-07-15,Online,2022,4.11,992.31,Officer G. Arun
+PROP10683,Harish Priyan,Hill View,Industrial,5654,129642.06,7413.92,128605.92,Overdue,2023-04-26,2023-02-12,Online,2023,16447.76,10069.98,Officer G. Arun
+PROP10684,Meena Mohan,Harbor,Commercial,3111,79399.08,45549.04,32306.97,Pending,2025-01-12,2024-12-25,Cheque,2024,1736.32,3279.39,Officer G. Arun
+PROP10685,Nandhini Selvi,Market Ward,Residential,1688,45760.71,45640.01,40.39,Paid,2025-08-20,2025-08-17,Online,2025,0.47,80.78,Officer E. Suresh
+PROP10686,Pavithra Selvi,West,Residential,2823,69152.01,35162.35,34661.85,Pending,2023-01-09,2023-01-04,Cash,2023,1403.43,731.24,Officer A. Kumar
+PROP10687,Lakshmi Subramanian,Hill View,Commercial,2704,96294.3,35451.33,59750.82,Pending,2023-05-25,2023-05-20,Cheque,2023,1859.97,2952.12,Officer H. Divya
+PROP10688,Manoj Mohan,Central,Commercial,3067,80993.94,74081.47,1584.77,Paid,2025-09-26,2025-09-09,Cheque,2025,26.59,5354.29,Officer A. Kumar
+PROP10689,Priya Subramanian,South,Residential,1926,50025.97,45945.62,958.31,Paid,2024-06-28,2024-07-15,Cheque,2024,17.21,3139.25,Officer E. Suresh
+PROP10690,Lakshmi Selvi,Harbor,Residential,2492,67010.54,61281.4,2541.3,Paid,2025-09-11,2025-08-25,Cheque,2025,55.95,3243.79,Officer H. Divya
+PROP10691,Pavithra Prakash,East,Residential,1155,20819.85,11025.79,8703.91,Pending,2025-06-10,2025-05-16,Cheque,2025,181.85,1272.0,Officer F. Lakshmi
+PROP10692,Divya Balan,North,Residential,1946,43749.2,40437.4,1789.58,Paid,2022-04-14,2022-03-27,Online,2022,24.17,1546.39,Officer F. Lakshmi
+PROP10693,Harish Rajan,Harbor,Residential,1561,25500.01,23824.3,642.99,Paid,2024-07-05,2024-07-12,Cheque,2024,11.16,1043.88,Officer E. Suresh
+PROP10694,Ramesh Rajan,Lake Zone,Residential,1172,29509.05,26987.31,1343.1,Paid,2024-02-10,2024-02-11,Cash,2024,15.17,1193.81,Officer G. Arun
+PROP10695,Ramesh Prakash,Harbor,Residential,2647,68516.16,1078.07,66639.08,Overdue,2025-12-18,2025-10-01,Cheque,2025,4461.89,5260.9,Officer G. Arun
+PROP10696,Rahul Ravi,South,Commercial,4907,122746.72,115350.54,2103.76,Paid,2022-12-12,2022-12-22,Online,2022,22.71,5315.13,Officer E. Suresh
+PROP10697,Nandhini Subramanian,West,Residential,1572,26410.94,25520.97,638.88,Paid,2022-08-20,2022-09-07,Cash,2022,9.39,260.48,Officer D. Meena
+PROP10698,Swetha Priyan,South,Commercial,3003,95222.18,89779.62,232.56,Paid,2026-02-03,2026-02-19,Cash,2026,2.95,5212.95,Officer G. Arun
+PROP10699,Dinesh Balan,South,Commercial,4080,103453.8,96151.7,1785.32,Paid,2024-10-06,2024-09-26,Online,2024,31.94,5548.72,Officer G. Arun
+PROP10700,Harish Krishnan,Hill View,Residential,747,17632.11,7940.73,9839.6,Pending,2026-03-31,2026-03-01,Online,2026,182.08,33.86,Officer H. Divya
+PROP10701,Dinesh Sankar,Lake Zone,Industrial,7389,187725.87,56756.7,129825.67,Pending,2024-12-16,2024-11-18,Cheque,2024,2414.64,3558.14,Officer A. Kumar
+PROP10702,Santhosh Mohan,Uptown,Residential,2132,54478.1,27873.34,25580.44,Pending,2023-04-13,2023-03-24,Cash,2023,1359.33,2383.65,Officer G. Arun
+PROP10703,Rahul Mani,South,Residential,1708,35887.67,31783.81,1288.82,Paid,2025-05-08,2025-05-27,Online,2025,34.48,2849.52,Officer G. Arun
+PROP10704,Anitha Rajan,East,Residential,1621,40586.89,38130.57,1194.0,Paid,2023-05-28,2023-05-15,Cheque,2023,34.29,1296.61,Officer A. Kumar
+PROP10705,Dinesh Devi,Central,Residential,2050,41440.93,39204.18,866.8,Paid,2024-05-23,2024-05-22,Cheque,2024,22.5,1392.45,Officer H. Divya
+PROP10706,Arun Kumar,South,Residential,1533,41520.76,10009.1,33718.47,Overdue,2024-06-08,2024-02-14,Cheque,2024,2404.84,198.03,Officer B. Priya
+PROP10707,Harish Mani,Lake Zone,Commercial,4351,135818.98,41388.39,87262.35,Pending,2023-02-27,2023-02-19,Cheque,2023,3659.53,10827.77,Officer E. Suresh
+PROP10708,Pavithra Vasu,South,Residential,691,14189.19,4654.43,10903.24,Overdue,2022-08-29,2022-06-11,Cheque,2022,1548.67,180.19,Officer D. Meena
+PROP10709,Keerthana Mohan,East,Residential,1509,36405.13,34056.79,1154.54,Paid,2023-05-16,2023-05-15,Cash,2023,24.72,1218.52,Officer F. Lakshmi
+PROP10710,Meena Balan,River Side,Residential,1213,26748.36,4986.01,23418.28,Overdue,2023-08-10,2023-05-26,Cash,2023,2665.39,1009.46,Officer F. Lakshmi
+PROP10711,Divya Kumar,Market Ward,Industrial,6282,130624.39,72054.19,51579.54,Pending,2026-01-31,2026-01-27,Cheque,2026,1162.52,8153.18,Officer D. Meena
+PROP10712,Vignesh Prakash,Harbor,Residential,1393,34739.49,32095.66,440.51,Paid,2024-10-21,2024-11-04,Cash,2024,9.57,2212.89,Officer A. Kumar
+PROP10713,Harish Vasu,Central,Residential,1244,24122.23,4129.18,20618.14,Overdue,2023-06-26,2023-05-07,Cash,2023,1781.6,1156.51,Officer F. Lakshmi
+PROP10714,Keerthana Anand,North,Residential,1782,28315.55,19112.46,8651.89,Pending,2022-09-07,2022-08-16,Cheque,2022,95.81,647.01,Officer G. Arun
+PROP10715,Meena Mani,East,Commercial,3776,104255.18,101555.72,1977.66,Paid,2026-03-01,2026-02-12,Cheque,2026,40.7,762.5,Officer F. Lakshmi
+PROP10716,Manoj Priyan,North,Commercial,3310,104381.65,35635.63,61940.85,Pending,2023-11-24,2023-11-15,Online,2023,681.71,7486.88,Officer G. Arun
+PROP10717,Dinesh Sankar,Central,Residential,1914,51035.84,46367.03,1395.05,Paid,2022-02-26,2022-02-06,Online,2022,34.02,3307.78,Officer G. Arun
+PROP10718,Rahul Selvi,Industrial Belt,Industrial,6796,238847.15,96811.99,141342.98,Pending,2023-05-27,2023-05-06,Cash,2023,2762.22,3454.4,Officer D. Meena
+PROP10719,Karthik Subramanian,Uptown,Residential,1392,32494.91,30782.66,610.54,Paid,2025-09-21,2025-10-08,Cheque,2025,7.02,1108.73,Officer D. Meena
+PROP10720,Karthik Selvi,West,Residential,1266,20502.74,7436.62,12511.56,Pending,2023-02-21,2023-01-13,Cash,2023,295.2,849.76,Officer C. Rajan
+PROP10721,Karthik Balan,East,Industrial,7011,145846.58,136652.61,1429.52,Paid,2022-02-06,2022-01-23,Cheque,2022,39.82,7804.27,Officer H. Divya
+PROP10722,Meena Mohan,Lake Zone,Residential,1601,24146.7,21827.45,620.33,Paid,2024-05-18,2024-05-24,Cheque,2024,12.93,1711.85,Officer D. Meena
+PROP10723,Divya Priyan,Market Ward,Residential,2429,67147.59,61023.84,2317.43,Paid,2023-07-18,2023-07-26,Online,2023,62.23,3868.55,Officer H. Divya
+PROP10724,Anitha Balan,Hill View,Commercial,4231,106647.0,95309.21,3734.57,Paid,2025-02-13,2025-02-01,Cheque,2025,53.06,7656.28,Officer D. Meena
+PROP10725,Harish Priyan,Harbor,Commercial,5044,145018.84,131520.37,4766.52,Paid,2024-01-28,2024-02-04,Cash,2024,85.26,8817.21,Officer F. Lakshmi
+PROP10726,Swetha Sankar,Hill View,Commercial,3200,93407.23,88293.0,294.57,Paid,2022-01-01,2022-01-09,Cheque,2022,4.66,4824.32,Officer F. Lakshmi
+PROP10727,Suresh Vasu,River Side,Residential,2146,53666.53,49717.74,2312.07,Paid,2023-05-20,2023-05-06,Online,2023,52.94,1689.66,Officer B. Priya
+PROP10728,Rahul Priyan,River Side,Residential,2167,52965.81,50798.84,1311.59,Paid,2024-02-03,2024-02-11,Cheque,2024,20.96,876.34,Officer F. Lakshmi
+PROP10729,Keerthana Krishnan,Central,Residential,2748,64823.44,60429.51,2323.98,Paid,2024-08-27,2024-09-11,Online,2024,32.02,2101.97,Officer H. Divya
+PROP10730,Priya Mohan,East,Residential,1326,36530.15,35007.34,453.16,Paid,2023-01-29,2023-01-16,Online,2023,12.32,1081.97,Officer H. Divya
+PROP10731,Priya Selvi,Uptown,Industrial,4959,177627.74,164706.14,8260.7,Paid,2026-03-31,2026-08-15,Online,2026,159.78,4820.68,Officer F. Lakshmi
+PROP10732,Karthik Mohan,Central,Residential,1985,32253.67,8899.15,26256.59,Overdue,2024-03-28,2023-12-17,Cheque,2023,3719.88,817.81,Officer D. Meena
+PROP10733,Ramesh Kumar,River Side,Commercial,3904,151947.65,147839.33,2392.32,Paid,2023-06-30,2023-07-03,Cash,2023,67.2,1783.2,Officer A. Kumar
+PROP10734,Divya Sankar,Market Ward,Residential,1584,37473.62,8130.02,31219.39,Overdue,2024-11-22,2024-10-04,Online,2024,3376.47,1500.68,Officer B. Priya
+PROP10735,Manoj Mani,Lake Zone,Commercial,2875,111148.02,90297.7,20148.5,Pending,2025-11-10,2025-11-09,Cash,2025,519.03,1220.85,Officer A. Kumar
+PROP10736,Swetha Selvi,Uptown,Industrial,4453,140883.57,43605.05,96724.18,Overdue,2026-03-31,2026-03-07,Cash,2026,8596.85,9151.19,Officer F. Lakshmi
+PROP10737,Priya Priyan,South,Residential,2314,53102.75,47341.21,2075.39,Paid,2026-03-31,2026-07-03,Online,2026,22.73,3708.88,Officer A. Kumar
+PROP10738,Dinesh Devi,Harbor,Commercial,3985,144500.68,18073.25,125963.31,Overdue,2025-01-13,2024-11-25,Online,2024,9351.5,9815.62,Officer E. Suresh
+PROP10739,Pavithra Anand,Harbor,Commercial,3360,95273.28,89569.79,1842.59,Paid,2024-12-01,2024-11-20,Cheque,2024,34.74,3895.64,Officer D. Meena
+PROP10740,Pavithra Selvi,Harbor,Residential,2414,62864.64,56644.65,2723.37,Paid,2026-03-31,2026-10-14,Cheque,2026,71.02,3567.64,Officer C. Rajan
+PROP10741,Keerthana Sankar,Harbor,Residential,2409,49555.15,14823.27,32824.29,Pending,2026-03-31,2026-06-15,Cheque,2026,968.08,2875.67,Officer C. Rajan
+PROP10742,Pavithra Prakash,Market Ward,Residential,2328,58113.5,52783.25,880.02,Paid,2022-05-30,2022-05-15,Cash,2022,19.47,4469.7,Officer C. Rajan
+PROP10743,Suresh Sankar,Central,Commercial,2375,94938.71,86346.59,2736.63,Paid,2026-03-31,2026-07-10,Cheque,2026,34.55,5890.04,Officer B. Priya
+PROP10744,Santhosh Subramanian,Harbor,Residential,1381,23004.99,20540.17,680.47,Paid,2026-03-31,2026-05-12,Online,2026,11.47,1795.82,Officer B. Priya
+PROP10745,Manoj Devi,East,Commercial,3452,112526.33,19188.91,95588.14,Overdue,2022-04-23,2022-02-14,Cash,2022,6801.47,4550.75,Officer H. Divya
+PROP10746,Manoj Ravi,Central,Residential,733,20781.03,20311.11,355.57,Paid,2023-04-14,2023-04-06,Cheque,2023,7.62,121.97,Officer B. Priya
+PROP10747,Keerthana Prakash,North,Residential,980,24528.77,14651.05,8524.03,Pending,2022-02-05,2022-01-06,Cheque,2022,255.89,1609.58,Officer G. Arun
+PROP10748,Swetha Priyan,Industrial Belt,Residential,906,19575.25,10260.7,8348.62,Pending,2026-03-31,2026-06-23,Cheque,2026,211.9,1177.83,Officer G. Arun
+PROP10749,Divya Rajan,East,Residential,2196,40636.91,38811.11,1178.54,Paid,2023-02-27,2023-02-27,Online,2023,16.72,663.98,Officer H. Divya
+PROP10750,Suresh Sankar,West,Residential,1738,29869.24,27493.87,363.68,Paid,2026-03-19,2026-04-03,Cash,2026,4.79,2016.48,Officer A. Kumar
+PROP10751,Meena Devi,East,Commercial,3489,108925.51,101059.43,3460.58,Paid,2025-08-09,2025-08-16,Online,2025,59.51,4465.01,Officer E. Suresh
+PROP10752,Ramesh Mani,Harbor,Residential,1884,44875.99,554.06,51801.44,Overdue,2022-05-17,2022-02-21,Cash,2022,7876.59,397.08,Officer H. Divya
+PROP10753,Ramesh Ravi,Lake Zone,Residential,2426,46841.32,43221.65,1117.67,Paid,2023-12-28,2024-01-16,Cheque,2024,29.63,2531.63,Officer H. Divya
+PROP10754,Anitha Priyan,North,Residential,1575,38972.58,35561.36,1014.76,Paid,2025-09-21,2025-10-11,Cash,2025,29.34,2425.8,Officer H. Divya
+PROP10755,Meena Selvi,Hill View,Industrial,5818,188468.68,180280.11,72.85,Paid,2024-08-17,2024-08-23,Cash,2024,1.93,8117.65,Officer F. Lakshmi
+PROP10756,Manoj Mohan,River Side,Residential,1794,31597.16,75.08,33971.37,Overdue,2025-02-19,2024-10-28,Cash,2024,3322.84,873.55,Officer C. Rajan
+PROP10757,Divya Priyan,Lake Zone,Residential,2132,43529.65,18921.06,25149.29,Pending,2025-12-22,2025-11-21,Online,2025,542.78,2.08,Officer D. Meena
+PROP10758,Divya Priyan,Lake Zone,Residential,1523,26465.7,25490.18,588.5,Paid,2025-03-09,2025-03-06,Cash,2025,9.17,396.19,Officer H. Divya
+PROP10759,Divya Mohan,West,Residential,884,27146.74,25202.82,883.95,Paid,2022-05-24,2022-06-09,Online,2022,10.6,1070.57,Officer B. Priya
+PROP10760,Rahul Subramanian,South,Residential,1185,30978.64,29179.62,1078.77,Paid,2022-09-19,2022-09-08,Online,2022,17.41,737.66,Officer E. Suresh
+PROP10761,Suresh Mani,Lake Zone,Industrial,6003,135817.66,39309.05,100441.8,Pending,2026-03-31,2026-11-04,Cash,2026,5278.83,1345.64,Officer B. Priya
+PROP10762,Meena Anand,Hill View,Residential,1524,29829.95,27214.8,1353.74,Paid,2022-08-30,2022-09-02,Online,2022,38.29,1299.7,Officer F. Lakshmi
+PROP10763,Lakshmi Priyan,Central,Commercial,3727,104711.16,18736.34,98943.93,Overdue,2026-03-31,2026-08-24,Cheque,2026,13079.93,110.82,Officer F. Lakshmi
+PROP10764,Rahul Mani,East,Residential,1593,45672.16,33412.8,9449.57,Pending,2023-08-15,2023-08-14,Online,2023,184.93,2994.72,Officer H. Divya
+PROP10765,Rahul Krishnan,River Side,Residential,1303,26800.88,8867.28,17513.17,Pending,2024-07-17,2024-06-23,Cheque,2024,747.13,1167.56,Officer D. Meena
+PROP10766,Suresh Anand,River Side,Residential,1292,22892.65,21747.2,229.16,Paid,2023-04-09,2023-03-26,Cheque,2023,5.54,921.83,Officer F. Lakshmi
+PROP10767,Arun Selvi,East,Commercial,2305,76475.99,71992.36,2198.37,Paid,2026-01-29,2026-02-03,Cash,2026,23.48,2308.74,Officer A. Kumar
+PROP10768,Harish Anand,North,Commercial,3578,107313.34,12223.71,92566.25,Overdue,2024-01-24,2023-10-02,Cheque,2023,5663.62,8187.0,Officer E. Suresh
+PROP10769,Keerthana Subramanian,Market Ward,Commercial,2842,112582.03,100994.53,4850.41,Paid,2024-12-16,2024-12-24,Cheque,2024,139.56,6876.65,Officer C. Rajan
+PROP10770,Harish Selvi,Market Ward,Residential,1207,27189.12,16569.81,10067.67,Pending,2026-03-31,2026-10-26,Cheque,2026,193.54,745.18,Officer F. Lakshmi
+PROP10771,Harish Anand,West,Industrial,6936,148722.78,142349.0,2686.62,Paid,2022-01-22,2022-01-18,Cheque,2022,45.22,3732.38,Officer E. Suresh
+PROP10772,Dinesh Rajan,River Side,Residential,2040,35976.01,16119.02,17804.08,Pending,2026-03-31,2026-06-25,Online,2026,290.95,2343.86,Officer E. Suresh
+PROP10773,Anitha Mani,Central,Commercial,2647,80264.64,75244.81,1181.09,Paid,2026-02-04,2026-02-24,Cheque,2026,20.03,3858.77,Officer F. Lakshmi
+PROP10774,Meena Kumar,Market Ward,Industrial,4477,150187.08,105604.06,39687.82,Pending,2025-06-18,2025-05-19,Cash,2025,740.31,5635.51,Officer D. Meena
+PROP10775,Ramesh Ravi,Lake Zone,Industrial,7084,148848.37,138234.42,7001.9,Paid,2026-03-31,2026-10-08,Cheque,2026,152.04,3764.09,Officer C. Rajan
+PROP10776,Harish Prakash,Lake Zone,Residential,1246,23671.94,22516.43,1018.92,Paid,2024-10-03,2024-09-19,Online,2024,16.01,152.6,Officer C. Rajan
+PROP10777,Keerthana Mani,Harbor,Residential,1796,29992.46,26606.47,1198.13,Paid,2022-06-24,2022-07-05,Cheque,2022,34.12,2221.98,Officer G. Arun
+PROP10778,Ramesh Prakash,River Side,Commercial,3005,86593.21,64645.69,18845.08,Pending,2024-11-14,2024-10-16,Cheque,2024,684.64,3787.08,Officer H. Divya
+PROP10779,Keerthana Mani,East,Residential,1104,23198.9,21881.21,727.12,Paid,2023-09-08,2023-08-23,Cheque,2023,17.87,608.44,Officer B. Priya
+PROP10780,Dinesh Selvi,Industrial Belt,Residential,1878,39664.07,7804.15,34409.79,Overdue,2023-10-27,2023-09-12,Cheque,2023,4891.41,2341.54,Officer G. Arun
+PROP10781,Meena Rajan,Uptown,Residential,1033,29239.09,27318.67,956.33,Paid,2022-08-25,2022-09-05,Cash,2022,27.16,991.25,Officer E. Suresh
+PROP10782,Pavithra Kumar,East,Residential,1701,36084.09,11163.92,26971.46,Overdue,2026-03-31,2026-07-02,Cash,2026,3066.41,1015.12,Officer D. Meena
+PROP10783,Lakshmi Mani,Lake Zone,Residential,2146,41732.62,37661.43,1270.52,Paid,2022-08-28,2022-09-12,Cheque,2022,32.05,2832.72,Officer E. Suresh
+PROP10784,Ramesh Selvi,Uptown,Commercial,3724,149371.74,103001.66,39467.69,Pending,2026-01-05,2025-12-27,Cheque,2025,1959.86,8862.25,Officer H. Divya
+PROP10785,Manoj Sankar,Industrial Belt,Residential,1521,32834.7,22136.52,9780.2,Pending,2024-04-06,2024-02-26,Cash,2024,264.99,1182.97,Officer G. Arun
+PROP10786,Anitha Vasu,Harbor,Residential,1734,39009.07,21174.19,15809.38,Pending,2022-12-27,2022-11-15,Online,2022,313.08,2338.58,Officer C. Rajan
+PROP10787,Arun Ravi,Market Ward,Commercial,4108,132000.59,120051.47,1785.24,Paid,2024-09-27,2024-09-21,Cheque,2024,50.55,10214.43,Officer A. Kumar
+PROP10788,Ramesh Prakash,West,Commercial,2439,78316.4,41072.24,33052.52,Pending,2026-02-08,2026-01-04,Online,2026,1434.33,5625.97,Officer A. Kumar
+PROP10789,Vignesh Anand,West,Residential,1626,26805.64,7332.37,20617.41,Pending,2026-03-31,2026-08-03,Cash,2026,1146.16,2.02,Officer G. Arun
+PROP10790,Ramesh Kumar,Industrial Belt,Commercial,1749,52906.23,48245.89,1123.33,Paid,2022-05-29,2022-06-14,Cash,2022,14.48,3551.49,Officer G. Arun
+PROP10791,Vignesh Rajan,South,Industrial,6272,203556.07,183670.5,4068.87,Paid,2026-03-08,2026-03-10,Online,2026,67.36,15884.06,Officer E. Suresh
+PROP10792,Keerthana Sankar,East,Residential,2564,56724.38,16934.4,36660.31,Pending,2024-03-21,2024-03-01,Cash,2024,942.67,4072.34,Officer B. Priya
+PROP10793,Rahul Devi,Harbor,Industrial,5892,158052.7,17522.69,151046.26,Overdue,2024-09-01,2024-07-27,Online,2024,21321.33,10805.08,Officer D. Meena
+PROP10794,Swetha Ravi,West,Residential,2415,41136.53,36778.56,1597.95,Paid,2026-03-31,2026-07-04,Cash,2026,29.19,2789.21,Officer B. Priya
+PROP10795,Pavithra Kumar,Harbor,Residential,2057,46006.8,3356.02,44652.04,Overdue,2022-09-11,2022-05-18,Online,2022,2724.44,723.18,Officer D. Meena
+PROP10796,Gayathri Sankar,East,Residential,1382,28267.76,6145.51,22447.49,Overdue,2025-11-05,2025-08-03,Online,2025,2265.39,1940.15,Officer C. Rajan
+PROP10797,Nandhini Prakash,East,Commercial,3244,92084.71,82925.08,3871.9,Paid,2026-03-31,2026-07-18,Cheque,2026,61.18,5348.91,Officer E. Suresh
+PROP10798,Lakshmi Kumar,North,Industrial,6399,186100.79,169773.99,7515.22,Paid,2025-05-31,2025-05-20,Cheque,2025,129.94,8941.52,Officer D. Meena
+PROP10799,Ramesh Mani,River Side,Residential,1973,50423.72,46382.44,979.97,Paid,2023-12-06,2023-12-18,Cheque,2023,13.38,3074.69,Officer B. Priya
+PROP10800,Suresh Priyan,River Side,Industrial,5512,172964.93,160428.66,4286.19,Paid,2025-04-30,2025-04-20,Cheque,2025,86.4,8336.48,Officer E. Suresh
+PROP10801,Manoj Krishnan,West,Commercial,3418,97764.4,91905.0,4488.92,Paid,2024-06-07,2024-06-07,Cheque,2024,82.51,1452.99,Officer C. Rajan
+PROP10802,Arun Ravi,Industrial Belt,Residential,758,19507.41,18654.1,428.55,Paid,2022-11-21,2022-11-06,Cash,2022,7.14,431.9,Officer B. Priya
+PROP10803,Karthik Prakash,North,Industrial,2715,87022.95,80939.62,2857.0,Paid,2025-11-23,2025-11-04,Cash,2025,78.93,3305.26,Officer G. Arun
+PROP10804,Lakshmi Mani,Lake Zone,Industrial,5436,113304.46,18094.46,94713.08,Overdue,2022-11-06,2022-08-12,Online,2022,6216.72,6713.64,Officer D. Meena
+PROP10805,Arun Anand,Central,Commercial,3216,110588.92,53951.92,53079.11,Pending,2024-05-14,2024-04-03,Cash,2024,719.67,4277.56,Officer D. Meena
+PROP10806,Anitha Selvi,Uptown,Residential,2036,36203.81,13030.99,23270.49,Pending,2025-12-24,2025-12-23,Online,2025,792.26,694.59,Officer G. Arun
+PROP10807,Meena Mani,Central,Residential,1307,19659.95,17538.81,817.99,Paid,2025-04-06,2025-03-18,Cheque,2025,8.82,1311.97,Officer C. Rajan
+PROP10808,Karthik Ravi,East,Commercial,3378,109881.58,15877.99,97637.99,Overdue,2023-08-23,2023-05-19,Cheque,2023,5941.11,2306.71,Officer E. Suresh
+PROP10809,Dinesh Mani,Market Ward,Residential,2884,62462.3,19116.5,42952.82,Pending,2026-03-31,2026-10-09,Online,2026,1183.73,1576.71,Officer G. Arun
+PROP10810,Priya Mani,Uptown,Residential,1088,21247.28,16312.09,3468.08,Pending,2025-06-03,2025-05-04,Cash,2025,175.35,1642.46,Officer F. Lakshmi
+PROP10811,Santhosh Anand,North,Industrial,7478,187653.54,30504.28,172995.52,Overdue,2023-04-17,2023-01-09,Cash,2023,22686.6,6840.34,Officer F. Lakshmi
+PROP10812,Arun Subramanian,West,Residential,2201,40509.25,35742.55,1805.08,Paid,2026-01-26,2026-01-24,Online,2026,34.9,2996.52,Officer D. Meena
+PROP10813,Lakshmi Balan,Central,Residential,1902,40972.79,39552.81,301.02,Paid,2022-01-01,2022-01-16,Cash,2022,6.24,1125.2,Officer E. Suresh
+PROP10814,Anitha Rajan,Industrial Belt,Residential,2182,45073.7,44934.16,83.17,Paid,2024-01-29,2024-01-27,Cheque,2024,1.43,57.8,Officer H. Divya
+PROP10815,Meena Sankar,Industrial Belt,Residential,1430,37371.36,34092.58,1591.41,Paid,2022-01-04,2022-01-02,Online,2022,33.7,1721.07,Officer A. Kumar
+PROP10816,Manoj Kumar,Central,Residential,1890,46576.05,27676.31,16479.98,Pending,2025-03-12,2025-02-04,Online,2025,858.59,3278.35,Officer E. Suresh
+PROP10817,Harish Subramanian,South,Residential,1324,25066.25,16415.69,7127.3,Pending,2025-06-10,2025-04-28,Cheque,2025,299.21,1822.47,Officer A. Kumar
+PROP10818,Manoj Subramanian,Industrial Belt,Commercial,3486,101962.94,93273.95,2555.15,Paid,2026-03-31,2026-10-04,Cash,2026,36.56,6170.4,Officer F. Lakshmi
+PROP10819,Ramesh Mohan,South,Residential,1577,31327.51,26028.17,5029.34,Pending,2026-03-31,2026-12-03,Cheque,2026,100.81,370.81,Officer C. Rajan
+PROP10820,Santhosh Krishnan,Uptown,Residential,1856,30506.67,27807.37,839.9,Paid,2026-03-31,2026-08-06,Online,2026,17.52,1876.92,Officer E. Suresh
+PROP10821,Ramesh Subramanian,River Side,Industrial,7104,243676.68,74531.98,175554.98,Overdue,2024-07-06,2024-05-19,Online,2024,16905.2,10494.92,Officer H. Divya
+PROP10822,Divya Ravi,Uptown,Residential,1687,41647.06,27004.29,12184.03,Pending,2022-09-29,2022-09-19,Online,2022,657.77,3116.51,Officer D. Meena
+PROP10823,Santhosh Mani,River Side,Commercial,2211,88268.71,21075.46,74693.94,Overdue,2025-09-26,2025-06-07,Online,2025,9846.33,2345.64,Officer B. Priya
+PROP10824,Rahul Mohan,Market Ward,Residential,2510,64760.05,59833.24,801.48,Paid,2025-11-02,2025-10-23,Cheque,2025,8.94,4134.27,Officer E. Suresh
+PROP10825,Keerthana Balan,East,Residential,1049,24425.13,5819.78,20423.56,Overdue,2022-11-27,2022-08-08,Online,2022,3074.2,1255.99,Officer D. Meena
+PROP10826,Manoj Ravi,West,Residential,1410,31032.38,29758.22,198.06,Paid,2024-12-13,2024-12-13,Cash,2024,2.66,1078.76,Officer A. Kumar
+PROP10827,Karthik Balan,North,Residential,2373,48279.73,45962.82,608.54,Paid,2023-05-26,2023-05-15,Online,2023,8.74,1717.11,Officer A. Kumar
+PROP10828,Dinesh Mohan,Central,Residential,1411,22893.42,21108.53,931.87,Paid,2024-12-11,2024-12-06,Online,2024,15.66,868.68,Officer A. Kumar
+PROP10829,Lakshmi Mani,Central,Industrial,4610,140588.63,136089.1,2857.92,Paid,2022-11-08,2022-11-05,Cash,2022,65.06,1706.67,Officer D. Meena
+PROP10830,Divya Selvi,West,Residential,1731,37300.46,6371.64,31511.58,Overdue,2025-02-23,2024-11-06,Cash,2024,1808.4,1225.64,Officer B. Priya
+PROP10831,Meena Devi,East,Commercial,4163,104995.18,48622.16,49839.45,Pending,2023-10-04,2023-09-13,Cheque,2023,1689.92,8223.49,Officer G. Arun
+PROP10832,Anitha Vasu,North,Commercial,4344,171944.73,162280.64,1702.61,Paid,2026-03-31,2026-04-28,Online,2026,45.23,8006.71,Officer A. Kumar
+PROP10833,Vignesh Mani,East,Commercial,1832,61100.81,17304.09,42535.52,Pending,2026-03-31,2026-08-07,Cheque,2026,2146.59,3407.79,Officer B. Priya
+PROP10834,Lakshmi Prakash,Harbor,Commercial,900,29398.21,27286.31,841.61,Paid,2026-03-31,2026-06-16,Cheque,2026,22.57,1292.86,Officer H. Divya
+PROP10835,Pavithra Selvi,Central,Residential,2063,43488.5,39129.98,992.85,Paid,2026-03-31,2026-11-02,Online,2026,15.46,3381.13,Officer G. Arun
+PROP10836,Dinesh Krishnan,Harbor,Industrial,4779,136690.94,127973.64,5450.83,Paid,2026-03-31,2026-03-27,Online,2026,67.73,3334.2,Officer E. Suresh
+PROP10837,Manoj Prakash,Uptown,Residential,2293,46830.42,20776.78,26880.51,Pending,2022-09-14,2022-08-17,Cash,2022,1449.47,622.6,Officer H. Divya
+PROP10838,Keerthana Subramanian,Uptown,Commercial,2559,81395.57,75024.98,3300.28,Paid,2024-05-05,2024-05-13,Cheque,2024,89.34,3159.65,Officer B. Priya
+PROP10839,Nandhini Vasu,South,Residential,2706,70603.05,47798.0,22795.14,Pending,2026-03-31,2026-09-18,Online,2026,536.24,546.15,Officer B. Priya
+PROP10840,Meena Rajan,Uptown,Residential,1628,27109.0,19340.71,7850.02,Pending,2023-06-24,2023-06-07,Cash,2023,129.11,47.38,Officer E. Suresh
+PROP10841,Dinesh Priyan,Hill View,Industrial,8453,227642.81,54689.48,166316.51,Pending,2026-03-31,2026-05-01,Cash,2026,7631.86,14268.68,Officer G. Arun
+PROP10842,Harish Mani,Hill View,Commercial,2555,100718.91,93882.73,2565.87,Paid,2022-08-25,2022-08-21,Cash,2022,44.83,4315.14,Officer D. Meena
+PROP10843,Anitha Priyan,Lake Zone,Residential,2348,64779.87,32419.29,30434.37,Pending,2023-10-19,2023-09-19,Cheque,2023,711.41,2637.62,Officer H. Divya
+PROP10844,Rahul Anand,South,Residential,1017,27225.55,2567.51,25582.15,Overdue,2023-10-16,2023-07-25,Online,2023,2187.0,1262.89,Officer H. Divya
+PROP10845,Manoj Mani,River Side,Residential,1855,29157.92,27443.98,699.05,Paid,2023-10-28,2023-10-28,Cash,2023,10.45,1025.34,Officer F. Lakshmi
+PROP10846,Rahul Mohan,Harbor,Residential,1486,27425.38,26715.37,46.03,Paid,2026-01-05,2025-12-18,Online,2025,1.29,665.27,Officer C. Rajan
+PROP10847,Suresh Balan,Hill View,Residential,2198,55297.5,17164.46,36998.15,Overdue,2026-03-31,2026-10-19,Online,2026,2451.41,3586.3,Officer G. Arun
+PROP10848,Karthik Prakash,Harbor,Residential,870,19649.62,93.44,20412.32,Overdue,2022-10-08,2022-06-19,Cash,2022,1701.14,845.0,Officer B. Priya
+PROP10849,Lakshmi Rajan,Market Ward,Residential,2728,68167.56,65061.93,1569.5,Paid,2022-12-18,2022-12-20,Cash,2022,31.78,1567.91,Officer E. Suresh
+PROP10850,Dinesh Mohan,Central,Commercial,2766,85766.63,78480.14,591.42,Paid,2022-07-23,2022-08-02,Cash,2022,11.58,6706.65,Officer G. Arun
+PROP10851,Lakshmi Rajan,East,Residential,1113,27167.16,26034.86,12.93,Paid,2025-12-09,2025-12-03,Online,2025,0.28,1119.65,Officer D. Meena
+PROP10852,Divya Subramanian,Lake Zone,Commercial,3667,114520.61,15202.07,107692.34,Overdue,2024-02-01,2023-10-19,Online,2023,9935.52,1561.72,Officer H. Divya
+PROP10853,Vignesh Mohan,North,Industrial,7265,206447.35,190447.99,6647.92,Paid,2025-03-15,2025-02-27,Cash,2025,169.73,9521.17,Officer H. Divya
+PROP10854,Manoj Selvi,Hill View,Residential,1626,29147.61,2553.69,26970.29,Overdue,2022-08-17,2022-05-21,Cash,2022,1552.77,1176.4,Officer E. Suresh
+PROP10855,Harish Ravi,East,Residential,1882,42227.9,40023.09,278.69,Paid,2023-10-19,2023-10-24,Cheque,2023,3.52,1929.64,Officer B. Priya
+PROP10856,Harish Priyan,North,Residential,2898,65640.61,61696.27,897.7,Paid,2023-05-23,2023-05-21,Cheque,2023,15.39,3062.03,Officer D. Meena
+PROP10857,Pavithra Subramanian,River Side,Residential,1754,38127.83,37321.41,63.99,Paid,2024-03-06,2024-02-25,Cash,2024,1.81,744.24,Officer H. Divya
+PROP10858,Lakshmi Krishnan,West,Residential,1356,25427.75,19592.34,4142.78,Pending,2025-02-16,2025-01-03,Cheque,2025,129.13,1821.76,Officer H. Divya
+PROP10859,Harish Balan,Lake Zone,Residential,1945,45286.64,40597.61,2043.04,Paid,2023-06-28,2023-07-02,Cash,2023,22.2,2668.19,Officer H. Divya
+PROP10860,Pavithra Selvi,South,Residential,802,17389.74,16519.26,438.46,Paid,2023-12-20,2023-12-15,Online,2023,7.08,439.1,Officer A. Kumar
+PROP10861,Swetha Rajan,East,Residential,1500,41309.4,38996.21,868.54,Paid,2026-03-31,2026-12-13,Cheque,2026,25.02,1469.67,Officer E. Suresh
+PROP10862,Suresh Selvi,Uptown,Residential,1316,26486.42,24479.07,496.01,Paid,2022-12-08,2022-11-18,Cheque,2022,5.77,1517.11,Officer B. Priya
+PROP10863,Harish Priyan,Central,Residential,1571,37800.18,28056.47,9210.61,Pending,2026-01-15,2026-01-02,Online,2026,104.88,637.98,Officer F. Lakshmi
+PROP10864,Anitha Mohan,South,Residential,1892,48677.74,2239.53,53541.77,Overdue,2022-05-08,2022-01-11,Cheque,2022,7950.9,847.34,Officer B. Priya
+PROP10865,Anitha Vasu,South,Commercial,4285,141382.6,132848.97,5331.65,Paid,2023-11-26,2023-12-06,Cash,2023,75.02,3277.0,Officer D. Meena
+PROP10866,Swetha Mohan,River Side,Residential,1036,23987.52,22823.85,759.68,Paid,2025-02-03,2025-02-08,Online,2025,13.3,417.29,Officer G. Arun
+PROP10867,Rahul Kumar,Harbor,Residential,1484,24230.58,13126.69,11104.27,Pending,2023-04-05,2023-02-22,Cheque,2023,517.55,517.17,Officer F. Lakshmi
+PROP10868,Priya Rajan,West,Residential,2165,57755.98,37153.41,19426.37,Pending,2026-03-31,2026-08-04,Online,2026,485.67,1661.87,Officer E. Suresh
+PROP10869,Meena Ravi,Uptown,Industrial,5600,115631.05,74984.02,39416.66,Pending,2025-12-17,2025-11-25,Online,2025,1816.55,3046.92,Officer F. Lakshmi
+PROP10870,Pavithra Rajan,Uptown,Residential,1631,33749.69,32043.77,934.74,Paid,2026-03-31,2026-08-13,Cheque,2026,22.39,793.57,Officer A. Kumar
+PROP10871,Anitha Kumar,Hill View,Commercial,3813,134240.52,92935.94,41147.52,Pending,2022-05-24,2022-05-08,Cheque,2022,1522.15,1679.21,Officer B. Priya
+PROP10872,Priya Devi,Uptown,Residential,1223,24262.39,23117.81,510.52,Paid,2023-02-22,2023-03-13,Cash,2023,13.8,647.86,Officer F. Lakshmi
+PROP10873,Suresh Krishnan,Uptown,Residential,2774,56885.49,9613.23,50705.73,Overdue,2023-01-16,2022-09-26,Cash,2022,4493.17,1059.7,Officer A. Kumar
+PROP10874,Anitha Mani,Lake Zone,Residential,2312,40683.58,38162.77,1498.51,Paid,2023-04-25,2023-04-18,Cheque,2023,28.34,1050.64,Officer D. Meena
+PROP10875,Swetha Mani,Harbor,Residential,2002,35347.01,32678.39,388.62,Paid,2023-08-23,2023-08-21,Online,2023,4.71,2284.71,Officer A. Kumar
+PROP10876,Suresh Mohan,East,Residential,2157,51953.7,31607.77,18537.04,Pending,2026-03-31,2026-09-27,Online,2026,590.76,2399.65,Officer B. Priya
+PROP10877,Keerthana Priyan,Industrial Belt,Residential,1537,34250.99,31889.81,1193.66,Paid,2023-04-05,2023-04-14,Cheque,2023,24.45,1191.97,Officer H. Divya
+PROP10878,Dinesh Krishnan,Industrial Belt,Residential,1816,32635.45,29281.42,1293.84,Paid,2024-06-27,2024-07-13,Cheque,2024,15.45,2075.64,Officer G. Arun
+PROP10879,Suresh Mani,Industrial Belt,Residential,614,13454.81,12412.95,109.98,Paid,2025-08-06,2025-07-28,Cheque,2025,2.42,934.3,Officer C. Rajan
+PROP10880,Gayathri Priyan,East,Residential,2821,43160.52,41394.2,1616.35,Paid,2025-05-30,2025-05-15,Online,2025,20.29,170.26,Officer F. Lakshmi
+PROP10881,Suresh Priyan,Industrial Belt,Residential,1456,40716.86,9446.94,30648.56,Overdue,2023-03-19,2023-01-01,Cash,2023,2098.44,2719.8,Officer G. Arun
+PROP10882,Keerthana Subramanian,Lake Zone,Residential,1083,26739.07,3027.8,26359.84,Overdue,2025-06-29,2025-05-21,Cash,2025,4015.7,1367.13,Officer A. Kumar
+PROP10883,Meena Subramanian,Hill View,Residential,1349,34587.27,8291.09,28276.31,Overdue,2025-08-07,2025-05-25,Cheque,2025,3907.86,1927.73,Officer H. Divya
+PROP10884,Nandhini Priyan,North,Commercial,2332,98192.09,96809.19,890.08,Paid,2025-11-27,2025-12-08,Cheque,2025,19.95,512.77,Officer A. Kumar
+PROP10885,Suresh Krishnan,Hill View,Residential,1360,35554.71,16924.84,16228.7,Pending,2023-06-20,2023-05-08,Online,2023,192.39,2593.56,Officer A. Kumar
+PROP10886,Meena Anand,South,Residential,1974,41263.15,20471.03,18712.1,Pending,2025-07-29,2025-07-23,Cheque,2025,235.67,2315.69,Officer D. Meena
+PROP10887,Keerthana Devi,Harbor,Residential,1270,35957.16,19815.97,15447.5,Pending,2024-10-13,2024-09-18,Cheque,2024,202.8,896.49,Officer E. Suresh
+PROP10888,Keerthana Anand,Lake Zone,Commercial,951,40102.93,17864.4,21619.06,Pending,2022-12-12,2022-11-19,Online,2022,913.64,1533.11,Officer E. Suresh
+PROP10889,Dinesh Vasu,Lake Zone,Residential,2427,44023.58,28036.86,15731.99,Pending,2024-01-07,2024-01-06,Online,2024,186.39,441.12,Officer B. Priya
+PROP10890,Keerthana Prakash,Harbor,Commercial,4051,141246.71,127566.76,3683.11,Paid,2025-03-12,2025-03-06,Cash,2025,69.33,10066.17,Officer C. Rajan
+PROP10891,Santhosh Rajan,Industrial Belt,Residential,1913,47480.43,45510.45,379.88,Paid,2023-03-01,2023-03-07,Cash,2023,10.18,1600.28,Officer G. Arun
+PROP10892,Manoj Sankar,Hill View,Residential,1519,29226.82,27484.49,1328.72,Paid,2023-02-08,2023-02-10,Cash,2023,36.47,450.08,Officer A. Kumar
+PROP10893,Ramesh Mohan,Industrial Belt,Residential,2075,35404.79,33040.76,1146.83,Paid,2022-01-20,2022-01-02,Online,2022,23.51,1240.71,Officer B. Priya
+PROP10894,Dinesh Prakash,North,Residential,2140,36967.51,33811.59,1453.16,Paid,2026-03-31,2026-05-16,Cash,2026,19.73,1722.49,Officer F. Lakshmi
+PROP10895,Rahul Balan,West,Industrial,6894,140579.65,132927.44,1230.64,Paid,2025-07-10,2025-07-20,Online,2025,20.02,6441.59,Officer A. Kumar
+PROP10896,Manoj Mani,Lake Zone,Residential,1948,39224.49,36496.86,1913.29,Paid,2023-01-13,2023-01-20,Cash,2023,46.13,860.47,Officer H. Divya
+PROP10897,Swetha Sankar,Market Ward,Commercial,4269,157329.76,149728.65,5072.53,Paid,2026-03-31,2026-07-22,Online,2026,62.73,2591.31,Officer F. Lakshmi
+PROP10898,Priya Anand,Lake Zone,Residential,2724,46599.84,43318.12,82.69,Paid,2025-04-22,2025-04-20,Cash,2025,1.82,3200.85,Officer G. Arun
+PROP10899,Pavithra Sankar,Lake Zone,Industrial,5820,178772.74,167318.13,1412.0,Paid,2025-05-04,2025-05-20,Cheque,2025,15.53,10058.14,Officer A. Kumar
+PROP10900,Suresh Selvi,South,Residential,2441,61250.06,13415.32,50969.13,Overdue,2026-03-31,2026-08-06,Cash,2026,4536.45,1402.06,Officer D. Meena
+PROP10901,Anitha Mohan,East,Commercial,2124,76647.49,13012.56,72750.51,Overdue,2022-03-19,2022-02-14,Online,2022,10558.9,1443.32,Officer F. Lakshmi
+PROP10902,Harish Anand,Central,Residential,1942,33415.11,5499.39,30272.42,Overdue,2025-03-11,2024-11-16,Online,2024,4385.6,2028.9,Officer C. Rajan
+PROP10903,Gayathri Sankar,Lake Zone,Residential,1997,34900.9,20000.54,13612.44,Pending,2024-05-28,2024-04-19,Online,2024,620.26,1908.18,Officer F. Lakshmi
+PROP10904,Harish Vasu,Lake Zone,Commercial,2338,70652.22,57453.77,11175.09,Pending,2025-12-19,2025-11-21,Online,2025,268.44,2291.8,Officer D. Meena
+PROP10905,Vignesh Rajan,Central,Residential,1320,29310.95,11121.54,16922.19,Pending,2022-07-07,2022-06-24,Cheque,2022,879.02,2146.24,Officer B. Priya
+PROP10906,Ramesh Balan,East,Commercial,1982,54960.5,48854.08,2180.76,Paid,2025-10-07,2025-10-24,Online,2025,62.21,3987.87,Officer G. Arun
+PROP10907,Keerthana Balan,Uptown,Commercial,3791,134195.92,57131.19,76142.63,Pending,2023-10-07,2023-09-22,Online,2023,1099.45,2021.55,Officer G. Arun
+PROP10908,Arun Prakash,Industrial Belt,Residential,1765,28832.76,20261.84,7725.0,Pending,2024-04-26,2024-04-16,Cheque,2024,129.65,975.57,Officer E. Suresh
+PROP10909,Suresh Priyan,Market Ward,Commercial,3513,96432.12,94782.13,372.42,Paid,2022-10-14,2022-10-11,Cash,2022,9.59,1287.16,Officer H. Divya
+PROP10910,Dinesh Selvi,Central,Commercial,2391,75036.11,70651.6,1186.72,Paid,2025-02-01,2025-01-26,Cheque,2025,27.42,3225.21,Officer D. Meena
+PROP10911,Priya Vasu,East,Commercial,1950,51022.62,28038.12,20346.43,Pending,2025-06-07,2025-05-27,Online,2025,998.72,3636.79,Officer G. Arun
+PROP10912,Rahul Subramanian,Market Ward,Residential,2181,57886.68,53792.57,916.89,Paid,2024-07-22,2024-07-13,Cheque,2024,26.36,3203.58,Officer D. Meena
+PROP10913,Gayathri Subramanian,South,Residential,2171,37976.17,4717.97,34630.11,Overdue,2026-03-31,2026-01-28,Cash,2026,4137.17,2765.26,Officer C. Rajan
+PROP10914,Ramesh Devi,Industrial Belt,Commercial,2626,84004.58,80944.47,1002.29,Paid,2024-03-27,2024-03-07,Online,2024,27.99,2085.81,Officer F. Lakshmi
+PROP10915,Ramesh Rajan,Market Ward,Commercial,3533,99954.46,77987.52,20649.78,Pending,2023-07-25,2023-07-14,Online,2023,825.84,2143.0,Officer B. Priya
+PROP10916,Nandhini Selvi,East,Industrial,6159,196149.95,175878.17,9140.4,Paid,2022-09-17,2022-09-21,Cheque,2022,157.26,11288.64,Officer G. Arun
+PROP10917,Anitha Kumar,South,Residential,1297,32759.9,15311.52,16365.33,Pending,2025-06-04,2025-05-23,Cheque,2025,626.44,1709.49,Officer G. Arun
+PROP10918,Karthik Anand,Industrial Belt,Commercial,3524,91227.51,34832.03,52294.12,Pending,2025-06-14,2025-05-21,Online,2025,2536.82,6638.18,Officer B. Priya
+PROP10919,Meena Rajan,South,Residential,2226,62490.04,43606.56,16644.3,Pending,2026-03-31,2026-04-01,Cash,2026,274.8,2513.98,Officer E. Suresh
+PROP10920,Meena Anand,Hill View,Residential,1185,36293.11,34563.08,1269.71,Paid,2025-11-26,2025-11-23,Cash,2025,15.06,475.38,Officer B. Priya
+PROP10921,Gayathri Devi,Harbor,Commercial,3928,119034.56,97116.07,19433.64,Pending,2022-08-21,2022-07-18,Cash,2022,774.08,3258.93,Officer B. Priya
+PROP10922,Santhosh Mani,Hill View,Residential,1507,30039.82,7949.47,21569.7,Overdue,2022-06-14,2022-04-22,Cheque,2022,1849.32,2369.97,Officer C. Rajan
+PROP10923,Arun Prakash,Industrial Belt,Commercial,3388,134890.5,122308.86,3569.45,Paid,2022-01-07,2022-01-05,Cheque,2022,84.24,9096.43,Officer E. Suresh
+PROP10924,Priya Rajan,South,Residential,1307,31233.49,29780.88,556.33,Paid,2024-09-06,2024-09-06,Online,2024,6.28,902.56,Officer E. Suresh
+PROP10925,Priya Prakash,Central,Commercial,3691,150526.97,136704.49,4098.99,Paid,2025-03-08,2025-03-19,Cheque,2025,103.59,9827.08,Officer D. Meena
+PROP10926,Meena Sankar,North,Residential,714,20473.79,4187.98,17729.85,Overdue,2023-05-06,2023-03-10,Online,2023,2117.12,673.08,Officer D. Meena
+PROP10927,Ramesh Balan,Central,Residential,1253,19540.45,17481.06,703.72,Paid,2026-03-31,2026-07-03,Online,2026,9.87,1365.54,Officer G. Arun
+PROP10928,Manoj Rajan,Central,Commercial,2971,108552.27,99796.14,4488.89,Paid,2023-09-27,2023-09-07,Cheque,2023,127.34,4394.58,Officer D. Meena
+PROP10929,Nandhini Ravi,Market Ward,Residential,2520,40178.22,39284.87,844.99,Paid,2026-03-31,2026-10-06,Cash,2026,15.84,64.2,Officer A. Kumar
+PROP10930,Swetha Mohan,South,Residential,1543,31734.62,30229.3,440.37,Paid,2026-02-02,2026-02-22,Online,2026,8.15,1073.1,Officer F. Lakshmi
+PROP10931,Rahul Anand,Central,Residential,1356,35951.82,33996.7,1379.36,Paid,2023-05-08,2023-05-01,Cash,2023,30.43,606.19,Officer B. Priya
+PROP10932,Meena Devi,River Side,Commercial,3894,147950.51,111597.8,34742.59,Pending,2024-11-03,2024-10-27,Cheque,2024,1447.13,3057.25,Officer F. Lakshmi
+PROP10933,Ramesh Mani,Central,Residential,1460,27965.99,27157.47,6.03,Paid,2026-02-14,2026-02-02,Online,2026,0.12,802.61,Officer F. Lakshmi
+PROP10934,Gayathri Prakash,Hill View,Industrial,1611,48356.37,44363.62,454.76,Paid,2025-08-03,2025-08-19,Cheque,2025,8.49,3546.48,Officer C. Rajan
+PROP10935,Suresh Devi,Harbor,Residential,2118,43723.74,16734.75,26780.15,Pending,2024-02-17,2024-01-24,Cheque,2024,1413.96,1622.8,Officer D. Meena
+PROP10936,Swetha Subramanian,Lake Zone,Residential,2608,52746.34,49566.7,949.7,Paid,2025-06-13,2025-06-26,Cheque,2025,19.4,2249.34,Officer D. Meena
+PROP10937,Divya Sankar,South,Industrial,4990,111642.07,106455.86,1212.23,Paid,2025-06-21,2025-06-28,Online,2025,17.22,3991.2,Officer C. Rajan
+PROP10938,Ramesh Kumar,South,Commercial,2353,65402.41,15056.69,50514.71,Overdue,2026-03-31,2026-08-26,Cheque,2026,5017.06,4848.07,Officer C. Rajan
+PROP10939,Pavithra Selvi,River Side,Commercial,2429,100725.8,96387.64,2063.21,Paid,2026-03-31,2026-12-04,Cheque,2026,24.85,2299.8,Officer G. Arun
+PROP10940,Gayathri Priyan,Uptown,Residential,1817,47958.42,43756.6,1757.32,Paid,2026-03-31,2026-11-20,Cheque,2026,41.78,2486.28,Officer D. Meena
+PROP10941,Lakshmi Rajan,Uptown,Commercial,3823,134748.28,129421.14,4546.59,Paid,2026-03-31,2026-06-02,Online,2026,67.04,847.59,Officer F. Lakshmi
+PROP10942,Anitha Mani,River Side,Commercial,4195,169637.14,157177.48,2553.24,Paid,2022-05-10,2022-05-10,Cheque,2022,35.85,9942.27,Officer G. Arun
+PROP10943,Dinesh Vasu,Central,Industrial,4365,117801.92,36200.96,95734.61,Overdue,2026-03-31,2026-01-15,Online,2026,14318.85,185.2,Officer F. Lakshmi
+PROP10944,Arun Ravi,Industrial Belt,Residential,1324,26324.66,25889.09,431.78,Paid,2024-02-13,2024-02-01,Cash,2024,11.15,14.94,Officer A. Kumar
+PROP10945,Meena Subramanian,Industrial Belt,Residential,1704,43901.22,42918.11,838.92,Paid,2026-03-31,2026-09-05,Online,2026,13.36,157.55,Officer E. Suresh
+PROP10946,Anitha Selvi,Harbor,Residential,1700,36055.52,32705.53,1040.15,Paid,2024-06-22,2024-07-06,Cheque,2024,29.26,2339.1,Officer H. Divya
+PROP10947,Lakshmi Devi,Uptown,Commercial,4466,147196.36,41286.5,100631.19,Pending,2022-07-06,2022-06-28,Online,2022,5410.86,10689.53,Officer E. Suresh
+PROP10948,Priya Devi,Harbor,Residential,1557,42074.5,30347.87,11630.59,Pending,2024-02-06,2024-01-06,Cheque,2024,580.22,676.26,Officer E. Suresh
+PROP10949,Meena Subramanian,Industrial Belt,Residential,1840,28185.41,16061.91,11372.43,Pending,2023-07-21,2023-06-25,Cheque,2023,461.09,1212.16,Officer G. Arun
+PROP10950,Suresh Rajan,South,Commercial,3165,82601.33,78780.1,3562.84,Paid,2023-03-19,2023-03-12,Online,2023,36.25,294.64,Officer F. Lakshmi
+PROP10951,Keerthana Ravi,Lake Zone,Residential,2161,52547.96,51290.1,1225.1,Paid,2025-05-17,2025-05-10,Cheque,2025,23.07,55.83,Officer C. Rajan
+PROP10952,Santhosh Devi,West,Residential,1855,37974.2,35003.34,914.15,Paid,2022-05-29,2022-05-23,Cash,2022,22.56,2079.27,Officer B. Priya
+PROP10953,Santhosh Ravi,East,Residential,1205,27691.92,25260.97,504.84,Paid,2026-03-31,2026-11-21,Online,2026,6.55,1932.66,Officer E. Suresh
+PROP10954,Dinesh Vasu,East,Residential,1775,48698.81,10621.8,41208.88,Overdue,2026-03-31,2026-04-03,Cash,2026,3415.88,284.01,Officer E. Suresh
+PROP10955,Anitha Mohan,Uptown,Residential,2059,56274.11,38071.23,16423.25,Pending,2022-10-04,2022-09-14,Online,2022,268.55,2048.18,Officer E. Suresh
+PROP10956,Nandhini Krishnan,Uptown,Commercial,3646,122913.23,118482.17,3647.39,Paid,2023-05-23,2023-06-02,Online,2023,96.12,879.79,Officer E. Suresh
+PROP10957,Pavithra Krishnan,Hill View,Residential,1682,42413.24,38173.92,1836.68,Paid,2023-05-13,2023-05-16,Cheque,2023,40.35,2442.99,Officer A. Kumar
+PROP10958,Gayathri Anand,East,Residential,1596,34002.43,21138.54,12494.59,Pending,2025-02-02,2024-12-25,Cash,2024,266.38,635.68,Officer D. Meena
+PROP10959,Vignesh Mohan,Hill View,Residential,2135,38404.94,11935.23,25419.33,Pending,2022-03-29,2022-03-21,Online,2022,773.32,1823.7,Officer D. Meena
+PROP10960,Dinesh Priyan,Industrial Belt,Industrial,5899,137514.55,123391.08,5891.25,Paid,2022-09-26,2022-09-20,Cheque,2022,116.21,8348.43,Officer C. Rajan
+PROP10961,Priya Devi,West,Residential,2122,46016.83,7401.15,39632.66,Overdue,2024-12-08,2024-09-12,Cheque,2024,4139.51,3122.53,Officer B. Priya
+PROP10962,Keerthana Rajan,Industrial Belt,Residential,1809,41127.02,18892.08,20017.63,Pending,2026-02-20,2026-01-06,Online,2026,519.91,2737.22,Officer E. Suresh
+PROP10963,Priya Ravi,North,Commercial,5679,162819.03,151271.83,5273.75,Paid,2024-01-12,2023-12-27,Online,2023,63.24,6336.69,Officer C. Rajan
+PROP10964,Manoj Anand,River Side,Residential,1647,33499.58,31323.76,1384.25,Paid,2025-07-15,2025-07-20,Cheque,2025,26.09,817.66,Officer D. Meena
+PROP10965,Ramesh Priyan,North,Industrial,6032,176347.94,141013.9,29861.41,Pending,2026-03-31,2026-08-17,Cash,2026,837.84,6310.47,Officer E. Suresh
+PROP10966,Anitha Krishnan,Lake Zone,Residential,825,15945.51,15176.86,187.32,Paid,2022-03-07,2022-03-08,Cheque,2022,2.61,583.94,Officer C. Rajan
+PROP10967,Vignesh Vasu,East,Residential,2513,48997.39,12515.88,38042.54,Overdue,2023-01-03,2022-11-08,Cheque,2022,2364.51,803.48,Officer B. Priya
+PROP10968,Arun Sankar,Uptown,Residential,1590,40116.59,4603.55,37505.62,Overdue,2024-09-11,2024-06-03,Cash,2024,4798.81,2806.23,Officer C. Rajan
+PROP10969,Keerthana Vasu,Hill View,Residential,2113,34274.87,31411.72,1532.31,Paid,2022-11-19,2022-11-27,Online,2022,21.04,1351.88,Officer E. Suresh
+PROP10970,Arun Prakash,Market Ward,Industrial,5036,182635.61,142414.04,36017.27,Pending,2026-03-21,2026-02-24,Cheque,2026,1293.17,5497.47,Officer E. Suresh
+PROP10971,Swetha Prakash,West,Commercial,4031,145180.72,139772.28,2355.78,Paid,2023-06-21,2023-06-09,Online,2023,25.72,3078.38,Officer H. Divya
+PROP10972,Anitha Priyan,Lake Zone,Residential,1274,20094.97,18305.46,187.48,Paid,2023-07-29,2023-08-03,Online,2023,4.7,1606.73,Officer H. Divya
+PROP10973,Lakshmi Sankar,Central,Residential,844,15413.72,14767.95,185.95,Paid,2023-03-29,2023-03-27,Online,2023,3.79,463.61,Officer B. Priya
+PROP10974,Keerthana Mohan,Industrial Belt,Industrial,5520,117842.51,113432.8,3543.73,Paid,2025-02-24,2025-02-24,Cheque,2025,98.75,964.73,Officer B. Priya
+PROP10975,Harish Subramanian,North,Residential,2383,49187.61,48458.57,310.24,Paid,2022-11-10,2022-11-02,Online,2022,7.76,426.56,Officer A. Kumar
+PROP10976,Arun Anand,South,Residential,2065,36393.4,34318.81,674.57,Paid,2024-11-15,2024-12-03,Cash,2024,18.96,1418.98,Officer C. Rajan
+PROP10977,Divya Balan,Industrial Belt,Residential,2390,35749.25,33509.95,1745.86,Paid,2022-09-23,2022-09-23,Online,2022,42.36,535.8,Officer B. Priya
+PROP10978,Gayathri Krishnan,South,Residential,2971,68630.48,3469.38,66393.99,Overdue,2025-04-03,2025-03-01,Online,2025,5823.33,4590.44,Officer G. Arun
+PROP10979,Harish Devi,Uptown,Commercial,2581,75649.82,61616.82,11715.39,Pending,2023-11-21,2023-11-13,Cash,2023,148.02,2465.63,Officer C. Rajan
+PROP10980,Meena Mohan,South,Industrial,3644,81960.29,22010.54,58740.28,Pending,2024-06-11,2024-06-03,Cash,2024,2894.06,4103.53,Officer B. Priya
+PROP10981,Priya Ravi,East,Residential,3338,70666.7,67180.31,2420.59,Paid,2026-03-31,2026-06-20,Cheque,2026,51.81,1117.61,Officer E. Suresh
+PROP10982,Nandhini Vasu,South,Residential,2480,42112.93,298.86,44571.32,Overdue,2025-12-21,2025-11-12,Online,2025,6025.61,3268.36,Officer C. Rajan
+PROP10983,Suresh Balan,East,Residential,1459,24101.51,22350.35,416.86,Paid,2025-02-12,2025-02-04,Online,2025,10.43,1344.73,Officer B. Priya
+PROP10984,Rahul Devi,East,Commercial,4071,163073.37,154948.34,6255.34,Paid,2024-06-29,2024-06-16,Cheque,2024,163.53,2033.22,Officer F. Lakshmi
+PROP10985,Suresh Anand,Market Ward,Industrial,4396,156708.34,155169.18,411.76,Paid,2025-07-01,2025-07-18,Cheque,2025,6.15,1133.55,Officer D. Meena
+PROP10986,Harish Rajan,Hill View,Commercial,4648,139342.25,76034.04,63751.39,Pending,2026-03-31,2026-10-25,Cheque,2026,1014.2,571.02,Officer B. Priya
+PROP10987,Anitha Balan,North,Residential,955,27144.19,25961.88,864.0,Paid,2022-06-15,2022-06-18,Online,2022,14.83,333.14,Officer F. Lakshmi
+PROP10988,Nandhini Mani,East,Residential,1239,24488.66,22167.89,951.45,Paid,2023-09-15,2023-09-14,Cheque,2023,16.21,1385.53,Officer C. Rajan
+PROP10989,Meena Priyan,Lake Zone,Residential,1933,35799.98,32540.8,1045.38,Paid,2023-01-01,2022-12-14,Online,2022,22.07,2235.87,Officer H. Divya
+PROP10990,Swetha Mani,East,Residential,1388,38158.86,36457.32,1200.25,Paid,2024-02-19,2024-03-03,Online,2024,31.4,532.69,Officer C. Rajan
+PROP10991,Pavithra Priyan,East,Commercial,4416,172646.99,49088.04,114979.5,Pending,2024-09-12,2024-08-14,Cheque,2024,4124.5,12703.95,Officer A. Kumar
+PROP10992,Divya Rajan,East,Residential,2446,60642.53,55295.33,2466.15,Paid,2022-10-13,2022-10-25,Cash,2022,62.37,2943.42,Officer H. Divya
+PROP10993,Gayathri Priyan,Central,Industrial,4816,133516.21,123533.39,6492.98,Paid,2026-03-31,2026-05-23,Online,2026,114.85,3604.69,Officer G. Arun
+PROP10994,Suresh Priyan,West,Residential,1919,43436.27,40794.04,341.49,Paid,2022-04-30,2022-04-13,Cheque,2022,4.82,2305.56,Officer B. Priya
+PROP10995,Manoj Selvi,Uptown,Commercial,3202,128163.75,122794.27,2300.58,Paid,2025-06-23,2025-07-06,Online,2025,38.46,3107.36,Officer E. Suresh
+PROP10996,Meena Rajan,South,Residential,2414,61550.04,57640.96,1231.52,Paid,2024-01-06,2024-01-08,Online,2024,27.75,2705.31,Officer A. Kumar
+PROP10997,Divya Mohan,River Side,Residential,1430,36069.74,32947.18,755.16,Paid,2022-04-10,2022-04-09,Cheque,2022,18.59,2385.99,Officer H. Divya
+PROP10998,Priya Kumar,Uptown,Residential,1132,27182.96,19994.87,6139.22,Pending,2024-02-07,2024-01-12,Cheque,2024,188.09,1236.96,Officer D. Meena
+PROP10999,Rahul Anand,Harbor,Commercial,3153,85517.14,76318.88,2760.84,Paid,2023-12-06,2023-12-22,Online,2023,73.53,6510.95,Officer C. Rajan
+PROP11000,Arun Ravi,Harbor,Residential,2051,52829.37,51754.76,734.46,Paid,2022-04-16,2022-05-06,Online,2022,11.73,351.88,Officer D. Meena
